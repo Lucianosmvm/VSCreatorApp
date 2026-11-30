@@ -1,0 +1,520 @@
+{
+  "fps": 30,
+  "largura": 1080,
+  "altura": 1920,
+  "duracao": 37.59,
+  "projeto": {
+    "id": "imagina-so-16-dez-segundos-no-futuro-mwz8r8v9",
+    "nome": "Imagina So 16 - Dez segundos no futuro"
+  },
+  "legenda": {
+    "pos": 67,
+    "estilo": "outline"
+  },
+  "cenas": [
+    {
+      "texto": "Você acordou vendo dez segundos no futuro. E já viu seu tombo!",
+      "inicio": 0,
+      "dur": 3.7800000000000002,
+      "palavras": [
+        {
+          "w": "Você",
+          "t": 0
+        },
+        {
+          "w": "acordou",
+          "t": 0.27692307692307694
+        },
+        {
+          "w": "vendo",
+          "t": 0.7615384615384615
+        },
+        {
+          "w": "dez",
+          "t": 1.1076923076923078
+        },
+        {
+          "w": "segundos",
+          "t": 1.3153846153846154
+        },
+        {
+          "w": "no",
+          "t": 1.8692307692307695
+        },
+        {
+          "w": "futuro.",
+          "t": 2.0076923076923077
+        },
+        {
+          "w": "E",
+          "t": 2.4923076923076923
+        },
+        {
+          "w": "já",
+          "t": 2.6307692307692307
+        },
+        {
+          "w": "viu",
+          "t": 2.7692307692307696
+        },
+        {
+          "w": "seu",
+          "t": 2.976923076923077
+        },
+        {
+          "w": "tombo!",
+          "t": 3.1846153846153844
+        }
+      ],
+      "visual": "Primeiro quadro: visão ciano +10s mostra o tombo ao lado da cama. Volta ao agora: menino percebe que prevê o futuro e olha o tênis.",
+      "audio": ""
+    },
+    {
+      "texto": "Desviou do tênis... mas pisou numa pecinha!",
+      "inicio": 3.7800000000000002,
+      "dur": 2.94,
+      "palavras": [
+        {
+          "w": "Desviou",
+          "t": 0
+        },
+        {
+          "w": "do",
+          "t": 0.5221621621621622
+        },
+        {
+          "w": "tênis...",
+          "t": 0.6713513513513514
+        },
+        {
+          "w": "mas",
+          "t": 1.268108108108108
+        },
+        {
+          "w": "pisou",
+          "t": 1.4918918918918918
+        },
+        {
+          "w": "numa",
+          "t": 1.8648648648648647
+        },
+        {
+          "w": "pecinha!",
+          "t": 2.163243243243243
+        }
+      ],
+      "visual": "Menino salta o tênis, mas aterrissa numa peça de brinquedo. Close do pé e salto de dor cartunesco, sem ferimento.",
+      "audio": ""
+    },
+    {
+      "texto": "Na escola, você previu a bola e desviou.",
+      "inicio": 6.720000000000001,
+      "dur": 2.94,
+      "palavras": [
+        {
+          "w": "Na",
+          "t": 0
+        },
+        {
+          "w": "escola,",
+          "t": 0.1577142857142857
+        },
+        {
+          "w": "você",
+          "t": 0.7097142857142856
+        },
+        {
+          "w": "previu",
+          "t": 1.0251428571428571
+        },
+        {
+          "w": "a",
+          "t": 1.498285714285714
+        },
+        {
+          "w": "bola",
+          "t": 1.656
+        },
+        {
+          "w": "e",
+          "t": 1.9714285714285713
+        },
+        {
+          "w": "desviou.",
+          "t": 2.129142857142857
+        }
+      ],
+      "visual": "Na quadra da escola, breve visão da bola chegando ao rosto; de volta ao agora, menino abaixa e evita a bolada.",
+      "audio": ""
+    },
+    {
+      "texto": "A bola derrubou o suco do valentão. Ele veio atrás!",
+      "inicio": 9.66,
+      "dur": 3.57,
+      "palavras": [
+        {
+          "w": "A",
+          "t": 0
+        },
+        {
+          "w": "bola",
+          "t": 0.15409090909090908
+        },
+        {
+          "w": "derrubou",
+          "t": 0.46227272727272717
+        },
+        {
+          "w": "o",
+          "t": 1.0786363636363636
+        },
+        {
+          "w": "suco",
+          "t": 1.2327272727272727
+        },
+        {
+          "w": "do",
+          "t": 1.5409090909090908
+        },
+        {
+          "w": "valentão.",
+          "t": 1.6949999999999998
+        },
+        {
+          "w": "Ele",
+          "t": 2.3884090909090907
+        },
+        {
+          "w": "veio",
+          "t": 2.619545454545454
+        },
+        {
+          "w": "atrás!",
+          "t": 2.9277272727272723
+        }
+      ],
+      "visual": "A mesma bola acerta o copo do colega de camisa laranja. Suco espirra no peito; ele fica bravo e começa a correr atrás.",
+      "audio": ""
+    },
+    {
+      "texto": "Você já sabia por onde fugir. Entrou na sala...",
+      "inicio": 13.23,
+      "dur": 3.465,
+      "palavras": [
+        {
+          "w": "Você",
+          "t": 0
+        },
+        {
+          "w": "já",
+          "t": 0.3369230769230769
+        },
+        {
+          "w": "sabia",
+          "t": 0.5053846153846153
+        },
+        {
+          "w": "por",
+          "t": 0.9265384615384614
+        },
+        {
+          "w": "onde",
+          "t": 1.179230769230769
+        },
+        {
+          "w": "fugir.",
+          "t": 1.5161538461538462
+        },
+        {
+          "w": "Entrou",
+          "t": 2.0215384615384613
+        },
+        {
+          "w": "na",
+          "t": 2.526923076923077
+        },
+        {
+          "w": "sala...",
+          "t": 2.695384615384615
+        }
+      ],
+      "visual": "Visão rápida mostra o perseguidor indo à direita; menino corre para a esquerda e atravessa a porta da sala.",
+      "audio": ""
+    },
+    {
+      "texto": "Bem na hora da prova surpresa!",
+      "inicio": 16.695,
+      "dur": 2.205,
+      "palavras": [
+        {
+          "w": "Bem",
+          "t": 0
+        },
+        {
+          "w": "na",
+          "t": 0.243
+        },
+        {
+          "w": "hora",
+          "t": 0.405
+        },
+        {
+          "w": "da",
+          "t": 0.729
+        },
+        {
+          "w": "prova",
+          "t": 0.891
+        },
+        {
+          "w": "surpresa!",
+          "t": 1.296
+        }
+      ],
+      "visual": "Professor de óculos levanta a prova; menino freia assustado, carteiras e colegas dão contexto.",
+      "audio": ""
+    },
+    {
+      "texto": "Usou o poder pra ver as respostas.",
+      "inicio": 18.9,
+      "dur": 2.7300000000000004,
+      "palavras": [
+        {
+          "w": "Usou",
+          "t": 0
+        },
+        {
+          "w": "o",
+          "t": 0.3517241379310345
+        },
+        {
+          "w": "poder",
+          "t": 0.5275862068965518
+        },
+        {
+          "w": "pra",
+          "t": 0.9672413793103449
+        },
+        {
+          "w": "ver",
+          "t": 1.2310344827586208
+        },
+        {
+          "w": "as",
+          "t": 1.4948275862068965
+        },
+        {
+          "w": "respostas.",
+          "t": 1.670689655172414
+        }
+      ],
+      "visual": "Sentado diante da prova em branco, menino usa o poder e sorri confiante. A borda ciano anuncia a visão.",
+      "audio": ""
+    },
+    {
+      "texto": "Dez segundos depois... você ainda tava olhando pro teto.",
+      "inicio": 21.63,
+      "dur": 3.465,
+      "palavras": [
+        {
+          "w": "Dez",
+          "t": 0
+        },
+        {
+          "w": "segundos",
+          "t": 0.20531249999999998
+        },
+        {
+          "w": "depois...",
+          "t": 0.7528124999999999
+        },
+        {
+          "w": "você",
+          "t": 1.36875
+        },
+        {
+          "w": "ainda",
+          "t": 1.6424999999999998
+        },
+        {
+          "w": "tava",
+          "t": 1.9846874999999997
+        },
+        {
+          "w": "olhando",
+          "t": 2.2584375
+        },
+        {
+          "w": "pro",
+          "t": 2.7375
+        },
+        {
+          "w": "teto.",
+          "t": 2.9428125
+        }
+      ],
+      "visual": "Visão +10s: mesmo caderno em branco, menino olhando para o teto. Relógio avança, sorriso desaparece e colega continua escrevendo.",
+      "audio": ""
+    },
+    {
+      "texto": "Entregou em branco. Viu o professor ligando pro seu pai.",
+      "inicio": 25.095,
+      "dur": 3.7800000000000002,
+      "palavras": [
+        {
+          "w": "Entregou",
+          "t": 0
+        },
+        {
+          "w": "em",
+          "t": 0.6
+        },
+        {
+          "w": "branco.",
+          "t": 0.75
+        },
+        {
+          "w": "Viu",
+          "t": 1.2750000000000001
+        },
+        {
+          "w": "o",
+          "t": 1.5
+        },
+        {
+          "w": "professor",
+          "t": 1.65
+        },
+        {
+          "w": "ligando",
+          "t": 2.325
+        },
+        {
+          "w": "pro",
+          "t": 2.85
+        },
+        {
+          "w": "seu",
+          "t": 3.0749999999999997
+        },
+        {
+          "w": "pai.",
+          "t": 3.3
+        }
+      ],
+      "visual": "Menino desliza a prova em branco para a mesa. Visão mostra professor pegando o telefone e ligando ao pai.",
+      "audio": ""
+    },
+    {
+      "texto": "Correu até ele: Pai, já me desculpa!",
+      "inicio": 28.875,
+      "dur": 2.94,
+      "palavras": [
+        {
+          "w": "Correu",
+          "t": 0
+        },
+        {
+          "w": "até",
+          "t": 0.5519999999999999
+        },
+        {
+          "w": "ele:",
+          "t": 0.828
+        },
+        {
+          "w": "Pai,",
+          "t": 1.196
+        },
+        {
+          "w": "já",
+          "t": 1.5639999999999998
+        },
+        {
+          "w": "me",
+          "t": 1.7479999999999998
+        },
+        {
+          "w": "desculpa!",
+          "t": 1.9319999999999997
+        }
+      ],
+      "visual": "Menino corre até o portão onde o pai espera e pede desculpa. Pai ainda não recebeu a chamada e fica confuso.",
+      "audio": ""
+    },
+    {
+      "texto": "Pelo quê? Espera dez segundos.",
+      "inicio": 31.815,
+      "dur": 2.52,
+      "palavras": [
+        {
+          "w": "Pelo",
+          "t": 0
+        },
+        {
+          "w": "quê?",
+          "t": 0.36
+        },
+        {
+          "w": "Espera",
+          "t": 0.72
+        },
+        {
+          "w": "dez",
+          "t": 1.2599999999999998
+        },
+        {
+          "w": "segundos.",
+          "t": 1.53
+        }
+      ],
+      "visual": "Close do pai em “Pelo quê?”. Close do menino em “Espera dez segundos”. Elipse +10s; telefone toca, expressão do pai muda e filho encolhe.",
+      "audio": ""
+    },
+    {
+      "texto": "Que vergonha você evitaria com esse poder? Comenta aí!",
+      "inicio": 34.335,
+      "dur": 3.2550000000000003,
+      "palavras": [
+        {
+          "w": "Que",
+          "t": 0
+        },
+        {
+          "w": "vergonha",
+          "t": 0.20054347826086957
+        },
+        {
+          "w": "você",
+          "t": 0.7353260869565218
+        },
+        {
+          "w": "evitaria",
+          "t": 1.002717391304348
+        },
+        {
+          "w": "com",
+          "t": 1.5375
+        },
+        {
+          "w": "esse",
+          "t": 1.7380434782608696
+        },
+        {
+          "w": "poder?",
+          "t": 2.005434782608696
+        },
+        {
+          "w": "Comenta",
+          "t": 2.406521739130435
+        },
+        {
+          "w": "aí!",
+          "t": 2.874456521739131
+        }
+      ],
+      "visual": "Menino pergunta olhando à câmera; bola vem em direção à lente, com clarão ciano que retoma a linguagem das previsões.",
+      "audio": ""
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "fps": 30,
+  "largura": 1080,
+  "altura": 1920,
+  "duracao": 31.185000000000002,
+  "estimada": true,
+  "cenas": [
+    {
+      "ator": "filho",
+      "texto": "Minha mãe é professora. Hoje eu passo fácil!",
+      "dur": 3.1500000000000004,
+      "inicio": 0,
+      "palavras": [
+        {
+          "w": "Minha",
+          "t": 0
+        },
+        {
+          "w": "mãe",
+          "t": 0.366
+        },
+        {
+          "w": "é",
+          "t": 0.585
+        },
+        {
+          "w": "professora.",
+          "t": 0.732
+        },
+        {
+          "w": "Hoje",
+          "t": 1.646
+        },
+        {
+          "w": "eu",
+          "t": 1.939
+        },
+        {
+          "w": "passo",
+          "t": 2.085
+        },
+        {
+          "w": "fácil!",
+          "t": 2.451
+        }
+      ]
+    },
+    {
+      "ator": "mae",
+      "texto": "Pode baixar esse pé. Aqui também não tem empregada.",
+      "dur": 3.3600000000000003,
+      "inicio": 3.1500000000000004,
+      "palavras": [
+        {
+          "w": "Pode",
+          "t": 0
+        },
+        {
+          "w": "baixar",
+          "t": 0.279
+        },
+        {
+          "w": "esse",
+          "t": 0.698
+        },
+        {
+          "w": "pé.",
+          "t": 0.977
+        },
+        {
+          "w": "Aqui",
+          "t": 1.291
+        },
+        {
+          "w": "também",
+          "t": 1.57
+        },
+        {
+          "w": "não",
+          "t": 1.989
+        },
+        {
+          "w": "tem",
+          "t": 2.198
+        },
+        {
+          "w": "empregada.",
+          "t": 2.408
+        }
+      ]
+    },
+    {
+      "ator": "filho",
+      "texto": "Não fiz a tarefa. Faltou internet.",
+      "dur": 2.7300000000000004,
+      "inicio": 6.510000000000001,
+      "palavras": [
+        {
+          "w": "Não",
+          "t": 0
+        },
+        {
+          "w": "fiz",
+          "t": 0.235
+        },
+        {
+          "w": "a",
+          "t": 0.469
+        },
+        {
+          "w": "tarefa.",
+          "t": 0.625
+        },
+        {
+          "w": "Faltou",
+          "t": 1.29
+        },
+        {
+          "w": "internet.",
+          "t": 1.759
+        }
+      ]
+    },
+    {
+      "ator": "mae",
+      "texto": "Engraçado. Pra gritar só mais uma partida não faltou.",
+      "dur": 3.9899999999999998,
+      "inicio": 9.240000000000002,
+      "palavras": [
+        {
+          "w": "Engraçado.",
+          "t": 0
+        },
+        {
+          "w": "Pra",
+          "t": 0.92
+        },
+        {
+          "w": "gritar",
+          "t": 1.16
+        },
+        {
+          "w": "só",
+          "t": 1.64
+        },
+        {
+          "w": "mais",
+          "t": 1.8
+        },
+        {
+          "w": "uma",
+          "t": 2.12
+        },
+        {
+          "w": "partida",
+          "t": 2.36
+        },
+        {
+          "w": "não",
+          "t": 2.92
+        },
+        {
+          "w": "faltou.",
+          "t": 3.16
+        }
+      ]
+    },
+    {
+      "ator": "filho",
+      "texto": "Professora, posso trocar de lugar?",
+      "dur": 2.3100000000000005,
+      "inicio": 13.230000000000002,
+      "palavras": [
+        {
+          "w": "Professora,",
+          "t": 0
+        },
+        {
+          "w": "posso",
+          "t": 0.754
+        },
+        {
+          "w": "trocar",
+          "t": 1.097
+        },
+        {
+          "w": "de",
+          "t": 1.509
+        },
+        {
+          "w": "lugar?",
+          "t": 1.646
+        }
+      ]
+    },
+    {
+      "ator": "mae",
+      "texto": "Pode. Vem aqui pra frente, pertinho da mamãe.",
+      "dur": 3.57,
+      "inicio": 15.540000000000003,
+      "palavras": [
+        {
+          "w": "Pode.",
+          "t": 0
+        },
+        {
+          "w": "Vem",
+          "t": 0.542
+        },
+        {
+          "w": "aqui",
+          "t": 0.792
+        },
+        {
+          "w": "pra",
+          "t": 1.126
+        },
+        {
+          "w": "frente,",
+          "t": 1.376
+        },
+        {
+          "w": "pertinho",
+          "t": 1.96
+        },
+        {
+          "w": "da",
+          "t": 2.628
+        },
+        {
+          "w": "mamãe.",
+          "t": 2.794
+        }
+      ]
+    },
+    {
+      "ator": "filho",
+      "texto": "Vou chamar meu responsável!",
+      "dur": 2.205,
+      "inicio": 19.110000000000003,
+      "palavras": [
+        {
+          "w": "Vou",
+          "t": 0
+        },
+        {
+          "w": "chamar",
+          "t": 0.242
+        },
+        {
+          "w": "meu",
+          "t": 0.725
+        },
+        {
+          "w": "responsável!",
+          "t": 0.967
+        }
+      ]
+    },
+    {
+      "ator": "mae",
+      "texto": "Pode chamar.",
+      "dur": 2.625,
+      "inicio": 21.315000000000005,
+      "palavras": [
+        {
+          "w": "Pode",
+          "t": 0
+        },
+        {
+          "w": "chamar.",
+          "t": 0.792
+        }
+      ]
+    },
+    {
+      "ator": "mae",
+      "texto": "Boa tarde. Seu filho não fez a tarefa.",
+      "dur": 3.2550000000000003,
+      "inicio": 23.940000000000005,
+      "palavras": [
+        {
+          "w": "Boa",
+          "t": 0
+        },
+        {
+          "w": "tarde.",
+          "t": 0.266
+        },
+        {
+          "w": "Seu",
+          "t": 0.931
+        },
+        {
+          "w": "filho",
+          "t": 1.198
+        },
+        {
+          "w": "não",
+          "t": 1.641
+        },
+        {
+          "w": "fez",
+          "t": 1.907
+        },
+        {
+          "w": "a",
+          "t": 2.174
+        },
+        {
+          "w": "tarefa.",
+          "t": 2.351
+        }
+      ]
+    },
+    {
+      "ator": "filho",
+      "texto": "A sua também conta seus podres pros outros? Comenta aí!",
+      "dur": 3.9899999999999998,
+      "inicio": 27.195000000000004,
+      "palavras": [
+        {
+          "w": "A",
+          "t": 0
+        },
+        {
+          "w": "sua",
+          "t": 0.154
+        },
+        {
+          "w": "também",
+          "t": 0.384
+        },
+        {
+          "w": "conta",
+          "t": 0.845
+        },
+        {
+          "w": "seus",
+          "t": 1.229
+        },
+        {
+          "w": "podres",
+          "t": 1.536
+        },
+        {
+          "w": "pros",
+          "t": 1.997
+        },
+        {
+          "w": "outros?",
+          "t": 2.304
+        },
+        {
+          "w": "Comenta",
+          "t": 2.957
+        },
+        {
+          "w": "aí!",
+          "t": 3.494
+        }
+      ]
+    }
+  ]
+}

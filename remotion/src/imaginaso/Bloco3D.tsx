@@ -66,13 +66,13 @@ export const Boneco3D: React.FC<{
   social?: boolean; avental?: boolean; camisaCor?: string; calcaCor?: string; boneCor?: string; trico?: boolean; oculos?: boolean;
   barba?: number; pedra?: boolean; // barba 0..1 (cresce esperando); pedra = vira estátua cinza
   bracoE?: [number, number]; bracoD?: [number, number]; // [rotX, rotZ]
-  pernaE?: number; pernaD?: number; cabeca?: [number, number]; // [inclina, gira]
+  pernaE?: number; pernaD?: number; pernasOffset?: V3; cabeca?: [number, number]; // [inclina, gira]
   olhosBrilho?: number; segura?: React.ReactNode; seguraE?: React.ReactNode;
   gelo?: boolean; pele?: string; boca?: number; // boca: 0 fechada .. 1 aberta (fala)
   coroa?: boolean; casaco?: boolean; disfarce?: boolean;
 }> = ({ tipo, pos = [0, 0, 0], rotY = 0, esc = 1, expr = "feliz", bracoE = [0, -0.12], bracoD = [0, 0.12], pernaE = 0, pernaD = 0,
   cabeca = [0, 0], olhosBrilho = 0, segura, seguraE, gelo = false, pele: peleCor, boca = 0, coroa = false, casaco = false, disfarce = false,
-  social = false, avental = false, camisaCor, calcaCor, boneCor, trico = false, oculos = false, barba = 0, pedra = false }) => {
+  social = false, avental = false, camisaCor, calcaCor, boneCor, trico = false, oculos = false, barba = 0, pedra = false, pernasOffset = [0,0,0] }) => {
   const avo = tipo === "avo";
   const mae = tipo === "mae";
   const pai = tipo === "pai";
@@ -90,6 +90,7 @@ export const Boneco3D: React.FC<{
   return (
     <group position={pos} rotation={[0, rotY, 0]} scale={esc}>
       {/* pernas */}
+      <group position={pernasOffset}>
       {([[-0.28, pernaE], [0.28, pernaD]] as const).map(([x, r]) => (
         <group key={x} position={[x, 0.9, 0]} rotation={[r, 0, 0]}>
           {social ? (
@@ -103,6 +104,7 @@ export const Boneco3D: React.FC<{
         </group>
       ))}
       {/* tronco (o pai tem barriga) */}
+      </group>
       <Caixa p={[0, pai ? 1.44 : 1.42, 0]} s={pai ? [1.32, 1.12, 0.82] : [1.12, 1.05, 0.6]} cor={camisa} />
       {social && <Caixa p={[0, 1.6, 0.43]} s={[0.16, 0.6, 0.04]} cor={C3.vermelho} contorno={0.02} />}
       {avental && <Caixa p={[0, 1.3, 0.43]} s={[0.95, 1.0, 0.05]} cor="#e0364f" contorno={0.03} />}

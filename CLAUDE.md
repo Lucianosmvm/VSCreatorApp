@@ -178,3 +178,15 @@ Guia do estilo, roteiro e formato do plano: `docs/estilo-ti-ninja.md`.
 Quando o usuário pedir vídeo da vila / Mundo Pixelândia: sem narração, cenas filmadas do jogo
 (`node ferramentas/pixelandia/filmar.mjs`) e montadas em `remotion/src/pixelandia/`. Guia e continuação
 (novos inscritos sobre a vila salva): `docs/estilo-pixelandia.md`.
+
+## Canal "Imagina Só" (@imaginasoh) — Shorts 3D de bloco
+
+Quando o pedido for do Imagina Só ("e se…", "imagina só se…", mãe/pai/avó/filho em 3D de bloco), siga a skill
+`imagina-so` (`.claude/skills/imagina-so/SKILL.md`). Antes de qualquer roteiro, leia nela as **Diretrizes de retenção**
+(26/11/2026, da análise do canal):
+- Shorts de **32 s a 38 s**, sem pausas, direto para a sequência de situações engraçadas.
+- **"Mãe no controle"** em universos que o público conhece é o que mais retém (mãe dona do Roblox, motorista de Uber;
+  testar "dona da escola", "criadora do Minecraft"…). Marcas só na fala/título, nunca desenhadas.
+- **Melhor piada nos primeiros 3 segundos** (regra absurda ou frase típica de mãe já na fala 1).
+Direção editorial completa: `docs/imagina-so-direcao.md`. Estado e próximo número: tabela de vídeos na skill
+(o #13 "mãe jogando Roblox" está esperando créditos da ElevenLabs — não narre sem o usuário confirmar o saldo).

@@ -1,0 +1,359 @@
+{
+  "fps": 30,
+  "largura": 1080,
+  "altura": 1920,
+  "duracao": 33.6,
+  "estimada": true,
+  "projeto": {
+    "id": "imagina-so-14-mae-professora-mwyy61os",
+    "nome": "Imagina So 14 - Mae professora"
+  },
+  "legenda": {
+    "pos": 78,
+    "estilo": "outline"
+  },
+  "cenas": [
+    {
+      "inicio": 0,
+      "dur": 3.8850000000000002,
+      "texto": "Sua mãe virou professora. A bronca agora vale nota!",
+      "palavras": [
+        {
+          "w": "Sua",
+          "t": 0
+        },
+        {
+          "w": "mãe",
+          "t": 0.248
+        },
+        {
+          "w": "virou",
+          "t": 0.413
+        },
+        {
+          "w": "professora.",
+          "t": 0.826
+        },
+        {
+          "w": "A",
+          "t": 1.801
+        },
+        {
+          "w": "bronca",
+          "t": 1.966
+        },
+        {
+          "w": "agora",
+          "t": 2.462
+        },
+        {
+          "w": "vale",
+          "t": 2.875
+        },
+        {
+          "w": "nota!",
+          "t": 3.206
+        }
+      ],
+      "ator": "narrador",
+      "audio": "cena_000.wav"
+    },
+    {
+      "inicio": 3.8850000000000002,
+      "dur": 3.1500000000000004,
+      "texto": "Não tive tempo de fazer a tarefa!",
+      "palavras": [
+        {
+          "w": "Não",
+          "t": 0
+        },
+        {
+          "w": "tive",
+          "t": 0.212
+        },
+        {
+          "w": "tempo",
+          "t": 0.637
+        },
+        {
+          "w": "de",
+          "t": 1.167
+        },
+        {
+          "w": "fazer",
+          "t": 1.379
+        },
+        {
+          "w": "a",
+          "t": 1.91
+        },
+        {
+          "w": "tarefa!",
+          "t": 2.122
+        }
+      ],
+      "ator": "filho",
+      "audio": "cena_001.wav"
+    },
+    {
+      "inicio": 7.035,
+      "dur": 3.57,
+      "texto": "Mas pra jogar até de madrugada teve?",
+      "palavras": [
+        {
+          "w": "Mas",
+          "t": 0
+        },
+        {
+          "w": "pra",
+          "t": 0.339
+        },
+        {
+          "w": "jogar",
+          "t": 0.679
+        },
+        {
+          "w": "até",
+          "t": 1.244
+        },
+        {
+          "w": "de",
+          "t": 1.47
+        },
+        {
+          "w": "madrugada",
+          "t": 1.696
+        },
+        {
+          "w": "teve?",
+          "t": 2.714
+        }
+      ],
+      "ator": "mae",
+      "audio": "cena_002.wav"
+    },
+    {
+      "inicio": 10.605,
+      "dur": 1.8900000000000001,
+      "texto": "Posso beber água?",
+      "palavras": [
+        {
+          "w": "Posso",
+          "t": 0
+        },
+        {
+          "w": "beber",
+          "t": 0.571
+        },
+        {
+          "w": "água?",
+          "t": 1.142
+        }
+      ],
+      "ator": "filho",
+      "audio": "cena_003.wav"
+    },
+    {
+      "inicio": 12.495000000000001,
+      "dur": 2.8350000000000004,
+      "texto": "Pode. E lava o copo!",
+      "palavras": [
+        {
+          "w": "Pode.",
+          "t": 0
+        },
+        {
+          "w": "E",
+          "t": 0.78
+        },
+        {
+          "w": "lava",
+          "t": 1.049
+        },
+        {
+          "w": "o",
+          "t": 1.586
+        },
+        {
+          "w": "copo!",
+          "t": 1.855
+        }
+      ],
+      "ator": "mae",
+      "audio": "cena_004.wav"
+    },
+    {
+      "inicio": 15.330000000000002,
+      "dur": 3.2550000000000003,
+      "texto": "Tocou o sinal! Agora tô livre!",
+      "palavras": [
+        {
+          "w": "Tocou",
+          "t": 0
+        },
+        {
+          "w": "o",
+          "t": 0.553
+        },
+        {
+          "w": "sinal!",
+          "t": 0.775
+        },
+        {
+          "w": "Agora",
+          "t": 1.528
+        },
+        {
+          "w": "tô",
+          "t": 2.081
+        },
+        {
+          "w": "livre!",
+          "t": 2.302
+        }
+      ],
+      "ator": "filho",
+      "audio": "cena_005.wav"
+    },
+    {
+      "inicio": 18.585,
+      "dur": 3.9899999999999998,
+      "texto": "Acabou a aula. Começou a reunião de família!",
+      "palavras": [
+        {
+          "w": "Acabou",
+          "t": 0
+        },
+        {
+          "w": "a",
+          "t": 0.605
+        },
+        {
+          "w": "aula.",
+          "t": 0.806
+        },
+        {
+          "w": "Começou",
+          "t": 1.391
+        },
+        {
+          "w": "a",
+          "t": 1.996
+        },
+        {
+          "w": "reunião",
+          "t": 2.197
+        },
+        {
+          "w": "de",
+          "t": 2.802
+        },
+        {
+          "w": "família!",
+          "t": 3.004
+        }
+      ],
+      "ator": "mae",
+      "audio": "cena_006.wav"
+    },
+    {
+      "inicio": 22.575,
+      "dur": 1.8900000000000001,
+      "texto": "Eu também?",
+      "palavras": [
+        {
+          "w": "Eu",
+          "t": 0
+        },
+        {
+          "w": "também?",
+          "t": 0.384
+        }
+      ],
+      "ator": "pai",
+      "audio": "cena_007.wav"
+    },
+    {
+      "inicio": 24.465,
+      "dur": 3.6750000000000003,
+      "texto": "Recuperação de louça pros dois!",
+      "palavras": [
+        {
+          "w": "Recuperação",
+          "t": 0
+        },
+        {
+          "w": "de",
+          "t": 1.261
+        },
+        {
+          "w": "louça",
+          "t": 1.541
+        },
+        {
+          "w": "pros",
+          "t": 2.102
+        },
+        {
+          "w": "dois!",
+          "t": 2.662
+        }
+      ],
+      "ator": "mae",
+      "audio": "cena_008.wav"
+    },
+    {
+      "inicio": 28.14,
+      "dur": 5.460000000000001,
+      "texto": "Qual frase da sua mãe viraria regra nessa escola? Comenta aí!",
+      "palavras": [
+        {
+          "w": "Qual",
+          "t": 0
+        },
+        {
+          "w": "frase",
+          "t": 0.408
+        },
+        {
+          "w": "da",
+          "t": 0.917
+        },
+        {
+          "w": "sua",
+          "t": 1.121
+        },
+        {
+          "w": "mãe",
+          "t": 1.427
+        },
+        {
+          "w": "viraria",
+          "t": 1.631
+        },
+        {
+          "w": "regra",
+          "t": 2.345
+        },
+        {
+          "w": "nessa",
+          "t": 2.854
+        },
+        {
+          "w": "escola?",
+          "t": 3.364
+        },
+        {
+          "w": "Comenta",
+          "t": 4.159
+        },
+        {
+          "w": "aí!",
+          "t": 4.873
+        }
+      ],
+      "ator": "narrador",
+      "audio": "cena_009.wav"
+    }
+  ]
+}

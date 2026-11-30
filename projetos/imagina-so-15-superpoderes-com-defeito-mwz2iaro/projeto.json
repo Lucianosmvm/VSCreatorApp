@@ -1,0 +1,87 @@
+{
+  "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+  "elModel": "eleven_v4",
+  "elVelocidade": "0.92",
+  "elModo": "faixa",
+  "fps": "30",
+  "resolution": "1080x1920",
+  "transition": "0",
+  "globalPos": 80,
+  "globalStyle": "outline",
+  "frameCount": "11",
+  "motorRemotion": true,
+  "modoMascote": true,
+  "renderServidor": true,
+  "vidOn": false,
+  "appVersao": 2,
+  "nome": "Imagina So 15 - Superpoderes com defeito",
+  "frames": [
+    {
+      "id": "fmwz2iaro-0",
+      "prompt": "",
+      "text": "Você ficou invisível... mas a roupa continuou aparecendo!",
+      "narration": ""
+    },
+    {
+      "id": "fmwz2iaro-1",
+      "prompt": "",
+      "text": "E se seus superpoderes viessem com defeito?",
+      "narration": ""
+    },
+    {
+      "id": "fmwz2iaro-2",
+      "prompt": "",
+      "text": "Teletransporte! Você chega na escola em um segundo.",
+      "narration": ""
+    },
+    {
+      "id": "fmwz2iaro-3",
+      "prompt": "",
+      "text": "Sua mochila? Foi parar no banheiro. Boa sorte com a tarefa!",
+      "narration": ""
+    },
+    {
+      "id": "fmwz2iaro-4",
+      "prompt": "",
+      "text": "Ler pensamentos! Agora você vai descobrir as respostas da prova.",
+      "narration": ""
+    },
+    {
+      "id": "fmwz2iaro-5",
+      "prompt": "",
+      "text": "Mas a turma inteira só pensa na mesma musiquinha!",
+      "narration": ""
+    },
+    {
+      "id": "fmwz2iaro-6",
+      "prompt": "",
+      "text": "Superforça! Finalmente você consegue abrir aquele pote.",
+      "narration": ""
+    },
+    {
+      "id": "fmwz2iaro-7",
+      "prompt": "",
+      "text": "Só que a mesa não aguenta. E nem o chão!",
+      "narration": ""
+    },
+    {
+      "id": "fmwz2iaro-8",
+      "prompt": "",
+      "text": "Você volta na loja: Quero meu dinheiro de volta!",
+      "narration": ""
+    },
+    {
+      "id": "fmwz2iaro-9",
+      "prompt": "",
+      "text": "O vendedor fica invisível... mas esquece a roupa também!",
+      "narration": ""
+    },
+    {
+      "id": "fmwz2iaro-10",
+      "prompt": "",
+      "text": "Inventa um poder nos comentários. Quem responder escolhe o defeito!",
+      "narration": ""
+    }
+  ],
+  "salvoEm": "2026-11-27T14:20:14.020Z"
+}

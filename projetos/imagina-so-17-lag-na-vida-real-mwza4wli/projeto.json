@@ -1,0 +1,87 @@
+{
+  "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+  "elModel": "eleven_v4",
+  "elVelocidade": "0.92",
+  "elModo": "faixa",
+  "fps": "30",
+  "resolution": "1080x1920",
+  "transition": "0",
+  "globalPos": 80,
+  "globalStyle": "outline",
+  "frameCount": "11",
+  "motorRemotion": true,
+  "modoMascote": true,
+  "renderServidor": true,
+  "vidOn": false,
+  "appVersao": 2,
+  "nome": "Imagina So 17 - Lag na vida real",
+  "frames": [
+    {
+      "id": "fmwza4wli-0",
+      "prompt": "",
+      "text": "Você acordou com lag. Foi levantar... e atravessou o quarto!",
+      "narration": ""
+    },
+    {
+      "id": "fmwza4wli-1",
+      "prompt": "",
+      "text": "Pegou água. A mão chegou depois do copo.",
+      "narration": ""
+    },
+    {
+      "id": "fmwza4wli-2",
+      "prompt": "",
+      "text": "Correu pra escola. As pernas foram. Você ficou.",
+      "narration": ""
+    },
+    {
+      "id": "fmwza4wli-3",
+      "prompt": "",
+      "text": "Na chamada, você tentou responder. Não saiu nada.",
+      "narration": ""
+    },
+    {
+      "id": "fmwza4wli-4",
+      "prompt": "",
+      "text": "Mas sua voz só saiu no recreio.",
+      "narration": ""
+    },
+    {
+      "id": "fmwza4wli-5",
+      "prompt": "",
+      "text": "Presente! Todo mundo olhou. Você tava sozinho no balanço.",
+      "narration": ""
+    },
+    {
+      "id": "fmwza4wli-6",
+      "prompt": "",
+      "text": "Voltou pra casa: preciso acabar com esse lag!",
+      "narration": ""
+    },
+    {
+      "id": "fmwza4wli-7",
+      "prompt": "",
+      "text": "No computador: pra resolver, reinicie o sistema.",
+      "narration": ""
+    },
+    {
+      "id": "fmwza4wli-8",
+      "prompt": "",
+      "text": "Você clicou. A tela apagou. E o mundo também.",
+      "narration": ""
+    },
+    {
+      "id": "fmwza4wli-9",
+      "prompt": "",
+      "text": "Acordou na cama. Olhou o calendário.",
+      "narration": ""
+    },
+    {
+      "id": "fmwza4wli-10",
+      "prompt": "",
+      "text": "Não! Segunda-feira de novo?!",
+      "narration": ""
+    }
+  ],
+  "salvoEm": "2026-11-27T17:57:13.857Z"
+}

@@ -1,0 +1,61 @@
+{
+  "duracao": 35.435,
+  "cenas": [
+    {
+      "inicio": 0.1,
+      "dur": 3.657142857142857,
+      "texto": "Você ficou invisível... mas a roupa continuou aparecendo!"
+    },
+    {
+      "inicio": 3.757142857142857,
+      "dur": 2.361904761904762,
+      "texto": "E se seus superpoderes viessem com defeito?"
+    },
+    {
+      "inicio": 6.119047619047619,
+      "dur": 3.1238095238095234,
+      "texto": "Teletransporte! Você chega na escola em um segundo."
+    },
+    {
+      "inicio": 9.242857142857142,
+      "dur": 3.5809523809523807,
+      "texto": "Sua mochila? Foi parar no banheiro. Boa sorte com a tarefa!"
+    },
+    {
+      "inicio": 12.823809523809523,
+      "dur": 3.8857142857142857,
+      "texto": "Ler pensamentos! Agora você vai descobrir as respostas da prova."
+    },
+    {
+      "inicio": 16.70952380952381,
+      "dur": 2.9714285714285715,
+      "texto": "Mas a turma inteira só pensa na mesma musiquinha!"
+    },
+    {
+      "inicio": 19.68095238095238,
+      "dur": 3.5047619047619047,
+      "texto": "Superforça! Finalmente você consegue abrir aquele pote."
+    },
+    {
+      "inicio": 23.185714285714283,
+      "dur": 2.5904761904761906,
+      "texto": "Só que a mesa não aguenta. E nem o chão!"
+    },
+    {
+      "inicio": 25.776190476190475,
+      "dur": 2.6666666666666665,
+      "texto": "Você volta na loja: Quero meu dinheiro de volta!"
+    },
+    {
+      "inicio": 28.442857142857143,
+      "dur": 3.5047619047619047,
+      "texto": "O vendedor fica invisível... mas esquece a roupa também!"
+    },
+    {
+      "inicio": 31.94761904761905,
+      "dur": 3.276190476190476,
+      "texto": "Inventa um poder nos comentários. Quem responder escolhe o defeito!"
+    }
+  ],
+  "vel": 1.05
+}

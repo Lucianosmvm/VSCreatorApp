@@ -1,0 +1,507 @@
+{
+  "fps": 30,
+  "largura": 1080,
+  "altura": 1920,
+  "duracao": 37.8,
+  "projeto": {
+    "id": "imagina-so-15-superpoderes-com-defeito-mwz2iaro",
+    "nome": "Imagina So 15 - Superpoderes com defeito"
+  },
+  "legenda": {
+    "pos": 67,
+    "estilo": "outline"
+  },
+  "cenas": [
+    {
+      "texto": "Você ficou invisível... mas a roupa continuou aparecendo!",
+      "inicio": 0,
+      "dur": 2.94,
+      "palavras": [
+        {
+          "w": "Você",
+          "t": 0
+        },
+        {
+          "w": "ficou",
+          "t": 0.2164705882352941
+        },
+        {
+          "w": "invisível...",
+          "t": 0.48705882352941177
+        },
+        {
+          "w": "mas",
+          "t": 1.136470588235294
+        },
+        {
+          "w": "a",
+          "t": 1.2988235294117645
+        },
+        {
+          "w": "roupa",
+          "t": 1.4070588235294115
+        },
+        {
+          "w": "continuou",
+          "t": 1.677647058823529
+        },
+        {
+          "w": "aparecendo!",
+          "t": 2.164705882352941
+        }
+      ],
+      "visual": "Filho some em um poof; uniforme vazio continua correndo e os amigos se assustam. Close do espaço vazio onde deveria estar o rosto.",
+      "audio": ""
+    },
+    {
+      "texto": "E se seus superpoderes viessem com defeito?",
+      "inicio": 2.94,
+      "dur": 2.7300000000000004,
+      "palavras": [
+        {
+          "w": "E",
+          "t": 0
+        },
+        {
+          "w": "se",
+          "t": 0.13421052631578947
+        },
+        {
+          "w": "seus",
+          "t": 0.26842105263157895
+        },
+        {
+          "w": "superpoderes",
+          "t": 0.5368421052631579
+        },
+        {
+          "w": "viessem",
+          "t": 1.342105263157895
+        },
+        {
+          "w": "com",
+          "t": 1.8118421052631581
+        },
+        {
+          "w": "defeito?",
+          "t": 2.0131578947368425
+        }
+      ],
+      "visual": "Filho reaparece; cartões de habilidades com carimbo DEFEITO. A roupa vazia é a promessa visual da virada.",
+      "audio": ""
+    },
+    {
+      "texto": "Teletransporte! Você chega na escola em um segundo.",
+      "inicio": 5.67,
+      "dur": 3.3600000000000003,
+      "palavras": [
+        {
+          "w": "Teletransporte!",
+          "t": 0
+        },
+        {
+          "w": "Você",
+          "t": 1.084090909090909
+        },
+        {
+          "w": "chega",
+          "t": 1.3731818181818183
+        },
+        {
+          "w": "na",
+          "t": 1.7345454545454546
+        },
+        {
+          "w": "escola",
+          "t": 1.8790909090909094
+        },
+        {
+          "w": "em",
+          "t": 2.312727272727273
+        },
+        {
+          "w": "um",
+          "t": 2.4572727272727275
+        },
+        {
+          "w": "segundo.",
+          "t": 2.601818181818182
+        }
+      ],
+      "visual": "Portal engole o menino e ele aparece na sala; mochila permanece no ponto de partida e some por outro portal.",
+      "audio": ""
+    },
+    {
+      "texto": "Sua mochila? Foi parar no banheiro. Boa sorte com a tarefa!",
+      "inicio": 9.030000000000001,
+      "dur": 3.9899999999999998,
+      "palavras": [
+        {
+          "w": "Sua",
+          "t": 0
+        },
+        {
+          "w": "mochila?",
+          "t": 0.22859999999999997
+        },
+        {
+          "w": "Foi",
+          "t": 0.8382
+        },
+        {
+          "w": "parar",
+          "t": 1.0668
+        },
+        {
+          "w": "no",
+          "t": 1.4478
+        },
+        {
+          "w": "banheiro.",
+          "t": 1.6001999999999998
+        },
+        {
+          "w": "Boa",
+          "t": 2.2859999999999996
+        },
+        {
+          "w": "sorte",
+          "t": 2.5145999999999997
+        },
+        {
+          "w": "com",
+          "t": 2.8956
+        },
+        {
+          "w": "a",
+          "t": 3.1241999999999996
+        },
+        {
+          "w": "tarefa!",
+          "t": 3.2765999999999997
+        }
+      ],
+      "visual": "Corte para banheiro: mochila surge sobre o vaso, filho olha pela porta e reage. Sem pessoas usando o banheiro.",
+      "audio": ""
+    },
+    {
+      "texto": "Ler pensamentos! Agora você vai descobrir as respostas da prova.",
+      "inicio": 13.020000000000001,
+      "dur": 3.9899999999999998,
+      "palavras": [
+        {
+          "w": "Ler",
+          "t": 0
+        },
+        {
+          "w": "pensamentos!",
+          "t": 0.2078181818181818
+        },
+        {
+          "w": "Agora",
+          "t": 1.0390909090909088
+        },
+        {
+          "w": "você",
+          "t": 1.3854545454545453
+        },
+        {
+          "w": "vai",
+          "t": 1.6625454545454543
+        },
+        {
+          "w": "descobrir",
+          "t": 1.8703636363636362
+        },
+        {
+          "w": "as",
+          "t": 2.4938181818181815
+        },
+        {
+          "w": "respostas",
+          "t": 2.6323636363636362
+        },
+        {
+          "w": "da",
+          "t": 3.2558181818181815
+        },
+        {
+          "w": "prova.",
+          "t": 3.394363636363636
+        }
+      ],
+      "visual": "Filho se concentra na prova; câmera se aproxima, ondas de leitura mental se espalham até os colegas.",
+      "audio": ""
+    },
+    {
+      "texto": "Mas a turma inteira só pensa na mesma musiquinha!",
+      "inicio": 17.01,
+      "dur": 3.465,
+      "palavras": [
+        {
+          "w": "Mas",
+          "t": 0
+        },
+        {
+          "w": "a",
+          "t": 0.2346428571428571
+        },
+        {
+          "w": "turma",
+          "t": 0.3910714285714285
+        },
+        {
+          "w": "inteira",
+          "t": 0.782142857142857
+        },
+        {
+          "w": "só",
+          "t": 1.3296428571428571
+        },
+        {
+          "w": "pensa",
+          "t": 1.4860714285714285
+        },
+        {
+          "w": "na",
+          "t": 1.8771428571428568
+        },
+        {
+          "w": "mesma",
+          "t": 2.0335714285714284
+        },
+        {
+          "w": "musiquinha!",
+          "t": 2.424642857142857
+        }
+      ],
+      "visual": "Três colegas balançam a cabeça em sincronia com a mesma melodia; balões mostram notas iguais, filho desespera.",
+      "audio": ""
+    },
+    {
+      "texto": "Superforça! Finalmente você consegue abrir aquele pote.",
+      "inicio": 20.475,
+      "dur": 3.2550000000000003,
+      "palavras": [
+        {
+          "w": "Superforça!",
+          "t": 0
+        },
+        {
+          "w": "Finalmente",
+          "t": 0.6903061224489796
+        },
+        {
+          "w": "você",
+          "t": 1.3178571428571428
+        },
+        {
+          "w": "consegue",
+          "t": 1.5688775510204083
+        },
+        {
+          "w": "abrir",
+          "t": 2.070918367346939
+        },
+        {
+          "w": "aquele",
+          "t": 2.3846938775510202
+        },
+        {
+          "w": "pote.",
+          "t": 2.7612244897959184
+        }
+      ],
+      "visual": "Filho força a tampa, ganha músculos sugeridos pela escala dos braços e abre o pote; tampa voa.",
+      "audio": ""
+    },
+    {
+      "texto": "Só que a mesa não aguenta. E nem o chão!",
+      "inicio": 23.73,
+      "dur": 3.57,
+      "palavras": [
+        {
+          "w": "Só",
+          "t": 0
+        },
+        {
+          "w": "que",
+          "t": 0.19941176470588234
+        },
+        {
+          "w": "a",
+          "t": 0.49852941176470583
+        },
+        {
+          "w": "mesa",
+          "t": 0.6979411764705882
+        },
+        {
+          "w": "não",
+          "t": 1.0967647058823529
+        },
+        {
+          "w": "aguenta.",
+          "t": 1.3958823529411764
+        },
+        {
+          "w": "E",
+          "t": 2.1935294117647057
+        },
+        {
+          "w": "nem",
+          "t": 2.3929411764705883
+        },
+        {
+          "w": "o",
+          "t": 2.692058823529411
+        },
+        {
+          "w": "chão!",
+          "t": 2.891470588235294
+        }
+      ],
+      "visual": "Mesa se parte, rachaduras aparecem no piso, menino afunda num buraco de desenho animado com pote intacto.",
+      "audio": ""
+    },
+    {
+      "texto": "Você volta na loja: Quero meu dinheiro de volta!",
+      "inicio": 27.3,
+      "dur": 3.3600000000000003,
+      "palavras": [
+        {
+          "w": "Você",
+          "t": 0
+        },
+        {
+          "w": "volta",
+          "t": 0.31800000000000006
+        },
+        {
+          "w": "na",
+          "t": 0.7155
+        },
+        {
+          "w": "loja:",
+          "t": 0.8745000000000002
+        },
+        {
+          "w": "Quero",
+          "t": 1.2720000000000002
+        },
+        {
+          "w": "meu",
+          "t": 1.6695000000000002
+        },
+        {
+          "w": "dinheiro",
+          "t": 1.908
+        },
+        {
+          "w": "de",
+          "t": 2.5440000000000005
+        },
+        {
+          "w": "volta!",
+          "t": 2.703
+        }
+      ],
+      "visual": "Volta ao vendedor da loja de poderes; menino exige reembolso e aponta o pote. Vendedor tenta disfarçar.",
+      "audio": ""
+    },
+    {
+      "texto": "O vendedor fica invisível... mas esquece a roupa também!",
+      "inicio": 30.66,
+      "dur": 3.57,
+      "palavras": [
+        {
+          "w": "O",
+          "t": 0
+        },
+        {
+          "w": "vendedor",
+          "t": 0.1356
+        },
+        {
+          "w": "fica",
+          "t": 0.6779999999999999
+        },
+        {
+          "w": "invisível...",
+          "t": 0.9492
+        },
+        {
+          "w": "mas",
+          "t": 1.7628
+        },
+        {
+          "w": "esquece",
+          "t": 1.9661999999999997
+        },
+        {
+          "w": "a",
+          "t": 2.4408
+        },
+        {
+          "w": "roupa",
+          "t": 2.5763999999999996
+        },
+        {
+          "w": "também!",
+          "t": 2.9153999999999995
+        }
+      ],
+      "visual": "Vendedor desaparece; roupa verde fica andando sozinha, menino aponta e reconhece o defeito.",
+      "audio": ""
+    },
+    {
+      "texto": "Inventa um poder nos comentários. Quem responder escolhe o defeito!",
+      "inicio": 34.23,
+      "dur": 3.57,
+      "palavras": [
+        {
+          "w": "Inventa",
+          "t": 0
+        },
+        {
+          "w": "um",
+          "t": 0.40220338983050846
+        },
+        {
+          "w": "poder",
+          "t": 0.5171186440677966
+        },
+        {
+          "w": "nos",
+          "t": 0.8044067796610169
+        },
+        {
+          "w": "comentários.",
+          "t": 0.9767796610169491
+        },
+        {
+          "w": "Quem",
+          "t": 1.6662711864406778
+        },
+        {
+          "w": "responder",
+          "t": 1.8961016949152538
+        },
+        {
+          "w": "escolhe",
+          "t": 2.4132203389830504
+        },
+        {
+          "w": "o",
+          "t": 2.8154237288135593
+        },
+        {
+          "w": "defeito!",
+          "t": 2.9303389830508473
+        }
+      ],
+      "visual": "Menino apresenta poder + defeito em comentários; uniforme vazio corre até a câmera, repetindo o enquadramento inicial.",
+      "audio": ""
+    }
+  ]
+}

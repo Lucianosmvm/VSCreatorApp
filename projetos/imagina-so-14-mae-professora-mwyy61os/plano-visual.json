@@ -1,0 +1,146 @@
+{
+  "episodio": 14,
+  "versao": 4,
+  "projeto": "imagina-so-14-mae-professora-mwyy61os",
+  "status": "exportado-narrado",
+  "composicao": "imagina-so-14-v4-3d",
+  "aprovacaoVisualPendente": false,
+  "narracao": {
+    "status": "concluida",
+    "voz": "BY2YHOQTNuJ2oMUKv3Kg",
+    "modelo": "eleven_v4",
+    "velocidade": "0.92",
+    "velocidadeMontagem": 1.05,
+    "duracaoFonte": 39.36,
+    "blocosGerados": 1,
+    "saldoVerificadoAntesDaGeracao": true
+  },
+  "origemRoteiro": "Texto integral fornecido pelo usuário; preservar falas, ordem, maiúsculas e interjeições.",
+  "duracaoEstimada": 44.099999999999994,
+  "cenas": [
+    {
+      "ator": "narrador",
+      "tom": "empolgado",
+      "texto": "Imagina se sua mãe fosse sua professora! Você provavelmente acharia que teria um CHEAT na escola, né?"
+    },
+    {
+      "ator": "colega",
+      "tom": "",
+      "texto": "Mano! Pede pra ela cancelar a prova!"
+    },
+    {
+      "ator": "filho",
+      "tom": "confiante",
+      "texto": "Deixa comigo!"
+    },
+    {
+      "ator": "mae",
+      "tom": "",
+      "texto": "Filho, cadê sua tarefa?"
+    },
+    {
+      "ator": "filho",
+      "tom": "",
+      "texto": "Esqueci em casa!"
+    },
+    {
+      "ator": "mae",
+      "tom": "",
+      "texto": "Mentira! EU MORO LÁ!"
+    },
+    {
+      "ator": "narrador",
+      "tom": "irônico",
+      "texto": "É... parece que seu cheat não funcionou!"
+    },
+    {
+      "ator": "mae",
+      "tom": "",
+      "texto": "Turma, prova surpresa!"
+    },
+    {
+      "ator": "filho",
+      "tom": "cara de anjinho",
+      "texto": "Mãezinha, lembra que sou seu filho favorito?"
+    },
+    {
+      "ator": "mae",
+      "tom": "",
+      "texto": "Você é meu único filho!"
+    },
+    {
+      "ator": "filho",
+      "tom": "",
+      "texto": "Então minhas chances são boas!"
+    },
+    {
+      "ator": "mae",
+      "tom": "",
+      "texto": "Sua nota é que não vai ser!"
+    },
+    {
+      "ator": "narrador",
+      "tom": "",
+      "texto": "Mas você finalmente estaria livre, certo?"
+    },
+    {
+      "ator": "filho",
+      "tom": "comemorando",
+      "texto": "LIBERDADEEEE!"
+    },
+    {
+      "ator": "mae",
+      "tom": "",
+      "texto": "Vamos pra casa, filho!"
+    },
+    {
+      "ator": "colega",
+      "tom": "rindo",
+      "texto": "MANO, VOCÊ MORA COM A PROFESSORA!"
+    },
+    {
+      "ator": "filho",
+      "tom": "desesperado",
+      "texto": "NÃÃÃÃÃO!"
+    },
+    {
+      "ator": "narrador",
+      "tom": "",
+      "texto": "E aí, você sobreviveria se sua mãe fosse sua professora? Comenta aí!"
+    }
+  ],
+  "eventos": [
+    {
+      "antesDaCena": 13,
+      "acao": "Sinal da saída; efeito sonoro, sem fala adicional."
+    }
+  ],
+  "versoesAnteriores": "Preservadas; V4 substitui os roteiros anteriores.",
+  "voz": {
+    "id": "BY2YHOQTNuJ2oMUKv3Kg",
+    "modelo": "eleven_v4",
+    "velocidade": "0.92"
+  },
+  "previa": {
+    "arquivo": "exportacoes/imagina-so/imagina-so-14-mae-professora-PREVIA-v4.mp4",
+    "duracao": 44.117,
+    "resolucao": "720x1280",
+    "narracao": false
+  },
+  "validacao": {
+    "typescript": "aprovado",
+    "quadros": 36,
+    "decodificacaoIntegral": "aprovada",
+    "picoDB": -3,
+    "cards": 18
+  },
+  "aprovacaoVisual": "Usuário aprovou e autorizou: pode narrar.",
+  "exportacao": {
+    "arquivo": "remotion/out/imagina-so-14-v4-3d.mp4",
+    "entrega": "exportacoes/imagina-so/imagina-so-14-mae-professora-3d-v4.mp4",
+    "duracao": 37.803,
+    "resolucao": "1080x1920",
+    "quando": "2026-11-27T13:54:50.408Z"
+  },
+  "publicacao": "pendente"
+}

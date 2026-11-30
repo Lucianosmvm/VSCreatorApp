@@ -1,0 +1,689 @@
+{
+  "fps": 30,
+  "largura": 1080,
+  "altura": 1920,
+  "duracao": 52.710000000000015,
+  "estimada": true,
+  "cenas": [
+    {
+      "ator": "filho",
+      "texto": "Bom dia, tia!",
+      "inicio": 0,
+      "dur": 1.3650000000000002,
+      "palavras": [
+        {
+          "w": "Bom",
+          "t": 0
+        },
+        {
+          "w": "dia,",
+          "t": 0.306
+        },
+        {
+          "w": "tia!",
+          "t": 0.714
+        }
+      ]
+    },
+    {
+      "ator": "mae",
+      "texto": "Tia? Pra pedir dinheiro, você lembra que eu sou mãe!",
+      "inicio": 1.3650000000000002,
+      "dur": 3.57,
+      "palavras": [
+        {
+          "w": "Tia?",
+          "t": 0
+        },
+        {
+          "w": "Pra",
+          "t": 0.395
+        },
+        {
+          "w": "pedir",
+          "t": 0.623
+        },
+        {
+          "w": "dinheiro,",
+          "t": 1.003
+        },
+        {
+          "w": "você",
+          "t": 1.687
+        },
+        {
+          "w": "lembra",
+          "t": 1.991
+        },
+        {
+          "w": "que",
+          "t": 2.447
+        },
+        {
+          "w": "eu",
+          "t": 2.675
+        },
+        {
+          "w": "sou",
+          "t": 2.827
+        },
+        {
+          "w": "mãe!",
+          "t": 3.055
+        }
+      ]
+    },
+    {
+      "ator": "colega",
+      "texto": "Nossa, professora. Já chegou brigando?",
+      "inicio": 4.9350000000000005,
+      "dur": 2.52,
+      "palavras": [
+        {
+          "w": "Nossa,",
+          "t": 0
+        },
+        {
+          "w": "professora.",
+          "t": 0.396
+        },
+        {
+          "w": "Já",
+          "t": 1.2
+        },
+        {
+          "w": "chegou",
+          "t": 1.332
+        },
+        {
+          "w": "brigando?",
+          "t": 1.727
+        }
+      ]
+    },
+    {
+      "ator": "mae",
+      "texto": "Em casa, mando guardar roupa. Aqui, mando guardar celular.",
+      "inicio": 7.455,
+      "dur": 3.7800000000000002,
+      "palavras": [
+        {
+          "w": "Em",
+          "t": 0
+        },
+        {
+          "w": "casa,",
+          "t": 0.14
+        },
+        {
+          "w": "mando",
+          "t": 0.489
+        },
+        {
+          "w": "guardar",
+          "t": 0.838
+        },
+        {
+          "w": "roupa.",
+          "t": 1.327
+        },
+        {
+          "w": "Aqui,",
+          "t": 1.83
+        },
+        {
+          "w": "mando",
+          "t": 2.179
+        },
+        {
+          "w": "guardar",
+          "t": 2.528
+        },
+        {
+          "w": "celular.",
+          "t": 3.017
+        }
+      ]
+    },
+    {
+      "ator": "filho",
+      "texto": "Mudou só o endereço da bronca.",
+      "inicio": 11.235,
+      "dur": 2.415,
+      "palavras": [
+        {
+          "w": "Mudou",
+          "t": 0
+        },
+        {
+          "w": "só",
+          "t": 0.422
+        },
+        {
+          "w": "o",
+          "t": 0.591
+        },
+        {
+          "w": "endereço",
+          "t": 0.759
+        },
+        {
+          "w": "da",
+          "t": 1.434
+        },
+        {
+          "w": "bronca.",
+          "t": 1.603
+        }
+      ]
+    },
+    {
+      "ator": "mae",
+      "texto": "E você veio junto pra não perder nenhuma!",
+      "inicio": 13.649999999999999,
+      "dur": 2.8350000000000004,
+      "palavras": [
+        {
+          "w": "E",
+          "t": 0
+        },
+        {
+          "w": "você",
+          "t": 0.15
+        },
+        {
+          "w": "veio",
+          "t": 0.45
+        },
+        {
+          "w": "junto",
+          "t": 0.75
+        },
+        {
+          "w": "pra",
+          "t": 1.125
+        },
+        {
+          "w": "não",
+          "t": 1.35
+        },
+        {
+          "w": "perder",
+          "t": 1.575
+        },
+        {
+          "w": "nenhuma!",
+          "t": 2.025
+        }
+      ]
+    },
+    {
+      "ator": "colega",
+      "texto": "Calma, professora. Assim a senhora vai ficar sem voz.",
+      "inicio": 16.485,
+      "dur": 3.6750000000000003,
+      "palavras": [
+        {
+          "w": "Calma,",
+          "t": 0
+        },
+        {
+          "w": "professora.",
+          "t": 0.441
+        },
+        {
+          "w": "Assim",
+          "t": 1.337
+        },
+        {
+          "w": "a",
+          "t": 1.704
+        },
+        {
+          "w": "senhora",
+          "t": 1.851
+        },
+        {
+          "w": "vai",
+          "t": 2.365
+        },
+        {
+          "w": "ficar",
+          "t": 2.585
+        },
+        {
+          "w": "sem",
+          "t": 2.953
+        },
+        {
+          "w": "voz.",
+          "t": 3.173
+        }
+      ]
+    },
+    {
+      "ator": "mae",
+      "texto": "Então aproveita e testa ficar sem falar.",
+      "inicio": 20.16,
+      "dur": 2.8350000000000004,
+      "palavras": [
+        {
+          "w": "Então",
+          "t": 0
+        },
+        {
+          "w": "aproveita",
+          "t": 0.375
+        },
+        {
+          "w": "e",
+          "t": 1.05
+        },
+        {
+          "w": "testa",
+          "t": 1.2
+        },
+        {
+          "w": "ficar",
+          "t": 1.575
+        },
+        {
+          "w": "sem",
+          "t": 1.95
+        },
+        {
+          "w": "falar.",
+          "t": 2.175
+        }
+      ]
+    },
+    {
+      "ator": "filho",
+      "texto": "Mãe, meu lápis sumiu.",
+      "inicio": 22.995,
+      "dur": 2.1,
+      "palavras": [
+        {
+          "w": "Mãe,",
+          "t": 0
+        },
+        {
+          "w": "meu",
+          "t": 0.413
+        },
+        {
+          "w": "lápis",
+          "t": 0.722
+        },
+        {
+          "w": "sumiu.",
+          "t": 1.238
+        }
+      ]
+    },
+    {
+      "ator": "mae",
+      "texto": "Você procurou ou só passeou os olhos?",
+      "inicio": 25.095000000000002,
+      "dur": 2.7300000000000004,
+      "palavras": [
+        {
+          "w": "Você",
+          "t": 0
+        },
+        {
+          "w": "procurou",
+          "t": 0.324
+        },
+        {
+          "w": "ou",
+          "t": 0.973
+        },
+        {
+          "w": "só",
+          "t": 1.135
+        },
+        {
+          "w": "passeou",
+          "t": 1.297
+        },
+        {
+          "w": "os",
+          "t": 1.864
+        },
+        {
+          "w": "olhos?",
+          "t": 2.026
+        }
+      ]
+    },
+    {
+      "ator": "filho",
+      "texto": "Já olhei tudo. Não tá em lugar nenhum!",
+      "inicio": 27.825000000000003,
+      "dur": 2.94,
+      "palavras": [
+        {
+          "w": "Já",
+          "t": 0
+        },
+        {
+          "w": "olhei",
+          "t": 0.169
+        },
+        {
+          "w": "tudo.",
+          "t": 0.591
+        },
+        {
+          "w": "Não",
+          "t": 1.114
+        },
+        {
+          "w": "tá",
+          "t": 1.368
+        },
+        {
+          "w": "em",
+          "t": 1.537
+        },
+        {
+          "w": "lugar",
+          "t": 1.706
+        },
+        {
+          "w": "nenhum!",
+          "t": 2.128
+        }
+      ]
+    },
+    {
+      "ator": "mae",
+      "texto": "Se eu chegar aí, você vai procurar até o ano que vem.",
+      "inicio": 30.765000000000004,
+      "dur": 4.305,
+      "palavras": [
+        {
+          "w": "Se",
+          "t": 0
+        },
+        {
+          "w": "eu",
+          "t": 0.189
+        },
+        {
+          "w": "chegar",
+          "t": 0.379
+        },
+        {
+          "w": "aí,",
+          "t": 0.947
+        },
+        {
+          "w": "você",
+          "t": 1.231
+        },
+        {
+          "w": "vai",
+          "t": 1.61
+        },
+        {
+          "w": "procurar",
+          "t": 1.894
+        },
+        {
+          "w": "até",
+          "t": 2.651
+        },
+        {
+          "w": "o",
+          "t": 2.935
+        },
+        {
+          "w": "ano",
+          "t": 3.125
+        },
+        {
+          "w": "que",
+          "t": 3.409
+        },
+        {
+          "w": "vem.",
+          "t": 3.693
+        }
+      ]
+    },
+    {
+      "ator": "mae",
+      "texto": "Olha atrás da sua orelha, detetive.",
+      "inicio": 35.07000000000001,
+      "dur": 2.625,
+      "palavras": [
+        {
+          "w": "Olha",
+          "t": 0
+        },
+        {
+          "w": "atrás",
+          "t": 0.321
+        },
+        {
+          "w": "da",
+          "t": 0.723
+        },
+        {
+          "w": "sua",
+          "t": 0.883
+        },
+        {
+          "w": "orelha,",
+          "t": 1.124
+        },
+        {
+          "w": "detetive.",
+          "t": 1.686
+        }
+      ]
+    },
+    {
+      "ator": "filho",
+      "texto": "Ah. Eu tava guardando pra não perder.",
+      "inicio": 37.69500000000001,
+      "dur": 2.7300000000000004,
+      "palavras": [
+        {
+          "w": "Ah.",
+          "t": 0
+        },
+        {
+          "w": "Eu",
+          "t": 0.328
+        },
+        {
+          "w": "tava",
+          "t": 0.484
+        },
+        {
+          "w": "guardando",
+          "t": 0.797
+        },
+        {
+          "w": "pra",
+          "t": 1.5
+        },
+        {
+          "w": "não",
+          "t": 1.735
+        },
+        {
+          "w": "perder.",
+          "t": 1.969
+        }
+      ]
+    },
+    {
+      "ator": "mae",
+      "texto": "Muito bem guardado. Nem o dono acha.",
+      "inicio": 40.42500000000001,
+      "dur": 2.7300000000000004,
+      "palavras": [
+        {
+          "w": "Muito",
+          "t": 0
+        },
+        {
+          "w": "bem",
+          "t": 0.391
+        },
+        {
+          "w": "guardado.",
+          "t": 0.625
+        },
+        {
+          "w": "Nem",
+          "t": 1.422
+        },
+        {
+          "w": "o",
+          "t": 1.657
+        },
+        {
+          "w": "dono",
+          "t": 1.813
+        },
+        {
+          "w": "acha.",
+          "t": 2.126
+        }
+      ]
+    },
+    {
+      "ator": "colega",
+      "texto": "Vai levar todos esses cadernos pra casa?",
+      "inicio": 43.155000000000015,
+      "dur": 2.7300000000000004,
+      "palavras": [
+        {
+          "w": "Vai",
+          "t": 0
+        },
+        {
+          "w": "levar",
+          "t": 0.222
+        },
+        {
+          "w": "todos",
+          "t": 0.593
+        },
+        {
+          "w": "esses",
+          "t": 0.964
+        },
+        {
+          "w": "cadernos",
+          "t": 1.335
+        },
+        {
+          "w": "pra",
+          "t": 1.928
+        },
+        {
+          "w": "casa?",
+          "t": 2.15
+        }
+      ]
+    },
+    {
+      "ator": "filho",
+      "texto": "Não. Vou morar dentro da mochila pra ficar perto da tarefa.",
+      "inicio": 45.88500000000002,
+      "dur": 3.8850000000000002,
+      "palavras": [
+        {
+          "w": "Não.",
+          "t": 0
+        },
+        {
+          "w": "Vou",
+          "t": 0.381
+        },
+        {
+          "w": "morar",
+          "t": 0.601
+        },
+        {
+          "w": "dentro",
+          "t": 0.967
+        },
+        {
+          "w": "da",
+          "t": 1.406
+        },
+        {
+          "w": "mochila",
+          "t": 1.553
+        },
+        {
+          "w": "pra",
+          "t": 2.066
+        },
+        {
+          "w": "ficar",
+          "t": 2.285
+        },
+        {
+          "w": "perto",
+          "t": 2.652
+        },
+        {
+          "w": "da",
+          "t": 3.018
+        },
+        {
+          "w": "tarefa.",
+          "t": 3.164
+        }
+      ]
+    },
+    {
+      "ator": "filho",
+      "texto": "A sua mãe também acha tudo? Comenta aí!",
+      "inicio": 49.77000000000002,
+      "dur": 2.94,
+      "palavras": [
+        {
+          "w": "A",
+          "t": 0
+        },
+        {
+          "w": "sua",
+          "t": 0.159
+        },
+        {
+          "w": "mãe",
+          "t": 0.398
+        },
+        {
+          "w": "também",
+          "t": 0.637
+        },
+        {
+          "w": "acha",
+          "t": 1.115
+        },
+        {
+          "w": "tudo?",
+          "t": 1.434
+        },
+        {
+          "w": "Comenta",
+          "t": 1.928
+        },
+        {
+          "w": "aí!",
+          "t": 2.485
+        }
+      ]
+    }
+  ]
+}

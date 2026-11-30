@@ -16,6 +16,15 @@ import { ImaginaSoMaeGameplay3D, MAE_GAMEPLAY_DUR } from "./imaginaso/MaeFlorest
 import { ImaginaSoUber3D, UBER_3D_DUR } from "./imaginaso/MaeUber3D";
 import { ImaginaSoInternet3D, INTERNET_3D_DUR } from "./imaginaso/Internet3D";
 import { ImaginaSoDinos3D, DINOS_3D_DUR } from "./imaginaso/Dinos3D";
+import { ImaginaSoProfessora3D, PROFESSORA_DUR } from "./imaginaso/MaeProfessora3D";
+import { ImaginaSoProfessoraV2Previa, PROFESSORA_V2_PREVIA_DUR } from "./imaginaso/MaeProfessoraV2";
+import { ImaginaSoProfessoraV3Previa, PROFESSORA_V3_PREVIA_DUR } from "./imaginaso/MaeProfessoraV3";
+import { ImaginaSoProfessoraV4Previa, PROFESSORA_V4_PREVIA_DUR } from "./imaginaso/MaeProfessoraV4";
+import { ImaginaSoPoderes3D, PODERES_DUR } from "./imaginaso/PoderesDefeito3D";
+import { ImaginaSoFuturo3D, FUTURO_DUR } from "./imaginaso/Futuro3D";
+import { ImaginaSoLagPrevia, LAG_PREVIA_DUR } from "./imaginaso/Lag3D";
+
+import { ImaginaSoLag3D, LAG_DUR } from "./imaginaso/LagNarrado3D";
 
 const metadados = ({ props }: { props: Timeline }) => ({
   fps: props.fps,
@@ -62,6 +71,22 @@ export const Root: React.FC = () => (
     durationInFrames={Math.round(INTERNET_3D_DUR * 30)} />
   <Composition id="imagina-so-12-3d" component={ImaginaSoDinos3D} width={1080} height={1920} fps={30}
     durationInFrames={Math.round(DINOS_3D_DUR * 30)} />
+  <Composition id="imagina-so-14-3d" component={ImaginaSoProfessora3D} width={1080} height={1920} fps={30}
+    durationInFrames={Math.round(PROFESSORA_DUR * 30)} />
+  <Composition id="imagina-so-14-v2-previa" component={ImaginaSoProfessoraV2Previa} width={1080} height={1920} fps={30}
+    durationInFrames={Math.round(PROFESSORA_V2_PREVIA_DUR * 30)} />
+  <Composition id="imagina-so-14-v3-previa" component={ImaginaSoProfessoraV3Previa} width={1080} height={1920} fps={30}
+    durationInFrames={Math.round(PROFESSORA_V3_PREVIA_DUR * 30)} />
+  <Composition id="imagina-so-14-v4-3d" component={ImaginaSoProfessoraV4Previa} width={1080} height={1920} fps={30}
+    durationInFrames={Math.round(PROFESSORA_V4_PREVIA_DUR * 30)} />
+  <Composition id="imagina-so-15-3d" component={ImaginaSoPoderes3D} width={1080} height={1920} fps={30}
+    durationInFrames={Math.round(PODERES_DUR * 30)} />
+  <Composition id="imagina-so-16-3d" component={ImaginaSoFuturo3D} width={1080} height={1920} fps={30}
+    durationInFrames={Math.round(FUTURO_DUR * 30)} />
+  <Composition id="imagina-so-17-previa" component={ImaginaSoLagPrevia} width={1080} height={1920} fps={30}
+    durationInFrames={Math.round(LAG_PREVIA_DUR * 30)} />
+  <Composition id="imagina-so-17-3d" component={ImaginaSoLag3D} width={1080} height={1920} fps={30}
+    durationInFrames={Math.ceil(LAG_DUR * 30)} />
   {VIDEOS.map((v) => (
     <Composition
       key={v.id}

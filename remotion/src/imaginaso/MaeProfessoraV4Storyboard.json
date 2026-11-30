@@ -1,0 +1,575 @@
+{
+  "fps": 30,
+  "largura": 1080,
+  "altura": 1920,
+  "duracao": 45.99,
+  "estimada": true,
+  "cenas": [
+    {
+      "ator": "narrador",
+      "tom": "empolgado",
+      "texto": "Imagina se sua mãe fosse sua professora! Você provavelmente acharia que teria um CHEAT na escola, né?",
+      "inicio": 0,
+      "dur": 6.825,
+      "palavras": [
+        {
+          "w": "Imagina",
+          "t": 0
+        },
+        {
+          "w": "se",
+          "t": 0.537
+        },
+        {
+          "w": "sua",
+          "t": 0.691
+        },
+        {
+          "w": "mãe",
+          "t": 0.921
+        },
+        {
+          "w": "fosse",
+          "t": 1.152
+        },
+        {
+          "w": "sua",
+          "t": 1.535
+        },
+        {
+          "w": "professora!",
+          "t": 1.766
+        },
+        {
+          "w": "Você",
+          "t": 2.71
+        },
+        {
+          "w": "provavelmente",
+          "t": 3.017
+        },
+        {
+          "w": "acharia",
+          "t": 4.015
+        },
+        {
+          "w": "que",
+          "t": 4.552
+        },
+        {
+          "w": "teria",
+          "t": 4.783
+        },
+        {
+          "w": "um",
+          "t": 5.167
+        },
+        {
+          "w": "CHEAT",
+          "t": 5.32
+        },
+        {
+          "w": "na",
+          "t": 5.704
+        },
+        {
+          "w": "escola,",
+          "t": 5.858
+        },
+        {
+          "w": "né?",
+          "t": 6.395
+        }
+      ]
+    },
+    {
+      "ator": "colega",
+      "tom": "",
+      "texto": "Mano! Pede pra ela cancelar a prova!",
+      "inicio": 6.825,
+      "dur": 2.625,
+      "palavras": [
+        {
+          "w": "Mano!",
+          "t": 0
+        },
+        {
+          "w": "Pede",
+          "t": 0.473
+        },
+        {
+          "w": "pra",
+          "t": 0.774
+        },
+        {
+          "w": "ela",
+          "t": 0.999
+        },
+        {
+          "w": "cancelar",
+          "t": 1.225
+        },
+        {
+          "w": "a",
+          "t": 1.826
+        },
+        {
+          "w": "prova!",
+          "t": 1.976
+        }
+      ]
+    },
+    {
+      "ator": "filho",
+      "tom": "confiante",
+      "texto": "Deixa comigo!",
+      "inicio": 9.45,
+      "dur": 1.1550000000000002,
+      "palavras": [
+        {
+          "w": "Deixa",
+          "t": 0
+        },
+        {
+          "w": "comigo!",
+          "t": 0.397
+        }
+      ]
+    },
+    {
+      "ator": "mae",
+      "tom": "",
+      "texto": "Filho, cadê sua tarefa?",
+      "inicio": 10.605,
+      "dur": 1.6800000000000002,
+      "palavras": [
+        {
+          "w": "Filho,",
+          "t": 0
+        },
+        {
+          "w": "cadê",
+          "t": 0.445
+        },
+        {
+          "w": "sua",
+          "t": 0.742
+        },
+        {
+          "w": "tarefa?",
+          "t": 0.964
+        }
+      ]
+    },
+    {
+      "ator": "filho",
+      "tom": "",
+      "texto": "Esqueci em casa!",
+      "inicio": 12.285,
+      "dur": 1.47,
+      "palavras": [
+        {
+          "w": "Esqueci",
+          "t": 0
+        },
+        {
+          "w": "em",
+          "t": 0.627
+        },
+        {
+          "w": "casa!",
+          "t": 0.806
+        }
+      ]
+    },
+    {
+      "ator": "mae",
+      "tom": "",
+      "texto": "Mentira! EU MORO LÁ!",
+      "inicio": 13.755,
+      "dur": 1.8900000000000001,
+      "palavras": [
+        {
+          "w": "Mentira!",
+          "t": 0
+        },
+        {
+          "w": "EU",
+          "t": 0.849
+        },
+        {
+          "w": "MORO",
+          "t": 1.032
+        },
+        {
+          "w": "LÁ!",
+          "t": 1.397
+        }
+      ]
+    },
+    {
+      "ator": "narrador",
+      "tom": "irônico",
+      "texto": "É... parece que seu cheat não funcionou!",
+      "inicio": 15.645000000000001,
+      "dur": 2.625,
+      "palavras": [
+        {
+          "w": "É...",
+          "t": 0
+        },
+        {
+          "w": "parece",
+          "t": 0.366
+        },
+        {
+          "w": "que",
+          "t": 0.78
+        },
+        {
+          "w": "seu",
+          "t": 0.987
+        },
+        {
+          "w": "cheat",
+          "t": 1.194
+        },
+        {
+          "w": "não",
+          "t": 1.538
+        },
+        {
+          "w": "funcionou!",
+          "t": 1.745
+        }
+      ]
+    },
+    {
+      "ator": "mae",
+      "tom": "",
+      "texto": "Turma, prova surpresa!",
+      "inicio": 18.270000000000003,
+      "dur": 1.8900000000000001,
+      "palavras": [
+        {
+          "w": "Turma,",
+          "t": 0
+        },
+        {
+          "w": "prova",
+          "t": 0.504
+        },
+        {
+          "w": "surpresa!",
+          "t": 0.924
+        }
+      ]
+    },
+    {
+      "ator": "filho",
+      "tom": "cara de anjinho",
+      "texto": "Mãezinha, lembra que sou seu filho favorito?",
+      "inicio": 20.160000000000004,
+      "dur": 3.465,
+      "palavras": [
+        {
+          "w": "Mãezinha,",
+          "t": 0
+        },
+        {
+          "w": "lembra",
+          "t": 0.771
+        },
+        {
+          "w": "que",
+          "t": 1.284
+        },
+        {
+          "w": "sou",
+          "t": 1.541
+        },
+        {
+          "w": "seu",
+          "t": 1.798
+        },
+        {
+          "w": "filho",
+          "t": 2.055
+        },
+        {
+          "w": "favorito?",
+          "t": 2.483
+        }
+      ]
+    },
+    {
+      "ator": "mae",
+      "tom": "",
+      "texto": "Você é meu único filho!",
+      "inicio": 23.625000000000004,
+      "dur": 1.9949999999999999,
+      "palavras": [
+        {
+          "w": "Você",
+          "t": 0
+        },
+        {
+          "w": "é",
+          "t": 0.356
+        },
+        {
+          "w": "meu",
+          "t": 0.534
+        },
+        {
+          "w": "único",
+          "t": 0.801
+        },
+        {
+          "w": "filho!",
+          "t": 1.246
+        }
+      ]
+    },
+    {
+      "ator": "filho",
+      "tom": "",
+      "texto": "Então minhas chances são boas!",
+      "inicio": 25.620000000000005,
+      "dur": 1.8900000000000001,
+      "palavras": [
+        {
+          "w": "Então",
+          "t": 0
+        },
+        {
+          "w": "minhas",
+          "t": 0.328
+        },
+        {
+          "w": "chances",
+          "t": 0.721
+        },
+        {
+          "w": "são",
+          "t": 1.18
+        },
+        {
+          "w": "boas!",
+          "t": 1.377
+        }
+      ]
+    },
+    {
+      "ator": "mae",
+      "tom": "",
+      "texto": "Sua nota é que não vai ser!",
+      "inicio": 27.510000000000005,
+      "dur": 2.625,
+      "palavras": [
+        {
+          "w": "Sua",
+          "t": 0
+        },
+        {
+          "w": "nota",
+          "t": 0.325
+        },
+        {
+          "w": "é",
+          "t": 0.759
+        },
+        {
+          "w": "que",
+          "t": 0.975
+        },
+        {
+          "w": "não",
+          "t": 1.3
+        },
+        {
+          "w": "vai",
+          "t": 1.626
+        },
+        {
+          "w": "ser!",
+          "t": 1.951
+        }
+      ]
+    },
+    {
+      "ator": "narrador",
+      "tom": "",
+      "texto": "Mas você finalmente estaria livre, certo?",
+      "inicio": 30.135000000000005,
+      "dur": 3.2550000000000003,
+      "palavras": [
+        {
+          "w": "Mas",
+          "t": 0
+        },
+        {
+          "w": "você",
+          "t": 0.254
+        },
+        {
+          "w": "finalmente",
+          "t": 0.592
+        },
+        {
+          "w": "estaria",
+          "t": 1.438
+        },
+        {
+          "w": "livre,",
+          "t": 2.03
+        },
+        {
+          "w": "certo?",
+          "t": 2.538
+        }
+      ]
+    },
+    {
+      "ator": "filho",
+      "tom": "comemorando",
+      "texto": "LIBERDADEEEE!",
+      "inicio": 33.39000000000001,
+      "dur": 1.6800000000000002,
+      "palavras": [
+        {
+          "w": "LIBERDADEEEE!",
+          "t": 0
+        }
+      ]
+    },
+    {
+      "ator": "mae",
+      "tom": "",
+      "texto": "Vamos pra casa, filho!",
+      "inicio": 35.07000000000001,
+      "dur": 1.6800000000000002,
+      "palavras": [
+        {
+          "w": "Vamos",
+          "t": 0
+        },
+        {
+          "w": "pra",
+          "t": 0.389
+        },
+        {
+          "w": "casa,",
+          "t": 0.623
+        },
+        {
+          "w": "filho!",
+          "t": 1.012
+        }
+      ]
+    },
+    {
+      "ator": "colega",
+      "tom": "rindo",
+      "texto": "MANO, VOCÊ MORA COM A PROFESSORA!",
+      "inicio": 36.75000000000001,
+      "dur": 2.7300000000000004,
+      "palavras": [
+        {
+          "w": "MANO,",
+          "t": 0
+        },
+        {
+          "w": "VOCÊ",
+          "t": 0.434
+        },
+        {
+          "w": "MORA",
+          "t": 0.781
+        },
+        {
+          "w": "COM",
+          "t": 1.128
+        },
+        {
+          "w": "A",
+          "t": 1.389
+        },
+        {
+          "w": "PROFESSORA!",
+          "t": 1.562
+        }
+      ]
+    },
+    {
+      "ator": "filho",
+      "tom": "desesperado",
+      "texto": "NÃÃÃÃÃO!",
+      "inicio": 39.480000000000004,
+      "dur": 1.785,
+      "palavras": [
+        {
+          "w": "NÃÃÃÃÃO!",
+          "t": 0
+        }
+      ]
+    },
+    {
+      "ator": "narrador",
+      "tom": "",
+      "texto": "E aí, você sobreviveria se sua mãe fosse sua professora? Comenta aí!",
+      "inicio": 41.265,
+      "dur": 4.7250000000000005,
+      "palavras": [
+        {
+          "w": "E",
+          "t": 0
+        },
+        {
+          "w": "aí,",
+          "t": 0.153
+        },
+        {
+          "w": "você",
+          "t": 0.382
+        },
+        {
+          "w": "sobreviveria",
+          "t": 0.687
+        },
+        {
+          "w": "se",
+          "t": 1.603
+        },
+        {
+          "w": "sua",
+          "t": 1.755
+        },
+        {
+          "w": "mãe",
+          "t": 1.984
+        },
+        {
+          "w": "fosse",
+          "t": 2.213
+        },
+        {
+          "w": "sua",
+          "t": 2.595
+        },
+        {
+          "w": "professora?",
+          "t": 2.824
+        },
+        {
+          "w": "Comenta",
+          "t": 3.763
+        },
+        {
+          "w": "aí!",
+          "t": 4.297
+        }
+      ]
+    }
+  ]
+}

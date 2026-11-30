@@ -1,0 +1,93 @@
+{
+  "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+  "elModel": "eleven_v4",
+  "elVelocidade": "0.92",
+  "elModo": "faixa",
+  "fps": "30",
+  "resolution": "1080x1920",
+  "transition": "0",
+  "globalPos": 80,
+  "globalStyle": "outline",
+  "frameCount": "12",
+  "motorRemotion": true,
+  "modoMascote": true,
+  "renderServidor": true,
+  "vidOn": false,
+  "appVersao": 2,
+  "nome": "Imagina So 16 - Dez segundos no futuro",
+  "frames": [
+    {
+      "id": "fmwz8r8v9-0",
+      "prompt": "",
+      "text": "Você acordou vendo dez segundos no futuro. E já viu seu tombo!",
+      "narration": ""
+    },
+    {
+      "id": "fmwz8r8v9-1",
+      "prompt": "",
+      "text": "Desviou do tênis... mas pisou numa pecinha!",
+      "narration": ""
+    },
+    {
+      "id": "fmwz8r8v9-2",
+      "prompt": "",
+      "text": "Na escola, você previu a bola e desviou.",
+      "narration": ""
+    },
+    {
+      "id": "fmwz8r8v9-3",
+      "prompt": "",
+      "text": "A bola derrubou o suco do valentão. Ele veio atrás!",
+      "narration": ""
+    },
+    {
+      "id": "fmwz8r8v9-4",
+      "prompt": "",
+      "text": "Você já sabia por onde fugir. Entrou na sala...",
+      "narration": ""
+    },
+    {
+      "id": "fmwz8r8v9-5",
+      "prompt": "",
+      "text": "Bem na hora da prova surpresa!",
+      "narration": ""
+    },
+    {
+      "id": "fmwz8r8v9-6",
+      "prompt": "",
+      "text": "Usou o poder pra ver as respostas.",
+      "narration": ""
+    },
+    {
+      "id": "fmwz8r8v9-7",
+      "prompt": "",
+      "text": "Dez segundos depois... você ainda tava olhando pro teto.",
+      "narration": ""
+    },
+    {
+      "id": "fmwz8r8v9-8",
+      "prompt": "",
+      "text": "Entregou em branco. Viu o professor ligando pro seu pai.",
+      "narration": ""
+    },
+    {
+      "id": "fmwz8r8v9-9",
+      "prompt": "",
+      "text": "Correu até ele: Pai, já me desculpa!",
+      "narration": ""
+    },
+    {
+      "id": "fmwz8r8v9-10",
+      "prompt": "",
+      "text": "Pelo quê? Espera dez segundos.",
+      "narration": ""
+    },
+    {
+      "id": "fmwz8r8v9-11",
+      "prompt": "",
+      "text": "Que vergonha você evitaria com esse poder? Comenta aí!",
+      "narration": ""
+    }
+  ],
+  "salvoEm": "2026-11-27T17:15:57.815Z"
+}

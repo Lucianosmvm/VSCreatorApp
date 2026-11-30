@@ -1,0 +1,451 @@
+{
+  "fps": 30,
+  "largura": 1080,
+  "altura": 1920,
+  "duracao": 34.545,
+  "projeto": {
+    "id": "imagina-so-17-lag-na-vida-real-mwza4wli",
+    "nome": "Imagina So 17 - Lag na vida real"
+  },
+  "legenda": {
+    "pos": 67,
+    "estilo": "outline"
+  },
+  "cenas": [
+    {
+      "texto": "Você acordou com lag. Foi levantar... e atravessou o quarto!",
+      "inicio": 0,
+      "dur": 3.7800000000000002,
+      "palavras": [
+        {
+          "w": "Você",
+          "t": 0
+        },
+        {
+          "w": "acordou",
+          "t": 0.2747169811320755
+        },
+        {
+          "w": "com",
+          "t": 0.7554716981132076
+        },
+        {
+          "w": "lag.",
+          "t": 0.9615094339622642
+        },
+        {
+          "w": "Foi",
+          "t": 1.2362264150943396
+        },
+        {
+          "w": "levantar...",
+          "t": 1.4422641509433964
+        },
+        {
+          "w": "e",
+          "t": 2.197735849056604
+        },
+        {
+          "w": "atravessou",
+          "t": 2.3350943396226413
+        },
+        {
+          "w": "o",
+          "t": 3.0218867924528303
+        },
+        {
+          "w": "quarto!",
+          "t": 3.159245283018868
+        }
+      ],
+      "visual": "Menino já aparece achatado contra a parede no primeiro quadro, quarto e cama ao fundo. Glitch leva de volta à posição inicial e repete o salto atrasado.",
+      "audio": ""
+    },
+    {
+      "texto": "Pegou água. A mão chegou depois do copo.",
+      "inicio": 3.7800000000000002,
+      "dur": 3.2550000000000003,
+      "palavras": [
+        {
+          "w": "Pegou",
+          "t": 0
+        },
+        {
+          "w": "água.",
+          "t": 0.4580882352941177
+        },
+        {
+          "w": "A",
+          "t": 0.9161764705882354
+        },
+        {
+          "w": "mão",
+          "t": 1.0994117647058825
+        },
+        {
+          "w": "chegou",
+          "t": 1.374264705882353
+        },
+        {
+          "w": "depois",
+          "t": 1.9239705882352944
+        },
+        {
+          "w": "do",
+          "t": 2.4736764705882353
+        },
+        {
+          "w": "copo.",
+          "t": 2.6569117647058826
+        }
+      ],
+      "visual": "Copo fica suspenso, cai e espirra; mão tenta agarrar só depois. Imagens residuais ciano mostram o atraso, com rosto visível.",
+      "audio": ""
+    },
+    {
+      "texto": "Correu pra escola. As pernas foram. Você ficou.",
+      "inicio": 7.035,
+      "dur": 3.2550000000000003,
+      "palavras": [
+        {
+          "w": "Correu",
+          "t": 0
+        },
+        {
+          "w": "pra",
+          "t": 0.46725
+        },
+        {
+          "w": "escola.",
+          "t": 0.700875
+        },
+        {
+          "w": "As",
+          "t": 1.2460000000000002
+        },
+        {
+          "w": "pernas",
+          "t": 1.40175
+        },
+        {
+          "w": "foram.",
+          "t": 1.869
+        },
+        {
+          "w": "Você",
+          "t": 2.33625
+        },
+        {
+          "w": "ficou.",
+          "t": 2.6477500000000003
+        }
+      ],
+      "visual": "A caminho da escola, pernas do boneco correm separadas do tronco como bug de jogo, sem ferimento; torso fica parado e encara as próprias pernas.",
+      "audio": ""
+    },
+    {
+      "texto": "Na chamada, você tentou responder. Não saiu nada.",
+      "inicio": 10.290000000000001,
+      "dur": 3.3600000000000003,
+      "palavras": [
+        {
+          "w": "Na",
+          "t": 0
+        },
+        {
+          "w": "chamada,",
+          "t": 0.15333333333333332
+        },
+        {
+          "w": "você",
+          "t": 0.7666666666666667
+        },
+        {
+          "w": "tentou",
+          "t": 1.0733333333333333
+        },
+        {
+          "w": "responder.",
+          "t": 1.5333333333333334
+        },
+        {
+          "w": "Não",
+          "t": 2.3000000000000003
+        },
+        {
+          "w": "saiu",
+          "t": 2.5300000000000002
+        },
+        {
+          "w": "nada.",
+          "t": 2.836666666666667
+        }
+      ],
+      "visual": "Professor faz chamada na sala, colega levanta a mão. Menino abre a boca mas só aparece um balão com reticências, sem resposta sonora.",
+      "audio": ""
+    },
+    {
+      "texto": "Mas sua voz só saiu no recreio.",
+      "inicio": 13.650000000000002,
+      "dur": 2.7300000000000004,
+      "palavras": [
+        {
+          "w": "Mas",
+          "t": 0
+        },
+        {
+          "w": "sua",
+          "t": 0.3108
+        },
+        {
+          "w": "voz",
+          "t": 0.6216
+        },
+        {
+          "w": "só",
+          "t": 0.9324000000000001
+        },
+        {
+          "w": "saiu",
+          "t": 1.1396000000000002
+        },
+        {
+          "w": "no",
+          "t": 1.554
+        },
+        {
+          "w": "recreio.",
+          "t": 1.7612000000000003
+        }
+      ],
+      "visual": "Transição para pátio/recreio, indicador “voz pendente” termina de carregar enquanto menino está no balanço.",
+      "audio": ""
+    },
+    {
+      "texto": "Presente! Todo mundo olhou. Você tava sozinho no balanço.",
+      "inicio": 16.380000000000003,
+      "dur": 3.465,
+      "palavras": [
+        {
+          "w": "Presente!",
+          "t": 0
+        },
+        {
+          "w": "Todo",
+          "t": 0.6107142857142857
+        },
+        {
+          "w": "mundo",
+          "t": 0.8821428571428571
+        },
+        {
+          "w": "olhou.",
+          "t": 1.2214285714285713
+        },
+        {
+          "w": "Você",
+          "t": 1.6285714285714283
+        },
+        {
+          "w": "tava",
+          "t": 1.8999999999999997
+        },
+        {
+          "w": "sozinho",
+          "t": 2.1714285714285713
+        },
+        {
+          "w": "no",
+          "t": 2.6464285714285714
+        },
+        {
+          "w": "balanço.",
+          "t": 2.782142857142857
+        }
+      ],
+      "visual": "Menino grita Presente no balanço sozinho. Dois colegas ao fundo viram a cabeça; ele percebe que respondeu no lugar errado.",
+      "audio": ""
+    },
+    {
+      "texto": "Voltou pra casa: preciso acabar com esse lag!",
+      "inicio": 19.845000000000002,
+      "dur": 3.045,
+      "palavras": [
+        {
+          "w": "Voltou",
+          "t": 0
+        },
+        {
+          "w": "pra",
+          "t": 0.45868421052631575
+        },
+        {
+          "w": "casa:",
+          "t": 0.6880263157894736
+        },
+        {
+          "w": "preciso",
+          "t": 1.0702631578947368
+        },
+        {
+          "w": "acabar",
+          "t": 1.6053947368421053
+        },
+        {
+          "w": "com",
+          "t": 2.064078947368421
+        },
+        {
+          "w": "esse",
+          "t": 2.293421052631579
+        },
+        {
+          "w": "lag!",
+          "t": 2.5992105263157894
+        }
+      ],
+      "visual": "Volta ao quarto, senta ao computador e pesquisa como tirar o lag. Mostra intenção de resolver o problema que estragou o dia.",
+      "audio": ""
+    },
+    {
+      "texto": "No computador: pra resolver, reinicie o sistema.",
+      "inicio": 22.89,
+      "dur": 3.045,
+      "palavras": [
+        {
+          "w": "No",
+          "t": 0
+        },
+        {
+          "w": "computador:",
+          "t": 0.13511627906976742
+        },
+        {
+          "w": "pra",
+          "t": 0.8782558139534883
+        },
+        {
+          "w": "resolver,",
+          "t": 1.0809302325581394
+        },
+        {
+          "w": "reinicie",
+          "t": 1.688953488372093
+        },
+        {
+          "w": "o",
+          "t": 2.229418604651163
+        },
+        {
+          "w": "sistema.",
+          "t": 2.36453488372093
+        }
+      ],
+      "visual": "Computador exibe a solução Reiniciar. Close do botão e do rosto aliviado; mão se aproxima do teclado.",
+      "audio": ""
+    },
+    {
+      "texto": "Você clicou. A tela apagou. E o mundo também.",
+      "inicio": 25.935000000000002,
+      "dur": 3.3600000000000003,
+      "palavras": [
+        {
+          "w": "Você",
+          "t": 0
+        },
+        {
+          "w": "clicou.",
+          "t": 0.32200000000000006
+        },
+        {
+          "w": "A",
+          "t": 0.8855000000000002
+        },
+        {
+          "w": "tela",
+          "t": 1.0465000000000002
+        },
+        {
+          "w": "apagou.",
+          "t": 1.3685
+        },
+        {
+          "w": "E",
+          "t": 1.932
+        },
+        {
+          "w": "o",
+          "t": 2.0930000000000004
+        },
+        {
+          "w": "mundo",
+          "t": 2.254
+        },
+        {
+          "w": "também.",
+          "t": 2.6565
+        }
+      ],
+      "visual": "Clique; monitor apaga, depois cenário e luzes apagam numa animação de desligamento. Nada de locução de encerramento.",
+      "audio": ""
+    },
+    {
+      "texto": "Acordou na cama. Olhou o calendário.",
+      "inicio": 29.295,
+      "dur": 2.625,
+      "palavras": [
+        {
+          "w": "Acordou",
+          "t": 0
+        },
+        {
+          "w": "na",
+          "t": 0.54359375
+        },
+        {
+          "w": "cama.",
+          "t": 0.69890625
+        },
+        {
+          "w": "Olhou",
+          "t": 1.0871875
+        },
+        {
+          "w": "o",
+          "t": 1.4754687499999999
+        },
+        {
+          "w": "calendário.",
+          "t": 1.6307812499999998
+        }
+      ],
+      "visual": "Quarto reaparece. Menino desperta na cama e vê calendário marcando segunda-feira; fichas de dias giram de sexta para segunda.",
+      "audio": ""
+    },
+    {
+      "texto": "Não! Segunda-feira de novo?!",
+      "inicio": 31.92,
+      "dur": 2.625,
+      "palavras": [
+        {
+          "w": "Não!",
+          "t": 0
+        },
+        {
+          "w": "Segunda-feira",
+          "t": 0.3976
+        },
+        {
+          "w": "de",
+          "t": 1.6898
+        },
+        {
+          "w": "novo?!",
+          "t": 1.8885999999999998
+        }
+      ],
+      "visual": "Reação: “Não! Segunda-feira de novo?!” Menino salta e trava na mesma pose contra a parede do primeiro quadro. Corte na piada, emenda visual exata, sem pergunta, pedido de comentário, curtida ou inscrição.",
+      "audio": ""
+    }
+  ]
+}

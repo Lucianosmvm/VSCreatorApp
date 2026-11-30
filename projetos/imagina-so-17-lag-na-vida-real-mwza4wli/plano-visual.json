@@ -1,0 +1,111 @@
+{
+  "id": "imagina-so-17-lag-na-vida-real-mwza4wli",
+  "status": "narrado-exportado",
+  "aprovacaoVisualPendente": true,
+  "narracao": {
+    "status": "nao-gerada",
+    "creditosNovos": 0
+  },
+  "estilo": "Imagina Só 3D de blocos",
+  "duracaoEstimada": 32.917,
+  "composicao": "imagina-so-17-previa",
+  "criterios": "História contínua, gancho físico no primeiro quadro, corte na última piada sem CTA nem tela final. Último quadro visual igual ao primeiro, sem legenda residual.",
+  "testeRetencao": "Hipótese: remover a despedida/CTA falado pode reduzir saídas no final. Avaliar depois da publicação, sem garantia de aumento.",
+  "cenas": [
+    {
+      "cena": 1,
+      "fala": "Você acordou com lag. Foi levantar... e atravessou o quarto!",
+      "visual": "Menino já aparece achatado contra a parede no primeiro quadro, quarto e cama ao fundo. Glitch leva de volta à posição inicial e repete o salto atrasado.",
+      "duracao": 3.6
+    },
+    {
+      "cena": 2,
+      "fala": "Pegou água. A mão chegou depois do copo.",
+      "visual": "Copo fica suspenso, cai e espirra; mão tenta agarrar só depois. Imagens residuais ciano mostram o atraso, com rosto visível.",
+      "duracao": 3.1
+    },
+    {
+      "cena": 3,
+      "fala": "Correu pra escola. As pernas foram. Você ficou.",
+      "visual": "A caminho da escola, pernas do boneco correm separadas do tronco como bug de jogo, sem ferimento; torso fica parado e encara as próprias pernas.",
+      "duracao": 3.1
+    },
+    {
+      "cena": 4,
+      "fala": "Na chamada, você tentou responder. Não saiu nada.",
+      "visual": "Professor faz chamada na sala, colega levanta a mão. Menino abre a boca mas só aparece um balão com reticências, sem resposta sonora.",
+      "duracao": 3.2
+    },
+    {
+      "cena": 5,
+      "fala": "Mas sua voz só saiu no recreio.",
+      "visual": "Transição para pátio/recreio, indicador “voz pendente” termina de carregar enquanto menino está no balanço.",
+      "duracao": 2.6
+    },
+    {
+      "cena": 6,
+      "fala": "Presente! Todo mundo olhou. Você tava sozinho no balanço.",
+      "visual": "Menino grita Presente no balanço sozinho. Dois colegas ao fundo viram a cabeça; ele percebe que respondeu no lugar errado.",
+      "duracao": 3.3
+    },
+    {
+      "cena": 7,
+      "fala": "Voltou pra casa: preciso acabar com esse lag!",
+      "visual": "Volta ao quarto, senta ao computador e pesquisa como tirar o lag. Mostra intenção de resolver o problema que estragou o dia.",
+      "duracao": 2.9
+    },
+    {
+      "cena": 8,
+      "fala": "No computador: pra resolver, reinicie o sistema.",
+      "visual": "Computador exibe a solução Reiniciar. Close do botão e do rosto aliviado; mão se aproxima do teclado.",
+      "duracao": 2.9
+    },
+    {
+      "cena": 9,
+      "fala": "Você clicou. A tela apagou. E o mundo também.",
+      "visual": "Clique; monitor apaga, depois cenário e luzes apagam numa animação de desligamento. Nada de locução de encerramento.",
+      "duracao": 3.2
+    },
+    {
+      "cena": 10,
+      "fala": "Acordou na cama. Olhou o calendário.",
+      "visual": "Quarto reaparece. Menino desperta na cama e vê calendário marcando segunda-feira; fichas de dias giram de sexta para segunda.",
+      "duracao": 2.5
+    },
+    {
+      "cena": 11,
+      "fala": "Não! Segunda-feira de novo?!",
+      "visual": "Reação: “Não! Segunda-feira de novo?!” Menino salta e trava na mesma pose contra a parede do primeiro quadro. Corte na piada, emenda visual exata, sem pergunta, pedido de comentário, curtida ou inscrição.",
+      "duracao": 2.5
+    }
+  ],
+  "previa": {
+    "arquivo": "exportacoes/imagina-so/imagina-so-17-lag-na-vida-real-PREVIA.mp4",
+    "duracao": 32.917,
+    "resolucao": "720x1280",
+    "narracao": false
+  },
+  "validacao": {
+    "typescript": "aprovado",
+    "quadros": 22,
+    "decodificacaoIntegral": "aprovada",
+    "picoDB": -3.6,
+    "cards": 11,
+    "loop": {
+      "ssim": 0.997078,
+      "primeiroUltimoQuadro": "visualmente equivalentes",
+      "semCTA": true,
+      "duracao": 32.68571428571428
+    }
+  },
+  "finalSemCTA": true,
+  "visualAprovado": true,
+  "narracaoAutorizada": true,
+  "final": {
+    "arquivo": "exportacoes/imagina-so/imagina-so-17-lag-na-vida-real-3d.mp4",
+    "duracao": 32.747,
+    "resolucao": "1080x1920",
+    "fps": 30,
+    "narracao": true
+  }
+}

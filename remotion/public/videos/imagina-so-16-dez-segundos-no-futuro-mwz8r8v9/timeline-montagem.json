@@ -1,0 +1,67 @@
+{
+  "duracao": 33.877,
+  "cenas": [
+    {
+      "inicio": 0.1,
+      "dur": 3.8095238095238093,
+      "texto": "Você acordou vendo dez segundos no futuro. E já viu seu tombo!"
+    },
+    {
+      "inicio": 3.9095238095238094,
+      "dur": 2.9714285714285715,
+      "texto": "Desviou do tênis... mas pisou numa pecinha!"
+    },
+    {
+      "inicio": 6.880952380952381,
+      "dur": 2.5142857142857142,
+      "texto": "Na escola, você previu a bola e desviou."
+    },
+    {
+      "inicio": 9.395238095238096,
+      "dur": 3.1238095238095234,
+      "texto": "A bola derrubou o suco do valentão. Ele veio atrás!"
+    },
+    {
+      "inicio": 12.519047619047619,
+      "dur": 3.0095238095238095,
+      "texto": "Você já sabia por onde fugir. Entrou na sala..."
+    },
+    {
+      "inicio": 15.528571428571428,
+      "dur": 1.7904761904761903,
+      "texto": "Bem na hora da prova surpresa!"
+    },
+    {
+      "inicio": 17.31904761904762,
+      "dur": 2.0571428571428574,
+      "texto": "Usou o poder pra ver as respostas."
+    },
+    {
+      "inicio": 19.376190476190477,
+      "dur": 3.276190476190476,
+      "texto": "Dez segundos depois... você ainda tava olhando pro teto."
+    },
+    {
+      "inicio": 22.652380952380952,
+      "dur": 2.9714285714285715,
+      "texto": "Entregou em branco. Viu o professor ligando pro seu pai."
+    },
+    {
+      "inicio": 25.623809523809523,
+      "dur": 2.361904761904762,
+      "texto": "Correu até ele: Pai, já me desculpa!"
+    },
+    {
+      "inicio": 27.985714285714284,
+      "dur": 2.859523809523809,
+      "texto": "Pelo quê? Espera dez segundos."
+    },
+    {
+      "inicio": 30.845238095238095,
+      "dur": 2.819047619047619,
+      "texto": "Que vergonha você evitaria com esse poder? Comenta aí!"
+    }
+  ],
+  "vel": 1.05,
+  "reacaoAposCena11": 0.65
+}

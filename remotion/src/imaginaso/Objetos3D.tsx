@@ -16,8 +16,27 @@ export const Esfregao3D:React.FC<{pos?:V3;rot?:V3;esc?:number}>=({pos=[0,0,0],ro
 export const Balde3D:React.FC<{pos?:V3;esc?:number}>=({pos=[0,0,0],esc=1})=><group position={pos} scale={esc}>
  <Caixa p={[0,.35,0]} s={[.75,.7,.75]} cor="#3f8cff" contorno={.035}/><Caixa p={[0,.71,0]} s={[.65,.02,.65]} cor="#7bddf0" contorno={0}/>{[-1,1].map(l=><Caixa key={l} p={[l*.4,.65,0]} s={[.05,.4,.05]} cor="#bdcbd4" contorno={.015}/>)}<Caixa p={[0,.87,0]} s={[.8,.04,.05]} cor="#bdcbd4" contorno={.015}/>
 </group>;
-export const Mesa3D: React.FC<{pos?:V3;esc?:number}> = ({pos=[0,0,0],esc=1}) => <group position={pos} scale={esc}>
- <Caixa p={[0,1.22,0]} s={[2.6,.16,1.7]} cor="#d49b61"/>{[-1,1].flatMap(x=>[-1,1].map(z=><Caixa key={`${x}${z}`} p={[x, .58,z*.55]} s={[.15,1.16,.15]} cor="#906039" contorno={.025}/>))}
+export const Mesa3D: React.FC<{pos?:V3;esc?:number;quebra?:number}> = ({pos=[0,0,0],esc=1,quebra=0}) => <group position={pos} scale={esc}>
+ {quebra===0?<Caixa p={[0,1.22,0]} s={[2.6,.16,1.7]} cor="#d49b61"/>:[-1,1].map(l=><group key={l} position={[l*(.65+quebra*.5),1.22-quebra*.9,0]} rotation={[0,0,-l*quebra*.6]}><Caixa s={[1.28,.16,1.7]} cor="#d49b61"/></group>)}{[-1,1].flatMap(x=>[-1,1].map(z=><Caixa key={`${x}${z}`} p={[x*(1+quebra*.5), .58-quebra*.3,z*.55]} rot={[z*quebra*.6,0,-x*quebra*.5]} s={[.15,1.16,.15]} cor="#906039" contorno={.025}/>))}
+</group>;
+
+/** Roupa com o corpo invisível; sem cabeça, pele ou mãos. Mesmo uniforme do filho. */
+export const UniformeVazio3D:React.FC<{t:number;pos?:V3;rotY?:number;cor?:string;calca?:string;correndo?:boolean}>=({t,pos=[0,0,0],rotY=0,cor=C3.azul,calca=C3.azulEsc,correndo=false})=><group position={pos} rotation={[0,rotY,0]}>
+ <Caixa p={[0,1.42,0]} s={[1.12,1.05,.6]} cor={cor}/>
+ <Caixa p={[0,1.96,0]} s={[.4,.025,.36]} cor={C3.linha} contorno={0}/>
+ {[-1,1].map(l=><React.Fragment key={l}><group position={[l*.8,1.88,0]} rotation={[correndo?Math.sin(t*18)*l*.7:-.2,0,l*.2]}><Caixa p={[0,-.22,0]} s={[.42,.47,.58]} cor={cor}/><Caixa p={[0,-.47,0]} s={[.31,.02,.4]} cor={C3.linha} contorno={0}/></group><group position={[l*.28,.9,0]} rotation={[correndo?Math.sin(t*18)*l*.65:0,0,0]}><Caixa p={[0,-.45,0]} s={[.48,.9,.52]} cor={calca}/></group></React.Fragment>)}
+ <Caixa p={[0,3.12,0]} s={[1.4,.17,1.1]} cor={cor}/><Caixa p={[0,3.04,.66]} s={[1.35,.1,.6]} cor={cor}/>
+</group>;
+
+export const Pote3D:React.FC<{pos?:V3;esc?:number;tampa?:number}>=({pos=[0,0,0],esc=1,tampa=0})=><group position={pos} scale={esc}>
+ <Caixa p={[0,.32,0]} s={[.65,.64,.65]} cor='#a8dfe9' opacidade={.45} contorno={.025}/><Caixa p={[0,.3,0]} s={[.5,.45,.5]} cor='#79472b' contorno={.015}/><Caixa p={[0,.3,.34]} s={[.43,.26,.02]} cor='#fff0c5' contorno={.012}/>
+ <group position={[tampa*4.5,.69+tampa*5.5,0]} rotation={[tampa*3,0,tampa*2]}><Caixa s={[.75,.14,.75]} cor={C3.vermelho} contorno={.025}/></group>
+</group>;
+
+/** Vaso vazio, tampa levantada; usado como destino errado do teletransporte. */
+export const VasoSanitario3D:React.FC<{pos?:V3;esc?:number}>=({pos=[0,0,0],esc=1})=><group position={pos} scale={esc}>
+ <Caixa p={[0,.25,0]} s={[.75,.5,1]} cor='#f8f9ff'/><Caixa p={[0,.65,.1]} s={[1.2,.3,1.6]} cor='#ffffff'/><Caixa p={[0,.82,.22]} s={[.83,.02,1]} cor='#39465b' contorno={.02}/><Caixa p={[0,.83,.22]} s={[.6,.03,.72]} cor='#79caed' contorno={0}/>
+ <Caixa p={[0,1.15,-.66]} s={[1.25,1.1,.35]} cor='#ffffff'/><Caixa p={[0,1.73,-.66]} s={[.22,.06,.15]} cor='#bbcbd7' contorno={.015}/><Caixa p={[0,1.4,-.42]} s={[1.03,1.05,.08]} cor='#ecf6ff' contorno={.025}/>
 </group>;
 export const Caderno3D: React.FC<{pos?:V3;rot?:V3;esc?:number;escrita?:number;notaDez?:boolean}> = ({pos=[0,0,0],rot=[0,0,0],esc=1,escrita=0,notaDez=false}) => <group position={pos} rotation={rot} scale={esc}>
  <Caixa s={[1.1,.08,1.3]} cor={C3.azul} contorno={.018}/><Caixa p={[0,.05,0]} s={[1,.025,1.2]} cor="#fffaf0" contorno={0}/>
@@ -48,6 +67,22 @@ export const FoguetePapelao3D:React.FC<{pos?:V3;rot?:V3;esc?:number;t:number;mot
 
 // Objetos 3D extras do Imagina Só (#02 em diante). Paleta C3, contorno pela Caixa, sem marcas.
 type V3 = [number, number, number];
+
+/** Peças do cotidiano reutilizáveis do EP16. */
+export const Cama3D:React.FC<{pos?:V3;esc?:number}>=({pos=[0,0,0],esc=1})=><group position={pos} scale={esc}>
+ <Caixa p={[0,.42,0]} s={[2.8,.5,4.4]} cor='#99683e'/><Caixa p={[0,.82,0]} s={[2.7,.3,4.1]} cor='#f8f0db'/><Caixa p={[0,1.02,.65]} s={[2.75,.16,2.6]} cor='#468ce0'/><Caixa p={[0,1.08,-1.35]} s={[2,.18,1]} cor='#ffffff'/><Caixa p={[0,1.3,-2.25]} s={[2.9,1.3,.18]} cor='#99683e'/>
+</group>;
+export const Tenis3D:React.FC<{pos?:V3;rotY?:number}>=({pos=[0,0,0],rotY=0})=><group position={pos} rotation={[0,rotY,0]}>
+ <Caixa p={[0,.12,.13]} s={[.56,.22,.95]} cor='#e8f1ff' contorno={.025}/><Caixa p={[0,.3,0]} s={[.5,.22,.6]} cor='#3f8cff' contorno={.025}/>{[-1,0,1].map(z=><Caixa key={z} p={[0,.42,z*.13]} s={[.28,.025,.05]} cor='#fffaf0' contorno={0}/>)}
+</group>;
+export const PecaBrinquedo3D:React.FC<{pos?:V3;esc?:number}>=({pos=[0,0,0],esc=1})=><group position={pos} scale={esc}>
+ <Caixa p={[0,.12,0]} s={[.75,.24,.46]} cor='#e84b63' contorno={.025}/>{[-1,1].map(l=><Caixa key={l} p={[l*.2,.3,0]} s={[.18,.13,.2]} cor='#ff6a7b' contorno={.012}/>)}
+</group>;
+export const Bola3D:React.FC<{pos?:V3;rot?:V3;esc?:number}>=({pos=[0,0,0],rot=[0,0,0],esc=1})=><group position={pos} rotation={rot} scale={esc}>
+ <mesh castShadow><sphereGeometry args={[.42,12,8]}/><meshToonMaterial color='#fff8e9'/></mesh><mesh><sphereGeometry args={[.46,12,8]}/><meshBasicMaterial color={C3.linha} side={THREE.BackSide}/></mesh>
+ {[0,1,2,3].map(i=><group key={i} rotation={[0,i*Math.PI/2,0]}><Caixa p={[0,0,.405]} s={[.2,.23,.03]} cor={C3.linha} contorno={0}/></group>)}<Caixa p={[0,.405,0]} s={[.2,.03,.2]} cor={C3.linha} contorno={0}/>
+</group>;
+export const Respingo3D:React.FC<{t:number;t0:number;pos:V3;cor?:string}>=({t,t0,pos,cor='#ffae39'})=>{const d=t-t0;if(d<0||d>1)return null;return <group position={pos}>{Array.from({length:16},(_,i)=>{const a=i*2.4;return <Caixa key={i} p={[Math.cos(a)*d*1.7,.2+Math.sin(a)*d*1.6-d*d*2,.2+Math.sin(i*7)*d*.6]} s={[.12,.16,.12]} cor={cor} contorno={.012}/>;})}</group>;};
 
 /** Trono de blocos vermelho e dourado (frente para +z). */
 export const Trono3D: React.FC<{ pos?: V3; rotY?: number; esc?: number }> = ({ pos = [0, 0, 0], rotY = 0, esc = 1 }) => (
@@ -332,17 +367,24 @@ export const Xicara3D: React.FC<{ t: number; pos?: V3; esc?: number; rot?: V3 }>
 );
 
 /** TV gigante (tela para +z) com novela: tela rosa e corações. */
-export const TV3D: React.FC<{ t: number; pos?: V3; esc?: number; rotY?: number }> = ({ t, pos = [0, 0, 0], esc = 1, rotY = 0 }) => (
+export const TV3D: React.FC<{ t: number; pos?: V3; esc?: number; rotY?: number; modo?:'novela'|'computador'|'desligada' }> = ({ t, pos = [0, 0, 0], esc = 1, rotY = 0, modo='novela' }) => (
   <group position={pos} scale={esc} rotation={[0, rotY, 0]}>
     <Caixa p={[0, 2.6, 0]} s={[5.2, 3.2, 0.4]} cor="#222230" contorno={0.08} />
-    <Caixa p={[0, 2.6, 0.21]} s={[4.7, 2.7, 0.02]} cor="#ff9ec4" contorno={0} brilho="#ff5fa2" forca={0.5} sombra={false} />
-    {[-1.2, 0, 1.2].map((x, i) => (
+    <Caixa p={[0, 2.6, 0.21]} s={[4.7, 2.7, 0.02]} cor={modo==='novela'?'#ff9ec4':modo==='computador'?'#9cdef6':'#171824'} contorno={0} brilho={modo==='novela'?'#ff5fa2':modo==='computador'?'#71c7e5':undefined} forca={modo==='novela'?.5:.2} sombra={false} />
+    {modo==='novela'&&[-1.2, 0, 1.2].map((x, i) => (
       <Caixa key={x} p={[x, 2.4 + Math.sin(t * 3 + i) * 0.3, 0.24]} s={[0.4, 0.4, 0.02]} rot={[0, 0, Math.PI / 4]} cor={C3.vermelho} contorno={0} sombra={false} />
     ))}
     <Caixa p={[0, 0.5, 0]} s={[0.4, 1.0, 0.4]} cor="#222230" contorno={0.04} />
     <Caixa p={[0, 0.05, 0]} s={[2.0, 0.1, 0.9]} cor="#222230" contorno={0.04} />
+    {modo==='computador'&&<><Caixa p={[0,2.65,.25]} s={[3.6,1.7,.02]} cor='#fff6de' contorno={.025}/><Caixa p={[0,2.2,.3]} s={[2.3,.44,.025]} cor='#7251b5' contorno={.02}/>{[-1,0,1].map(i=><Caixa key={i} p={[i*.7,2.95,.3]} s={[.5,.12,.025]} cor='#61788b' contorno={0}/>)}<Caixa p={[0,.14,1.1]} s={[3.4,.15,1.05]} cor='#4b526a' contorno={.04}/>{[-2,-1,0,1,2].flatMap(x=>[-1,0,1].map(z=><Caixa key={`${x}${z}`} p={[x*.52,.24,1.1+z*.25]} s={[.35,.04,.16]} cor='#c8d7e3' contorno={0}/>))}</>}
   </group>
 );
+
+/** Balanço de parque com pivô na travessa, para sincronizar o ator sentado. */
+export const BalancoParque3D:React.FC<{pos?:V3;angulo?:number}>=({pos=[0,0,0],angulo=0})=><group position={pos}>
+ {[-1,1].flatMap(x=>[-1,1].map(z=><Caixa key={`${x}${z}`} p={[x*1.8,2.1,z*.7]} s={[.18,4.3,.18]} rot={[z*.28,0,0]} cor='#d37943' contorno={.025}/>))}<Caixa p={[0,4.3,0]} s={[4.2,.24,.24]} cor='#d37943'/>
+ <group position={[0,4.2,0]} rotation={[angulo,0,0]}>{[-1,1].map(l=><Caixa key={l} p={[l*.65,-1.9,0]} s={[.045,3.8,.045]} cor='#66727f' contorno={.01}/>)}<Caixa p={[0,-3.8,0]} s={[1.55,.15,1.1]} cor='#784c99' contorno={.04}/></group>
+</group>;
 
 /** Nota de dinheiro dobradinha (verde). */
 export const Nota3D: React.FC<{ pos?: V3; esc?: number; rot?: V3 }> = ({ pos = [0, 0, 0], esc = 1, rot = [0, 0, 0] }) => (

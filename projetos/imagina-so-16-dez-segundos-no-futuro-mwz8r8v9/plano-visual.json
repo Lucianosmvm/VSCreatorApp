@@ -1,0 +1,138 @@
+{
+  "id": "imagina-so-16-dez-segundos-no-futuro-mwz8r8v9",
+  "status": "exportado-narrado",
+  "aprovacaoVisualPendente": false,
+  "narracao": {
+    "status": "concluida",
+    "voz": "BY2YHOQTNuJ2oMUKv3Kg",
+    "modelo": "eleven_v4",
+    "velocidade": "0.92",
+    "velocidadeMontagem": 1.05,
+    "duracaoFonte": 34.56,
+    "blocosGerados": 1,
+    "saldoVerificadoAntesDaGeracao": true
+  },
+  "estilo": "Imagina Só 3D de blocos",
+  "duracaoEstimada": 36.117,
+  "composicao": "imagina-so-16-3d",
+  "criterios": "Gancho físico imediato; um único dia na escola; cada solução cria o próximo problema; previsão ciano e agora com identificação clara; sem mãe como protagonista; cenas completas e final fechado.",
+  "aplicacaoAnalise": "Teste novo após EP15 já utilizado; medir escolha de continuar, média assistida e inscritos em janelas iguais após publicação, sem promessa de viralização.",
+  "cenas": [
+    {
+      "cena": 1,
+      "fala": "Você acordou vendo dez segundos no futuro. E já viu seu tombo!",
+      "visual": "Primeiro quadro: visão ciano +10s mostra o tombo ao lado da cama. Volta ao agora: menino percebe que prevê o futuro e olha o tênis.",
+      "duracao": 3.6
+    },
+    {
+      "cena": 2,
+      "fala": "Desviou do tênis... mas pisou numa pecinha!",
+      "visual": "Menino salta o tênis, mas aterrissa numa peça de brinquedo. Close do pé e salto de dor cartunesco, sem ferimento.",
+      "duracao": 2.8
+    },
+    {
+      "cena": 3,
+      "fala": "Na escola, você previu a bola e desviou.",
+      "visual": "Na quadra da escola, breve visão da bola chegando ao rosto; de volta ao agora, menino abaixa e evita a bolada.",
+      "duracao": 2.8
+    },
+    {
+      "cena": 4,
+      "fala": "A bola derrubou o suco do valentão. Ele veio atrás!",
+      "visual": "A mesma bola acerta o copo do colega de camisa laranja. Suco espirra no peito; ele fica bravo e começa a correr atrás.",
+      "duracao": 3.4
+    },
+    {
+      "cena": 5,
+      "fala": "Você já sabia por onde fugir. Entrou na sala...",
+      "visual": "Visão rápida mostra o perseguidor indo à direita; menino corre para a esquerda e atravessa a porta da sala.",
+      "duracao": 3.3
+    },
+    {
+      "cena": 6,
+      "fala": "Bem na hora da prova surpresa!",
+      "visual": "Professor de óculos levanta a prova; menino freia assustado, carteiras e colegas dão contexto.",
+      "duracao": 2.1
+    },
+    {
+      "cena": 7,
+      "fala": "Usou o poder pra ver as respostas.",
+      "visual": "Sentado diante da prova em branco, menino usa o poder e sorri confiante. A borda ciano anuncia a visão.",
+      "duracao": 2.6
+    },
+    {
+      "cena": 8,
+      "fala": "Dez segundos depois... você ainda tava olhando pro teto.",
+      "visual": "Visão +10s: mesmo caderno em branco, menino olhando para o teto. Relógio avança, sorriso desaparece e colega continua escrevendo.",
+      "duracao": 3.3
+    },
+    {
+      "cena": 9,
+      "fala": "Entregou em branco. Viu o professor ligando pro seu pai.",
+      "visual": "Menino desliza a prova em branco para a mesa. Visão mostra professor pegando o telefone e ligando ao pai.",
+      "duracao": 3.6
+    },
+    {
+      "cena": 10,
+      "fala": "Correu até ele: Pai, já me desculpa!",
+      "visual": "Menino corre até o portão onde o pai espera e pede desculpa. Pai ainda não recebeu a chamada e fica confuso.",
+      "duracao": 2.8
+    },
+    {
+      "cena": 11,
+      "fala": "Pelo quê? Espera dez segundos.",
+      "visual": "Close do pai em “Pelo quê?”. Close do menino em “Espera dez segundos”. Elipse +10s; telefone toca, expressão do pai muda e filho encolhe.",
+      "duracao": 2.4
+    },
+    {
+      "cena": 12,
+      "fala": "Que vergonha você evitaria com esse poder? Comenta aí!",
+      "visual": "Menino pergunta olhando à câmera; bola vem em direção à lente, com clarão ciano que retoma a linguagem das previsões.",
+      "duracao": 3.1
+    }
+  ],
+  "interacao": "Que vergonha você evitaria? Relatos nos comentários, sem votação.",
+  "previa": {
+    "arquivo": "exportacoes/imagina-so/imagina-so-16-dez-segundos-no-futuro-PREVIA.mp4",
+    "duracao": 36.117,
+    "resolucao": "720x1280",
+    "narracao": false
+  },
+  "validacao": {
+    "typescript": "aprovado",
+    "quadros": 24,
+    "momentos": 9,
+    "decodificacaoIntegral": "aprovada",
+    "picoDB": -3.3,
+    "cards": 12
+  },
+  "aprovacaoVisual": "Usuário autorizou: pode narrar.",
+  "exportacao": {
+    "arquivo": "remotion/out/imagina-so-16-3d.mp4",
+    "entrega": "exportacoes/imagina-so/imagina-so-16-dez-segundos-no-futuro-3d.mp4",
+    "duracao": 33.877,
+    "resolucao": "1080x1920",
+    "quando": "2026-11-27T17:28:38.863Z"
+  },
+  "publicacao": {
+    "status": "enviado-privado",
+    "videoId": "QefOmearoy8",
+    "canal": "Imagina Só",
+    "canalId": "UCa4-MQ9b8HKqslWAqbudaiw",
+    "url": "https://youtube.com/shorts/QefOmearoy8",
+    "studio": "https://studio.youtube.com/video/QefOmearoy8/edit",
+    "visibilidade": "privado",
+    "titulo": "E se você pudesse ver 10 segundos no FUTURO? 😱 #shorts",
+    "metadadosVerificados": true,
+    "tags": 12,
+    "miniatura": "Frame automático 1 — reação ao pisar na peça",
+    "idioma": "Português (Brasil)",
+    "categoria": "Entretenimento",
+    "declaracaoIA": true,
+    "hd": "concluido",
+    "direitosAutorais": "Nenhum problema foi encontrado",
+    "videoRelacionado": "Não adicionado; recurso exige confirmar telefone do canal",
+    "playlist": "Não adicionada; nenhuma playlist disponível",
+    "quando": "2026-11-27T17:51:53.198Z"
+  }
+}

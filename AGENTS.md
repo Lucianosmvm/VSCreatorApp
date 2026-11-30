@@ -175,3 +175,15 @@ Mesma narração, sem gastar ElevenLabs: escolha as cenas (gancho + núcleo + CT
 (`src/tipos.ts`). Remapeie `especiais` e poses do índice original para o novo
 (ver `CondicionaisShort` em `src/videos/CondicionaisCSharp.tsx`) e registre como
 `<id>-short`. Painel, fichas e mascote se ajustam sozinhos ao formato em pé.
+
+## Canal "Imagina Só" (@imaginasoh) — Shorts 3D de bloco
+
+Quando o pedido for do Imagina Só ("e se…", "imagina só se…", mãe/pai/avó/filho em 3D de bloco), siga a skill
+`imagina-so` (`.agents/skills/imagina-so/SKILL.md`). Antes de qualquer roteiro, leia nela as **Diretrizes de retenção**
+(26/11/2026, da análise do canal):
+- Shorts de **32 s a 38 s**, sem pausas, direto para a sequência de situações engraçadas.
+- **"Mãe no controle"** em universos que o público conhece é o que mais retém (mãe dona do Roblox, motorista de Uber;
+  testar "dona da escola", "criadora do Minecraft"…). Marcas só na fala/título, nunca desenhadas.
+- **Melhor piada nos primeiros 3 segundos** (regra absurda ou frase típica de mãe já na fala 1).
+Direção editorial completa: `docs/imagina-so-direcao.md`. Estado e próximo número: tabela de vídeos na skill
+(o #13 "mãe jogando Roblox" está esperando créditos da ElevenLabs — não narre sem o usuário confirmar o saldo).

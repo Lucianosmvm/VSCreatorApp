@@ -1,0 +1,111 @@
+{
+  "id": "imagina-so-15-superpoderes-com-defeito-mwz2iaro",
+  "status": "exportado-narrado",
+  "aprovacaoVisualPendente": false,
+  "narracao": {
+    "status": "concluida",
+    "voz": "BY2YHOQTNuJ2oMUKv3Kg",
+    "modelo": "eleven_v4",
+    "velocidade": "0.92",
+    "velocidadeMontagem": 1.05,
+    "duracaoFonte": 36.88,
+    "blocosGerados": 1,
+    "saldoVerificadoAntesDaGeracao": true
+  },
+  "estilo": "Imagina Só 3D de blocos",
+  "tema": "superpoderes com defeito; protagonista menino e colegas, sem mãe",
+  "duracaoEstimada": 36.309,
+  "composicao": "imagina-so-15-3d",
+  "cenas": [
+    {
+      "cena": 1,
+      "fala": "Você ficou invisível... mas a roupa continuou aparecendo!",
+      "visual": "Filho some em um poof; uniforme vazio continua correndo e os amigos se assustam. Close do espaço vazio onde deveria estar o rosto.",
+      "duracao": 2.8
+    },
+    {
+      "cena": 2,
+      "fala": "E se seus superpoderes viessem com defeito?",
+      "visual": "Filho reaparece; cartões de habilidades com carimbo DEFEITO. A roupa vazia é a promessa visual da virada.",
+      "duracao": 2.6
+    },
+    {
+      "cena": 3,
+      "fala": "Teletransporte! Você chega na escola em um segundo.",
+      "visual": "Portal engole o menino e ele aparece na sala; mochila permanece no ponto de partida e some por outro portal.",
+      "duracao": 3.2
+    },
+    {
+      "cena": 4,
+      "fala": "Sua mochila? Foi parar no banheiro. Boa sorte com a tarefa!",
+      "visual": "Corte para banheiro: mochila surge sobre o vaso, filho olha pela porta e reage. Sem pessoas usando o banheiro.",
+      "duracao": 3.8
+    },
+    {
+      "cena": 5,
+      "fala": "Ler pensamentos! Agora você vai descobrir as respostas da prova.",
+      "visual": "Filho se concentra na prova; câmera se aproxima, ondas de leitura mental se espalham até os colegas.",
+      "duracao": 3.8
+    },
+    {
+      "cena": 6,
+      "fala": "Mas a turma inteira só pensa na mesma musiquinha!",
+      "visual": "Três colegas balançam a cabeça em sincronia com a mesma melodia; balões mostram notas iguais, filho desespera.",
+      "duracao": 3.3
+    },
+    {
+      "cena": 7,
+      "fala": "Superforça! Finalmente você consegue abrir aquele pote.",
+      "visual": "Filho força a tampa, ganha músculos sugeridos pela escala dos braços e abre o pote; tampa voa.",
+      "duracao": 3.1
+    },
+    {
+      "cena": 8,
+      "fala": "Só que a mesa não aguenta. E nem o chão!",
+      "visual": "Mesa se parte, rachaduras aparecem no piso, menino afunda num buraco de desenho animado com pote intacto.",
+      "duracao": 3.4
+    },
+    {
+      "cena": 9,
+      "fala": "Você volta na loja: Quero meu dinheiro de volta!",
+      "visual": "Volta ao vendedor da loja de poderes; menino exige reembolso e aponta o pote. Vendedor tenta disfarçar.",
+      "duracao": 3.2
+    },
+    {
+      "cena": 10,
+      "fala": "O vendedor fica invisível... mas esquece a roupa também!",
+      "visual": "Vendedor desaparece; roupa verde fica andando sozinha, menino aponta e reconhece o defeito.",
+      "duracao": 3.4
+    },
+    {
+      "cena": 11,
+      "fala": "Inventa um poder nos comentários. Quem responder escolhe o defeito!",
+      "visual": "Menino apresenta poder + defeito em comentários; uniforme vazio corre até a câmera, repetindo o enquadramento inicial.",
+      "duracao": 3.4
+    }
+  ],
+  "interacao": "Inventar um poder; respostas escolhem defeitos. História completa, sem depender de votação.",
+  "previa": {
+    "arquivo": "exportacoes/imagina-so/imagina-so-15-superpoderes-com-defeito-PREVIA.mp4",
+    "duracao": 36.309,
+    "resolucao": "720x1280",
+    "narracao": false
+  },
+  "validacao": {
+    "typescript": "aprovado",
+    "quadros": 22,
+    "momentos": 6,
+    "decodificacaoIntegral": "aprovada",
+    "picoDB": -3.4,
+    "cards": 11
+  },
+  "aprovacaoVisual": "Usuário autorizou: pode narrar.",
+  "exportacao": {
+    "arquivo": "remotion/out/imagina-so-15-3d.mp4",
+    "entrega": "exportacoes/imagina-so/imagina-so-15-superpoderes-com-defeito-3d.mp4",
+    "duracao": 35.435,
+    "resolucao": "1080x1920",
+    "quando": "2026-11-27T14:42:24.339Z"
+  },
+  "publicacao": "pendente"
+}

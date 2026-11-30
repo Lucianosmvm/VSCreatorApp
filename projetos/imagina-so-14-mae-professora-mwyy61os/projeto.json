@@ -1,0 +1,129 @@
+{
+  "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+  "elModel": "eleven_v4",
+  "elVelocidade": "0.92",
+  "elModo": "faixa",
+  "fps": "30",
+  "resolution": "1080x1920",
+  "transition": "0",
+  "globalPos": 80,
+  "globalStyle": "outline",
+  "frameCount": "18",
+  "motorRemotion": true,
+  "modoMascote": true,
+  "renderServidor": true,
+  "vidOn": false,
+  "appVersao": 2,
+  "nome": "Imagina So 14 - Mae professora",
+  "frames": [
+    {
+      "id": "professora-v4-0",
+      "prompt": "",
+      "text": "Imagina se sua mãe fosse sua professora! Você provavelmente acharia que teria um CHEAT na escola, né?",
+      "narration": ""
+    },
+    {
+      "id": "professora-v4-1",
+      "prompt": "",
+      "text": "Mano! Pede pra ela cancelar a prova!",
+      "narration": ""
+    },
+    {
+      "id": "professora-v4-2",
+      "prompt": "",
+      "text": "Deixa comigo!",
+      "narration": ""
+    },
+    {
+      "id": "professora-v4-3",
+      "prompt": "",
+      "text": "Filho, cadê sua tarefa?",
+      "narration": ""
+    },
+    {
+      "id": "professora-v4-4",
+      "prompt": "",
+      "text": "Esqueci em casa!",
+      "narration": ""
+    },
+    {
+      "id": "professora-v4-5",
+      "prompt": "",
+      "text": "Mentira! EU MORO LÁ!",
+      "narration": ""
+    },
+    {
+      "id": "professora-v4-6",
+      "prompt": "",
+      "text": "É... parece que seu cheat não funcionou!",
+      "narration": ""
+    },
+    {
+      "id": "professora-v4-7",
+      "prompt": "",
+      "text": "Turma, prova surpresa!",
+      "narration": ""
+    },
+    {
+      "id": "professora-v4-8",
+      "prompt": "",
+      "text": "Mãezinha, lembra que sou seu filho favorito?",
+      "narration": ""
+    },
+    {
+      "id": "professora-v4-9",
+      "prompt": "",
+      "text": "Você é meu único filho!",
+      "narration": ""
+    },
+    {
+      "id": "professora-v4-10",
+      "prompt": "",
+      "text": "Então minhas chances são boas!",
+      "narration": ""
+    },
+    {
+      "id": "professora-v4-11",
+      "prompt": "",
+      "text": "Sua nota é que não vai ser!",
+      "narration": ""
+    },
+    {
+      "id": "professora-v4-12",
+      "prompt": "",
+      "text": "Mas você finalmente estaria livre, certo?",
+      "narration": ""
+    },
+    {
+      "id": "professora-v4-13",
+      "prompt": "",
+      "text": "LIBERDADEEEE!",
+      "narration": ""
+    },
+    {
+      "id": "professora-v4-14",
+      "prompt": "",
+      "text": "Vamos pra casa, filho!",
+      "narration": ""
+    },
+    {
+      "id": "professora-v4-15",
+      "prompt": "",
+      "text": "MANO, VOCÊ MORA COM A PROFESSORA!",
+      "narration": ""
+    },
+    {
+      "id": "professora-v4-16",
+      "prompt": "",
+      "text": "NÃÃÃÃÃO!",
+      "narration": ""
+    },
+    {
+      "id": "professora-v4-17",
+      "prompt": "",
+      "text": "E aí, você sobreviveria se sua mãe fosse sua professora? Comenta aí!",
+      "narration": ""
+    }
+  ],
+  "salvoEm": "2026-11-27T13:41:25.519Z"
+}
