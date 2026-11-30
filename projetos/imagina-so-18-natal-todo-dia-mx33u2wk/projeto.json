@@ -1,0 +1,81 @@
+{
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "elModel": "eleven_v4",
+ "elVelocidade": "0.92",
+ "elModo": "faixa",
+ "fps": "30",
+ "resolution": "1080x1920",
+ "transition": "0",
+ "globalPos": 80,
+ "globalStyle": "outline",
+ "frameCount": "10",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "vidOn": false,
+ "appVersao": 2,
+ "nome": "Imagina So 18 - Natal todo dia",
+ "frames": [
+  {
+   "id": "fmx33u2wk-0",
+   "prompt": "",
+   "text": "E se o Natal fosse todo dia? Sua mãe já te enrolou no pisca-pisca.",
+   "narration": ""
+  },
+  {
+   "id": "fmx33u2wk-1",
+   "prompt": "",
+   "text": "Toda manhã, ela monta a árvore. E você carrega as caixas.",
+   "narration": ""
+  },
+  {
+   "id": "fmx33u2wk-2",
+   "prompt": "",
+   "text": "A ceia é todo dia. E a louça também.",
+   "narration": ""
+  },
+  {
+   "id": "fmx33u2wk-3",
+   "prompt": "",
+   "text": "Presente? Uma meia. Todo dia, uma meia nova.",
+   "narration": ""
+  },
+  {
+   "id": "fmx33u2wk-4",
+   "prompt": "",
+   "text": "Seu pai vira Papai Noel. E derrete no calor de dezembro.",
+   "narration": ""
+  },
+  {
+   "id": "fmx33u2wk-5",
+   "prompt": "",
+   "text": "O panetone com uva-passa nunca acaba.",
+   "narration": ""
+  },
+  {
+   "id": "fmx33u2wk-6",
+   "prompt": "",
+   "text": "E a foto da família? Sua mãe tira 300. Alguém sempre pisca.",
+   "narration": ""
+  },
+  {
+   "id": "fmx33u2wk-7",
+   "prompt": "",
+   "text": "Até que um dia, ela cancela o Natal. Dá muito trabalho.",
+   "narration": ""
+  },
+  {
+   "id": "fmx33u2wk-8",
+   "prompt": "",
+   "text": "E todo mundo descobre quem fazia tudo sozinha.",
+   "narration": ""
+  },
+  {
+   "id": "fmx33u2wk-9",
+   "prompt": "",
+   "text": "O que nunca falta no Natal da sua casa? Comenta aí!",
+   "narration": ""
+  }
+ ],
+ "salvoEm": "2026-11-30T10:07:48.000Z"
+}

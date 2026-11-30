@@ -46,3 +46,6 @@ Pedido explícito: experimentar outras oportunidades de engajamento, preservando
 ## Final sem CTA — teste pedido em 27/11/2026
 
 A partir do EP17, encerrar o Short na última piada, sem perguntar “comenta aí”, pedir curtida/inscrição ou anunciar despedida depois da resolução. Preparar loop visual sem cartela de encerramento ou cauda vazia. Na narração final, preservar a última palavra e ajustar o corte ao áudio real. CTA pode ficar apenas na descrição ou comentário fixado. O usuário sugeriu isso para testar retenção e repetição; não tratar o ganho como comprovado. Comparar depois da publicação em janelas de mesma idade. Esta preferência substitui as recomendações antigas de CTA falado obrigatório.
+
+- **Sem pergunta nem "comenta aí" no fim: o vídeo termina em loop** (volta ao quadro da abertura e corta). Na hora da pergunta o público passa o vídeo. Convite para comentar só na descrição.
+- **Formato definido em 30/11/2026** (`docs/imagina-so-analise-2026-11-30.md`): 33–38 s; alternar **A** "você + poder com defeito, começando na ação" e **B** "mãe no controle de universo conhecido"; sem cena de pergunta no fim (loop); desafio específico só no comentário fixado/descrição; título curto.

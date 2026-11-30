@@ -1,0 +1,75 @@
+{
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "elModel": "eleven_v4",
+ "elVelocidade": "0.92",
+ "elModo": "faixa",
+ "fps": "30",
+ "resolution": "1080x1920",
+ "transition": "0",
+ "globalPos": 80,
+ "globalStyle": "outline",
+ "frameCount": "9",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "vidOn": false,
+ "appVersao": 2,
+ "nome": "Imagina So 20 - Amigo secreto da familia",
+ "frames": [
+  {
+   "id": "fmx34yqr8-0",
+   "prompt": "",
+   "text": "Amigo secreto da família. E você tirou o seu próprio nome.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yqr8-1",
+   "prompt": "",
+   "text": "O tio faz a piada do pavê. Pela décima vez. Todo mundo ri por educação.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yqr8-2",
+   "prompt": "",
+   "text": "A avó fala quem ela tirou antes de começar.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yqr8-3",
+   "prompt": "",
+   "text": "Seu pai dá uma meia. De novo. A mesma do ano passado.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yqr8-4",
+   "prompt": "",
+   "text": "O primo fala tanta coisa que a família descobre na primeira dica.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yqr8-5",
+   "prompt": "",
+   "text": "Sua mãe dá um presente de 10 reais embrulhado num papel de 50.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yqr8-6",
+   "prompt": "",
+   "text": "E o seu presente? Um vale-abraço feito à mão.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yqr8-7",
+   "prompt": "",
+   "text": "Mas aí todo mundo pede um vale-abraço. Inclusive o tio do pavê.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yqr8-8",
+   "prompt": "",
+   "text": "No fim, você ganhou de todo mundo sem gastar nada.",
+   "narration": ""
+  }
+ ],
+ "salvoEm": "2026-11-30T10:39:25.000Z"
+}

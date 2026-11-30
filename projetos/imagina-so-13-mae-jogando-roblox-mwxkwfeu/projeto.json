@@ -1,87 +1,75 @@
 {
- "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
- "elModel": "eleven_v4",
- "elVelocidade": "0.92",
- "elModo": "faixa",
- "fps": "30",
- "resolution": "1080x1920",
- "transition": "0",
- "globalPos": 80,
- "globalStyle": "outline",
- "frameCount": "11",
- "motorRemotion": true,
- "modoMascote": true,
- "renderServidor": true,
- "vidOn": false,
- "appVersao": 2,
- "nome": "Imagina So 13 - Mae jogando Roblox",
- "frames": [
-  {
-   "id": "fmwxkwfeu-0",
-   "prompt": "",
-   "text": "E se a sua mãe jogasse Roblox pela primeira vez?",
-   "narration": ""
-  },
-  {
-   "id": "fmwxkwfeu-1",
-   "prompt": "",
-   "text": "Primeiro, ela segura o controle de cabeça pra baixo.",
-   "narration": ""
-  },
-  {
-   "id": "fmwxkwfeu-2",
-   "prompt": "",
-   "text": "O boneco dela anda pra trás e cai do mapa. Três vezes.",
-   "narration": ""
-  },
-  {
-   "id": "fmwxkwfeu-3",
-   "prompt": "",
-   "text": "No chat, ela escreve tudo em letra maiúscula: BOM DIA!",
-   "narration": ""
-  },
-  {
-   "id": "fmwxkwfeu-4",
-   "prompt": "",
-   "text": "E convida o servidor inteiro pra almoçar.",
-   "narration": ""
-  },
-  {
-   "id": "fmwxkwfeu-5",
-   "prompt": "",
-   "text": "A skin dela? Vestido de festa e bolsa. Pra fugir de zumbi.",
-   "narration": ""
-  },
-  {
-   "id": "fmwxkwfeu-6",
-   "prompt": "",
-   "text": "Mas em 10 minutos, ela aprende tudo.",
-   "narration": ""
-  },
-  {
-   "id": "fmwxkwfeu-7",
-   "prompt": "",
-   "text": "E ganha de você, do seu pai e do servidor inteiro.",
-   "narration": ""
-  },
-  {
-   "id": "fmwxkwfeu-8",
-   "prompt": "",
-   "text": "Agora ela não larga mais o controle.",
-   "narration": ""
-  },
-  {
-   "id": "fmwxkwfeu-9",
-   "prompt": "",
-   "text": "E é você que fala: mãe, vai dormir, amanhã tem trabalho!",
-   "narration": ""
-  },
-  {
-   "id": "fmwxkwfeu-10",
-   "prompt": "",
-   "text": "E a sua mãe, já jogou com você? Comenta aí!",
-   "narration": ""
-  }
- ],
- "salvoEm": "2026-11-26T13:18:53.000Z"
+  "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+  "elModel": "eleven_v4",
+  "elVelocidade": "0.92",
+  "elModo": "faixa",
+  "fps": "30",
+  "resolution": "1080x1920",
+  "transition": "0",
+  "globalPos": 80,
+  "globalStyle": "outline",
+  "frameCount": "9",
+  "motorRemotion": true,
+  "modoMascote": true,
+  "renderServidor": true,
+  "vidOn": false,
+  "appVersao": 2,
+  "nome": "Imagina So 13 - Mae jogando Roblox",
+  "frames": [
+    {
+      "id": "fmwxkwfeu-0",
+      "prompt": "",
+      "text": "E se a sua mãe jogasse Roblox? Ela segura o controle de cabeça pra baixo.",
+      "narration": ""
+    },
+    {
+      "id": "fmwxkwfeu-2",
+      "prompt": "",
+      "text": "O boneco dela anda pra trás e cai do mapa. Três vezes.",
+      "narration": ""
+    },
+    {
+      "id": "fmwxkwfeu-3",
+      "prompt": "",
+      "text": "No chat, ela escreve tudo em letra maiúscula: BOM DIA!",
+      "narration": ""
+    },
+    {
+      "id": "fmwxkwfeu-4",
+      "prompt": "",
+      "text": "E convida o servidor inteiro pra almoçar.",
+      "narration": ""
+    },
+    {
+      "id": "fmwxkwfeu-5",
+      "prompt": "",
+      "text": "A skin dela? Vestido de festa e bolsa. Pra fugir de zumbi.",
+      "narration": ""
+    },
+    {
+      "id": "fmwxkwfeu-6",
+      "prompt": "",
+      "text": "Mas em 10 minutos, ela aprende tudo.",
+      "narration": ""
+    },
+    {
+      "id": "fmwxkwfeu-7",
+      "prompt": "",
+      "text": "E ganha de você, do seu pai e do servidor inteiro.",
+      "narration": ""
+    },
+    {
+      "id": "fmwxkwfeu-8",
+      "prompt": "",
+      "text": "Agora ela não larga mais o controle.",
+      "narration": ""
+    },
+    {
+      "id": "fmwxkwfeu-9",
+      "prompt": "",
+      "text": "E é você que fala: mãe, vai dormir, amanhã tem trabalho!",
+      "narration": ""
+    }
+  ],
+  "salvoEm": "2026-11-30T10:23:38.000Z"
 }

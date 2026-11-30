@@ -1,0 +1,75 @@
+{
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "elModel": "eleven_v4",
+ "elVelocidade": "0.92",
+ "elModo": "faixa",
+ "fps": "30",
+ "resolution": "1080x1920",
+ "transition": "0",
+ "globalPos": 80,
+ "globalStyle": "outline",
+ "frameCount": "9",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "vidOn": false,
+ "appVersao": 2,
+ "nome": "Imagina So 21 - Presente que realiza desejos",
+ "frames": [
+  {
+   "id": "fmx34yyi7-0",
+   "prompt": "",
+   "text": "Você abriu o presente de Natal, e ele realiza tudo o que você fala. Literalmente.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yyi7-1",
+   "prompt": "",
+   "text": "Você diz: tô morrendo de fome. E chove panetone na sala.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yyi7-2",
+   "prompt": "",
+   "text": "Você reclama: que calor! E a casa vira um iglu.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yyi7-3",
+   "prompt": "",
+   "text": "Você diz que o tio do pavê não para de falar. Ele vira um pavê.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yyi7-4",
+   "prompt": "",
+   "text": "Você pede: queria que todo mundo sumisse. E a ceia fica vazia.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yyi7-5",
+   "prompt": "",
+   "text": "Sozinho, a ceia inteira é sua. Mas não tem graça nenhuma.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yyi7-6",
+   "prompt": "",
+   "text": "Você desesperado: queria minha família de volta!",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yyi7-7",
+   "prompt": "",
+   "text": "E todos voltam. Inclusive o tio do pavê. Ainda feito de pavê.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yyi7-8",
+   "prompt": "",
+   "text": "Agora você só fala uma coisa por ano: feliz Natal.",
+   "narration": ""
+  }
+ ],
+ "salvoEm": "2026-11-30T10:39:35.000Z"
+}

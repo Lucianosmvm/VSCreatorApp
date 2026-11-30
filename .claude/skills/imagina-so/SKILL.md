@@ -27,17 +27,22 @@ Nunca recrie peça que já existe: confira a lista do kit abaixo antes de desenh
 | 10 | Mãe motorista de Uber (v2) | `MaeUber3D.tsx` | `imagina-so-10-3d` | família, **1.05x**, ~38 s | 1º da série "Se a sua mãe fosse…"; **referência de comédia visual**: freada amassa, derrete/congela, barba de espera, cavalo de pau visto de cima, carro pulando no grave, estátua com passarinho, tribunal |
 | 11 | E se a internet acabasse | `Internet3D.tsx` | `imagina-so-11-3d` | família, 1.05x, ~42 s | falando com quem assiste; Wi-Fi que quebra, roteador com contador, pai no telhado, vampiro no sol, avó de 40 min + estátua, jornal, mãe desmaia; callback 47× → 48× |
 | 12 | E se os dinossauros não fossem extintos | `Dinos3D.tsx` | `imagina-so-12-3d` | família, 1.05x, ~42 s | T-rex na câmera (loop), asteroide no espaço, ônibus de pescoço comprido, raptor no sofá, T-rex rouba a picanha, fuga na escola, pterodátilo, T-rex obedece a mãe |
+| 13 | E se a sua MÃE jogasse Roblox | `MaeJoga3D.tsx` | `imagina-so-13-3d` | formato B, 1.0x, ~32 s, 9 falas, **sem CTA, loop** | controle de cabeça pra baixo, boneco cai do mapa 3×, chat em MAIÚSCULAS, almoço do servidor, vestido + bolsa fugindo de zumbi, modo pro, placar 99×0, estátuas, 03:47, você manda ela dormir |
 | 14 | Mãe professora V4 — roteiro do usuário | `MaeProfessoraV4.tsx` | `imagina-so-14-v4-3d` | ~38 s, 18 cenas, narrado | CHEAT na escola, EU MORO LÁ, prova surpresa, filho favorito e mora com a professora |
 | 15 | Superpoderes com defeito | `PoderesDefeito3D.tsx` | `imagina-so-15-3d` | ~35 s, 11 cenas, narrado | invisibilidade com roupa, mochila no banheiro, pensamentos musicais, força quebra mesa, vendedor invisível |
 | 16 | Dez segundos no futuro | `Futuro3D.tsx` | `imagina-so-16-3d` | ~34 s, 12 cenas, narrado | visões ciano, bola derruba suco, fuga para prova e desculpa antes da ligação |
 | 17 | Lag na vida real | `LagNarrado3D.tsx` | `imagina-so-17-3d` | ~33 s, 11 cenas, narrado, SEM CTA | atrasos físicos e de voz, reiniciar devolve à segunda-feira, loop visual |
+| 18 | E se o Natal fosse todo dia | `Natal3D.tsx` | `imagina-so-18-3d` | mãe no controle, 1.05x, ~32 s, **sem CTA, loop** | piada do pisca-pisca na fala 1; árvore que se monta, torre de presentes, louça ×365, meia por dia, pai Noel derretendo, panetone infinito, foto 300× com alguém piscando, mãe cancela o Natal |
+| 19 | E se você virasse o Papai Noel | `PapaiNoel3D.tsx` | `imagina-so-19-3d` | formato A, 1.05x, ~36 s, **sem CTA, loop** | trenó no telhado, renas, lista de 2 bilhões, entalado no ar-condicionado, derrete a 38 °C, cachorro, carta, bateria 0%, dorme no trenó |
+| 20 | Amigo secreto da família | `AmigoSecreto3D.tsx` | `imagina-so-20-3d` | família na ceia, 1.0x, ~35 s, **sem CTA, loop** | tirou o próprio nome, tio do pavê, avó entrega, meia repetida, primo, papel de 50, vale-abraço |
+| 21 | Presente que realiza tudo que você fala | `PresenteMagico3D.tsx` | `imagina-so-21-3d` | formato A, 1.1x, ~36 s, **sem CTA, loop** | chuva de panetone, casa vira iglu, tio vira pavê, família some e volta |
 
 MP4 e texto do YouTube de cada um em `exportacoes/imagina-so/` (`imagina-so-NN-*.mp4`, `imagina-so-NN-youtube.txt`).
 Os EP07 a EP12 estão exportados e narrados; publicação confirmada no Studio em 27/11/2026. Do #10 vale a **v2** (`imagina-so-10-mae-motorista-uber-3d-v2.mp4`). Próximo número livre: **18**. #13 continua reservado e aguardando créditos. #14 V4 está narrado e exportado com o roteiro integral do usuário.
 
-**#13 aguardando créditos da ElevenLabs** (26/11/2026): "E se a sua MÃE jogasse Roblox pela primeira vez?" — roteiro aprovado, projeto criado em `projetos/imagina-so-13-mae-jogando-roblox-mwxkwfeu` (11 cenas, ~37 s). Quando a cota renovar: `python ferramentas/narrar.py imagina-so-13-mae-jogando-roblox-mwxkwfeu` e montar (falta criar vestido de festa, bolsa e zumbi). **ANTES de narrar o #13**, aplique as Diretrizes de retenção: juntar as falas 1 e 2 em "E se a sua mãe jogasse Roblox? Ela segura o controle de cabeça pra baixo." (piada nos 3 primeiros segundos, vídeo ~33 s) — editar `projetos/imagina-so-13-mae-jogando-roblox-mwxkwfeu/projeto.json` (atualizar `salvoEm`) e só então narrar. Créditos da ElevenLabs acabaram em 26/11/2026 (cota 30.003/mês); não tente narrar sem confirmar com o usuário que o saldo voltou.
+**#13 feito e exportado (30/11/2026)** — `exportacoes/imagina-so/imagina-so-13-mae-jogando-roblox-3d.mp4` (32,1 s, sem CTA, loop) e `imagina-so-13-youtube.txt` (com comentário fixado sugerido).
 
-**Próximo depois do #13 — roteiro do Natal APROVADO pelo usuário (30/11/2026; não mostrar de novo, só narrar):** "E se o Natal fosse todo dia?" com a mãe organizando (busca real: "e se o natal fosse todos os dias"; tema de época, publicar em dezembro). Roteiro em `docs/imagina-so-roteiro-natal.json` (10 cenas, ~35 s, piada na fala 1: a mãe já te enrolou no pisca-pisca). Quando o usuário confirmar que há créditos: `python ferramentas/novo_projeto.py docs/imagina-so-roteiro-natal.json`, narrar e montar. Peças a criar: árvore de Natal, pisca-pisca, meia, panetone, gorro/roupa de Papai Noel para o pai. Ideia de reserva: "E se a sua MÃE fosse a DIRETORA da escola?" (busca real "se minha mãe fosse a diretora"; abertura com o nome completo no alto-falante). Escolhido pela análise do canal: títulos com MÃE (+ Roblox) tiveram 4–8× mais views que pai/avó.
+**Natal (dezembro de 2026):** prontos #18 (Natal todo dia), #19 (Papai Noel), #20 (amigo secreto) e #21 (presente mágico); publicar até ~20/12. Próximo número: **22**. **#18 Natal feito e exportado (30/11/2026)** — `exportacoes/imagina-so/imagina-so-18-natal-todo-dia-3d.mp4` (32,2 s, sem a pergunta final, em loop) e `imagina-so-18-youtube.txt`. Publicar em dezembro. Ideia de reserva para depois do #13: "E se a sua MÃE fosse a DIRETORA da escola?" (busca real "se minha mãe fosse a diretora"; abertura com o nome completo no alto-falante).
 
 O EP09 revisado está narrado e exportado em `exportacoes/imagina-so/imagina-so-09-mae-99-noites-3d.mp4`. Projeto: `projetos/imagina-so-09-mae-monstro-da-floresta-mwutrfij`. Fonte ATIVA: `remotion/src/imaginaso/MaeFlorestaGameplay3D.tsx`; timeline real `timeline.json`. A versão antiga `MaeFloresta3D.tsx` não é a composição ativa. Publicação pendente; próximo episódio 13.
 
@@ -57,7 +62,21 @@ Buscas reais no autocompletar: "se minha mãe fosse uber" (feito no #10), "…pr
 
 ## Atualização solicitada em 27/11/2026
 
-- **Final na piada, sem CTA falado** a partir do teste EP17: não acrescentar pergunta para comentários, inscrição, curtida ou despedida depois do desfecho. Encerrar na última piada e preparar emenda visual para o início. Interação pode ficar na descrição/comentário fixado. É hipótese de retenção a avaliar, sem garantia de alcance. Esta atualização substitui a regra antiga de terminar sempre com pergunta + “Comenta aí!”.
+- **Final na piada, SEM pergunta nem CTA — o vídeo termina em LOOP. Regra fixa do usuário (30/11/2026):** na hora do "comenta aí" ou da pergunta final o público passa o vídeo e a retenção cai. Depois da última piada, ~1 s voltando ao mesmo quadro da abertura (câmera, personagens e estado iguais) e corta; referência `Natal3D.tsx` (`LOOP0`). Se ficar abaixo de 32 s, estique a reação final antes do corte. Histórico: começou como teste no EP17; não acrescentar pergunta para comentários, inscrição, curtida ou despedida depois do desfecho. Encerrar na última piada e preparar emenda visual para o início. Interação pode ficar na descrição/comentário fixado. É hipótese de retenção a avaliar, sem garantia de alcance. Esta atualização substitui a regra antiga de terminar sempre com pergunta + “Comenta aí!”.
+
+## Formato definido pela análise de 30/11/2026 (vale para todo vídeo novo)
+
+Detalhes e números em `docs/imagina-so-analise-2026-11-30.md`. Resumo:
+- **Duração 33–38 s (alvo 35).** Os 4 vídeos acima de 6 mil views têm 34–38 s; os de 49–53 s ficaram no meio/baixo.
+- **Dois formatos, alternando:**
+  - **A — "Você com um poder que dá errado", começando NO MEIO da ação** (10 s no futuro: 10,3 mil; superpoderes com defeito: 6,7 mil).
+    1ª frase já com o poder e a primeira falha ("Você acordou… e já…").
+  - **B — "Mãe no controle de um universo conhecido"** (mãe dona do Roblox: 12 mil; mãe motorista de Uber: 6,3 mil).
+  - Evitar pai/avó como protagonista e temas abstratos (internet, mentiras): ficaram em ~1,3–1,9 mil.
+- **Abertura:** a 1ª frase já é a 1ª piada; o "E se…" fica no título.
+- **Sem cena de pergunta / "Comenta aí" no fim — final em LOOP.** Para comentários, um **desafio específico** (estilo
+  "Inventa um poder… quem responder escolhe o defeito", que gerou 78 comentários) vai no **comentário fixado e na descrição**.
+- **Título curto**, 1–2 palavras em MAIÚSCULAS + emoji + #shorts (título longo com nome de jogo entre parênteses rendeu pouco).
 
 ## Diretrizes de retenção (análise do canal, 26/11/2026)
 
@@ -104,7 +123,7 @@ Vieram da análise de desempenho dos Shorts publicados (o usuário pediu para an
   Nunca use personagem de outra obra (ex.: "mãe vs sukuna" é muito buscado, mas não pode).
 - Pode citar Roblox/Robux no texto e no título, mas **nunca** desenhar marca, logo ou personagem real.
 - Dois formatos:
-  - **Família/situação** (#01, #02, #03, #05): 12–14 cenas, gancho → escalada → virada → recompensa → pergunta.
+  - **Família/situação** (#01, #02, #03, #05): 12–14 cenas, gancho → escalada → virada → recompensa → volta ao início (loop, sem pergunta).
   - **Escalada DIA N** (#04): "Dia 1: …", "Dia 4: …" com número dobrando e comparação **real** em cada cena (confira as contas e diga ao usuário).
 - Uma ideia por cena, 6–14 palavras; números em dígitos (`10 mil`, `4 minutos`); horários falados por extenso ("às 10 da noite") para a ElevenLabs; unidades como "por hora" depois da 1ª vez. Sem `<`/`>`.
 - Cena 1 = gancho com ação imediata. Última = piada que fecha a história, sem CTA falado; emenda para o começo, conforme atualização de 27/11/2026.
@@ -126,12 +145,13 @@ Peças prontas em `remotion/src/imaginaso/`:
 
 | Arquivo | O quê |
 |---|---|
-| `Bloco3D.tsx` | `Caixa` (toon + contorno), `Camera`, `Boneco3D` (tipos `mae/filho/pai/avo`; `expr` `feliz/brava/medo/sono`; `bracoE/D [rotX, rotZ]`, `pernaE/D`, `cabeca`, `olhosBrilho`, `boca` (fala), `segura/seguraE`, `gelo`, `pele`, `coroa`, `casaco`, `trico`, `disfarce`, `social`, `avental`, `oculos`, `barba` 0..1, `pedra` (estátua cinza), cores; `amassa` = escala [x,y,z] no grupo do ator para esticar/achatar), `Mundo3D` (pátio + casa), `Aura`, `Poeira`, `Brilhos`, `Laser`, `Chinelo3D`, `Controle3D`, `Tigela3D`, `Coracao3D`, `Pia3D`, `tremor` |
-| `Objetos3D.tsx` | `Trono3D`, `Relogio3D` (h decimal), `Brocolis3D`, `Cadeado3D`, `Lupa3D`, `Livro3D`, `Moeda3D`, `Poof3D`, `Porquinho3D`, `Pergaminho3D`, `Churrasqueira3D` (dourada), `Trofeu3D`, `Explosao3D`, `Holofote3D`, `Sofa3D`, `Espeto3D`, `CadeiraBalanco3D`, `Bolo3D` (inteiro/fatia), `Monstro3D` (cobertor), `Xicara3D`, `TV3D`, `Nota3D`, `Celular3D`, `Casaco3D`, `Lousa3D` (cheia, ✓), `Robo3D`, `Cachorro3D` (fala), `Portal3D`, `Lampada3D`, `Lapis3D`, `Mesa3D`, `Caderno3D`, `Spray3D`, `Botao3D`, `Mochila3D`, `Tradutor3D`, `FoguetePapelao3D`, `Bandeja3D`, `Esfregao3D`, `Balde3D`, `Marmita3D`, `Salgadinho3D`, `Martelo3D`, `Passaro3D` (voando), `Teia3D`, `WifiIcone3D` (`quebra` 0..1), `Roteador3D` (luzes; `morto`), `Antena3D`, `Jornal3D`, `Foto3D`, `Sanduiche3D` |
+| `Bloco3D.tsx` | `Caixa` (toon + contorno), `Camera`, `Boneco3D` (tipos `mae/filho/pai/avo`; `expr` `feliz/brava/medo/sono`; `bracoE/D [rotX, rotZ]`, `pernaE/D`, `cabeca`, `olhosBrilho`, `boca` (fala), `segura/seguraE`, `gelo`, `pele`, `coroa`, `casaco`, `trico`, `disfarce`, `social`, `avental`, `oculos`, `barba` 0..1, `pedra` (estátua cinza), `gorro` (gorro de Natal), `noel` (roupa de Papai Noel), `vestido` (cor do vestido de festa), cores; `amassa` = escala [x,y,z] no grupo do ator para esticar/achatar), `Mundo3D` (pátio + casa), `Aura`, `Poeira`, `Brilhos`, `Laser`, `Chinelo3D`, `Controle3D`, `Tigela3D`, `Coracao3D`, `Pia3D`, `tremor` |
+| `Objetos3D.tsx` | `Trono3D`, `Relogio3D` (h decimal), `Brocolis3D`, `Cadeado3D`, `Lupa3D`, `Livro3D`, `Moeda3D`, `Poof3D`, `Porquinho3D`, `Pergaminho3D`, `Churrasqueira3D` (dourada), `Trofeu3D`, `Explosao3D`, `Holofote3D`, `Sofa3D`, `Espeto3D`, `CadeiraBalanco3D`, `Bolo3D` (inteiro/fatia), `Monstro3D` (cobertor), `Xicara3D`, `TV3D`, `Nota3D`, `Celular3D`, `Casaco3D`, `Lousa3D` (cheia, ✓), `Robo3D`, `Cachorro3D` (fala), `Portal3D`, `Lampada3D`, `Lapis3D`, `Mesa3D`, `Caderno3D`, `Spray3D`, `Botao3D`, `Mochila3D`, `Tradutor3D`, `FoguetePapelao3D`, `Bandeja3D`, `Esfregao3D`, `Balde3D`, `Marmita3D`, `Salgadinho3D`, `Martelo3D`, `Passaro3D` (voando), `Teia3D`, `WifiIcone3D` (`quebra` 0..1), `Roteador3D` (luzes; `morto`), `Antena3D`, `Jornal3D`, `Foto3D`, `Sanduiche3D`, `ArvoreNatal3D` (`cresce`, `acesa`), `PiscaPisca3D` (espiral, `acesa`), `Meia3D`, `Panetone3D` (`fatia`), `Presente3D` (`aberta`), `BolaNatal3D`, `Bolsa3D`, `Zumbi3D` (`passo`), `TVJogo3D` (tela de jogo de blocos; `caindo`), `Treno3D`, `Rena3D` (`come`, `nariz`), `Pave3D` (`rosto`, `boca` — o tio vira pavê), `Iglu3D`, `ArCondicionado3D` |
 | `Cenarios3D.tsx` | `Rua3D` (mundo que corre com `desloc`, janelas quebráveis), `Nuvens3D`, `Onibus3D`, `Guepardo3D`, `CarroCorrida3D`, `Aviao3D`, `Estrelas3D`, `Terra3D`, `Lua3D`, `Riscos3D` (velocidade da luz), `ConeSom3D`, `Anel3D`, `Rastro3D`, `Cacos3D`, `Dinossauro3D` (T-rex, frente +z; `boca`, `andando`, `pisao`), `PescocoLongo3D` (frente +x, costas planas y≈3.5 para passageiros), `Raptor3D`, `Pterodatilo3D`, `Asteroide3D`, `Escola3D`, `Piscina3D`, `Onda3D`, `CarroFamilia3D` (vidros transparentes, só o banco do motorista na frente; motorista x 0.75 z −0.5, banco de trás x −1.0 z 0.5; `janela`), `Mercado3D` |
 | `EscolaInterior3D.tsx` | `SalaAula3D`, `CarteiraEscolar3D`, `CadeiraEscolar3D`, `Carimbo3D`, `ZeroNota3D`, `CopoEscola3D`, `HistoricoJogo3D`, `PilhaPratos3D` |
 | `Floresta3D.tsx` | `Floresta3D`, `ArvoreFloresta3D`, `Fogueira3D`, `Lanterna3D`, `FeixeLanterna3D`, `PortaoMadeira3D`, `BancoTronco3D` |
 | `Sobrevivencia3D.tsx` | `Machado3D`, `Lenha3D`, `Tenda3D`, `AcampamentoGameplay3D`, `GalhosCoroa3D`, `CavernaResgate3D` |
+| `Ceia3D.tsx` | `MesaCeia3D` (mesa da ceia + árvore) e `LUGARES` (voce, mae, pai, avo, tio, primo em volta da mesa). Câmeras: plano geral **de cima** (`[0.6, 9, 6.2]`), close de uma pessoa **alto e na direção em que ela olha** (`close()` em `AmigoSecreto3D.tsx`); quem senta do lado da câmera some no plano de frente |
 | `Camada2D.tsx` | `montarFala(tl, {vel, inicio})` → `S[k]` (início da cena), `W(k, "palavra", n)` (instante da palavra, sem acento/pontuação), `Legenda3D`, `Faixa3D` (banners), `Balao3D` (digitado), `Sobe3D`, `Flash`, `Marca3D` |
 
 Passos:
@@ -151,6 +171,7 @@ Convenções e armadilhas (todas já aconteceram):
 - Deitado de barriga para cima: `rot: [-PI/2, 0, 0]`. Voando de super-herói para +x: `rotY: PI/2` + `rot: [0, 0, -PI/2]` — o corpo fica à **direita** dos pés (centro ≈ x + 1.5): mire a câmera ali.
 - Objeto na mão gira junto com o braço: compense com `rot` (ex.: braço −1.3 → objeto `rot [1.3, 0, 0]`).
 - O HUD/banners ocupam o terço de cima da tela: mire a câmera **mais alto** (alvo y ≈ 2.2–2.6) e afaste (8–12 unidades para dois personagens; a largura visível é ~0,47 × a distância).
+- Câmera na sala com sofá (#13): TV no canto (`[-3, 0, -3.2]`, `rotY 0.6`), nunca entre a câmera e a família; câmeras a ≥ 5 unidades do sofá (`[3.6, 4.6, -6.4]` → alvo `[0, 1.7, 1.2]`).
 - Câmera não pode atravessar objetos (TV, grelha na frente do rosto): suba ou desloque a câmera.
 - Luz pontual forte lava o rosto: aura `intensity` ≤ 1.2. Olhos vermelhos (`olhos`) leem como **vilão** — use só para brava/chefe; empolgação = `Brilhos`.
 - Texto amarelo sobre fundo amarelo some: contorno (`WebkitTextStroke`).
@@ -182,9 +203,13 @@ Obs.: o `npm` do PATH está quebrado; para instalar pacotes use
 
 - Copiar para `exportacoes/imagina-so/imagina-so-NN-<tema>-3d.mp4` (pasta fora do git) e escrever
   `exportacoes/imagina-so/imagina-so-NN-youtube.txt`: TÍTULO `E se … 😱 Imagina só #shorts` (frase exata do
-  autocompletar quando existir), DESCRIÇÃO (resumo + "💬 … Comenta aí!" + "🔔 Inscreva-se no Imagina Só…" + hashtags),
+  autocompletar quando existir), DESCRIÇÃO (resumo + "💬 … Comenta aí!" — o convite fica SÓ na descrição, nunca no vídeo — + "🔔 Inscreva-se no Imagina Só…" + hashtags),
   TAGS (buscas reais do autocompletar). Nunca `<` ou `>`.
 - Ao refazer um vídeo já exportado, salve como `…-v2.mp4` (não apague a v1) e diga ao usuário qual publicar.
 - Atualize a tabela de vídeos desta skill **e** a cópia (`.claude/skills/imagina-so/SKILL.md` ↔ `.agents/skills/imagina-so/SKILL.md`; a do Codex só troca `CLAUDE.md` por `AGENTS.md`).
 - Responder com o caminho do vídeo e o texto do YouTube pronto para copiar.
 - Não commitar nem publicar sem o usuário pedir.
+
+## Série "LÁ EM CASA" (piloto produzido)
+
+Série de episódios de 3–4 min em 16:9 com a família do Imagina Só (Davi, Dona Rosa, Seu Jorge, Vó Cida, Tio Nando), e Shorts cortados de cada episódio. Bíblia dos personagens, bordões e roteiro do piloto "A Mãe Admin": `docs/serie-la-em-casa.md`. Nomes e piloto APROVADOS (30/11/2026); as 5 vozes já estão na conta ElevenLabs ("LEC - Davi" etc.). Fluxo: roteiro em falas (`quem`/`texto`/`pausa`/`nota`, ex. `docs/la-em-casa-ep01-falas.json`) → `novo_projeto.py` → `python ferramentas/narrar_dialogo.py <id>` (cada fala com a voz do personagem; `todos` = coro) → montagem em `remotion/src/laemcasa/` com o kit `Kit.tsx` (sets, atores com boca automática, legenda 16:9) → comp `la-em-casa-epNN` (1920x1080) + Shorts verticais `la-em-casa-epNN-short-N`. Passo a passo e lições em "Como produzir um episódio" no doc. ~270 palavras de fala = ~2:30; para 3–4 min, ~400 palavras.

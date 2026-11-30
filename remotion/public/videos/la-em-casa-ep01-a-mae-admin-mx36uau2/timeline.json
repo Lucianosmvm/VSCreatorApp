@@ -1,0 +1,1597 @@
+{
+ "fps": 30,
+ "largura": 1920,
+ "altura": 1080,
+ "duracao": 153.42,
+ "projeto": {
+  "id": "la-em-casa-ep01-a-mae-admin-mx36uau2",
+  "nome": "Lá em Casa EP01 - A Mãe Admin"
+ },
+ "legenda": {
+  "pos": 80,
+  "estilo": "outline"
+ },
+ "cenas": [
+  {
+   "inicio": 0.0,
+   "dur": 5.06,
+   "fala": 4.88,
+   "janela": 0,
+   "texto": "Pronto. Último nível. Só preciso de cinco minutos de silêncio.",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Pronto.",
+     "t": 0.0
+    },
+    {
+     "w": "Último",
+     "t": 0.88
+    },
+    {
+     "w": "nível.",
+     "t": 1.28
+    },
+    {
+     "w": "Só",
+     "t": 2.08
+    },
+    {
+     "w": "preciso",
+     "t": 2.36
+    },
+    {
+     "w": "de",
+     "t": 2.72
+    },
+    {
+     "w": "cinco",
+     "t": 3.04
+    },
+    {
+     "w": "minutos",
+     "t": 3.44
+    },
+    {
+     "w": "de",
+     "t": 4.0
+    },
+    {
+     "w": "silêncio.",
+     "t": 4.16
+    }
+   ],
+   "audio": "cena_000.wav",
+   "nota": "sala, Davi no sofá jogando"
+  },
+  {
+   "inicio": 5.06,
+   "dur": 2.5,
+   "fala": 2.32,
+   "janela": 0,
+   "texto": "DAVI! JÁ LAVOU A LOUÇA?",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "DAVI!",
+     "t": 0.0
+    },
+    {
+     "w": "JÁ",
+     "t": 0.92
+    },
+    {
+     "w": "LAVOU",
+     "t": 1.093
+    },
+    {
+     "w": "A",
+     "t": 1.36
+    },
+    {
+     "w": "LOUÇA?",
+     "t": 1.44
+    }
+   ],
+   "audio": "cena_001.wav",
+   "nota": "mãe fora de quadro"
+  },
+  {
+   "inicio": 7.56,
+   "dur": 3.98,
+   "fala": 1.6,
+   "janela": 0,
+   "texto": "Quatro minutos.",
+   "quem": "davi",
+   "pausa": 2.2,
+   "palavras": [
+    {
+     "w": "Quatro",
+     "t": 0.0
+    },
+    {
+     "w": "minutos.",
+     "t": 0.4
+    }
+   ],
+   "audio": "cena_002.wav",
+   "nota": "chinelo em câmera lenta acerta o controle, GAME OVER"
+  },
+  {
+   "inicio": 11.54,
+   "dur": 2.22,
+   "fala": 1.44,
+   "janela": 0,
+   "texto": "Zero minutos.",
+   "quem": "davi",
+   "pausa": 0.6,
+   "palavras": [
+    {
+     "w": "Zero",
+     "t": 0.0
+    },
+    {
+     "w": "minutos.",
+     "t": 0.4
+    }
+   ],
+   "audio": "cena_003.wav"
+  },
+  {
+   "inicio": 13.76,
+   "dur": 3.5,
+   "fala": 1.12,
+   "janela": 0,
+   "texto": "Lá em casa!",
+   "quem": "narrador",
+   "pausa": 2.2,
+   "palavras": [
+    {
+     "w": "Lá",
+     "t": 0.0
+    },
+    {
+     "w": "em",
+     "t": 0.16
+    },
+    {
+     "w": "casa!",
+     "t": 0.32
+    }
+   ],
+   "audio": "cena_004.wav",
+   "nota": "vinheta: família corre pro sofá, Tio Nando já sentado comendo pavê"
+  },
+  {
+   "inicio": 17.26,
+   "dur": 5.3,
+   "fala": 5.12,
+   "janela": 0,
+   "texto": "Meu servidor tá bombando. Mil jogadores. E eu sou o dono.",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Meu",
+     "t": 0.0
+    },
+    {
+     "w": "servidor",
+     "t": 0.24
+    },
+    {
+     "w": "tá",
+     "t": 0.92
+    },
+    {
+     "w": "bombando.",
+     "t": 1.24
+    },
+    {
+     "w": "Mil",
+     "t": 2.36
+    },
+    {
+     "w": "jogadores.",
+     "t": 2.56
+    },
+    {
+     "w": "E",
+     "t": 3.76
+    },
+    {
+     "w": "eu",
+     "t": 3.92
+    },
+    {
+     "w": "sou",
+     "t": 4.16
+    },
+    {
+     "w": "o",
+     "t": 4.32
+    },
+    {
+     "w": "dono.",
+     "t": 4.48
+    }
+   ],
+   "audio": "cena_005.wav",
+   "nota": "quarto, tela do jogo"
+  },
+  {
+   "inicio": 22.56,
+   "dur": 3.54,
+   "fala": 3.36,
+   "janela": 0,
+   "texto": "Que barulho é esse? Isso aí é o tal do jogo?",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Que",
+     "t": 0.0
+    },
+    {
+     "w": "barulho",
+     "t": 0.16
+    },
+    {
+     "w": "é",
+     "t": 0.56
+    },
+    {
+     "w": "esse?",
+     "t": 0.72
+    },
+    {
+     "w": "Isso",
+     "t": 1.52
+    },
+    {
+     "w": "aí",
+     "t": 1.76
+    },
+    {
+     "w": "é",
+     "t": 2.04
+    },
+    {
+     "w": "o",
+     "t": 2.12
+    },
+    {
+     "w": "tal",
+     "t": 2.24
+    },
+    {
+     "w": "do",
+     "t": 2.48
+    },
+    {
+     "w": "jogo?",
+     "t": 2.64
+    }
+   ],
+   "audio": "cena_006.wav"
+  },
+  {
+   "inicio": 26.1,
+   "dur": 4.26,
+   "fala": 4.08,
+   "janela": 0,
+   "texto": "Mãe, é o MEU servidor. Aqui quem manda sou eu.",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Mãe,",
+     "t": 0.0
+    },
+    {
+     "w": "é",
+     "t": 0.64
+    },
+    {
+     "w": "o",
+     "t": 0.72
+    },
+    {
+     "w": "MEU",
+     "t": 0.96
+    },
+    {
+     "w": "servidor.",
+     "t": 1.2
+    },
+    {
+     "w": "Aqui",
+     "t": 2.32
+    },
+    {
+     "w": "quem",
+     "t": 2.6
+    },
+    {
+     "w": "manda",
+     "t": 2.96
+    },
+    {
+     "w": "sou",
+     "t": 3.2
+    },
+    {
+     "w": "eu.",
+     "t": 3.52
+    }
+   ],
+   "audio": "cena_007.wav"
+  },
+  {
+   "inicio": 30.36,
+   "dur": 3.22,
+   "fala": 3.04,
+   "janela": 0,
+   "texto": "Ah, é? Então me deixa ver como funciona.",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Ah,",
+     "t": 0.0
+    },
+    {
+     "w": "é?",
+     "t": 0.32
+    },
+    {
+     "w": "Então",
+     "t": 0.88
+    },
+    {
+     "w": "me",
+     "t": 1.2
+    },
+    {
+     "w": "deixa",
+     "t": 1.32
+    },
+    {
+     "w": "ver",
+     "t": 1.6
+    },
+    {
+     "w": "como",
+     "t": 1.96
+    },
+    {
+     "w": "funciona.",
+     "t": 2.24
+    }
+   ],
+   "audio": "cena_008.wav"
+  },
+  {
+   "inicio": 33.58,
+   "dur": 7.22,
+   "fala": 5.44,
+   "janela": 0,
+   "texto": "Tá. Vou te dar admin. Só por um segundo. Isso não tem como dar errado.",
+   "quem": "davi",
+   "pausa": 1.6,
+   "palavras": [
+    {
+     "w": "Tá.",
+     "t": 0.0
+    },
+    {
+     "w": "Vou",
+     "t": 0.72
+    },
+    {
+     "w": "te",
+     "t": 0.88
+    },
+    {
+     "w": "dar",
+     "t": 1.04
+    },
+    {
+     "w": "admin.",
+     "t": 1.4
+    },
+    {
+     "w": "Só",
+     "t": 2.08
+    },
+    {
+     "w": "por",
+     "t": 2.32
+    },
+    {
+     "w": "um",
+     "t": 2.48
+    },
+    {
+     "w": "segundo.",
+     "t": 2.68
+    },
+    {
+     "w": "Isso",
+     "t": 3.52
+    },
+    {
+     "w": "não",
+     "t": 3.76
+    },
+    {
+     "w": "tem",
+     "t": 4.04
+    },
+    {
+     "w": "como",
+     "t": 4.24
+    },
+    {
+     "w": "dar",
+     "t": 4.4
+    },
+    {
+     "w": "errado.",
+     "t": 4.56
+    }
+   ],
+   "audio": "cena_009.wav",
+   "nota": "coroa voa pra mãe, olhos brilham"
+  },
+  {
+   "inicio": 40.8,
+   "dur": 3.26,
+   "fala": 2.48,
+   "janela": 0,
+   "texto": "Hummm. Interessante.",
+   "quem": "mae",
+   "pausa": 0.6,
+   "palavras": [
+    {
+     "w": "Hummm.",
+     "t": 0.0
+    },
+    {
+     "w": "Interessante.",
+     "t": 1.2
+    }
+   ],
+   "audio": "cena_010.wav"
+  },
+  {
+   "inicio": 44.06,
+   "dur": 6.9,
+   "fala": 5.12,
+   "janela": 0,
+   "texto": "O Nando vem hoje. Vou fazer o churrasco perfeito. Calma que eu resolvo.",
+   "quem": "pai",
+   "pausa": 1.6,
+   "palavras": [
+    {
+     "w": "O",
+     "t": 0.0
+    },
+    {
+     "w": "Nando",
+     "t": 0.16
+    },
+    {
+     "w": "vem",
+     "t": 0.453
+    },
+    {
+     "w": "hoje.",
+     "t": 0.64
+    },
+    {
+     "w": "Vou",
+     "t": 1.36
+    },
+    {
+     "w": "fazer",
+     "t": 1.48
+    },
+    {
+     "w": "o",
+     "t": 1.8
+    },
+    {
+     "w": "churrasco",
+     "t": 1.88
+    },
+    {
+     "w": "perfeito.",
+     "t": 2.56
+    },
+    {
+     "w": "Calma",
+     "t": 3.68
+    },
+    {
+     "w": "que",
+     "t": 3.96
+    },
+    {
+     "w": "eu",
+     "t": 4.04
+    },
+    {
+     "w": "resolvo.",
+     "t": 4.2
+    }
+   ],
+   "audio": "cena_011.wav",
+   "nota": "cozinha/quintal, fumaça preta"
+  },
+  {
+   "inicio": 50.96,
+   "dur": 4.34,
+   "fala": 4.16,
+   "janela": 0,
+   "texto": "Regra número um: o servidor fecha às dez da noite.",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Regra",
+     "t": 0.0
+    },
+    {
+     "w": "número",
+     "t": 0.48
+    },
+    {
+     "w": "um:",
+     "t": 0.88
+    },
+    {
+     "w": "o",
+     "t": 1.48
+    },
+    {
+     "w": "servidor",
+     "t": 1.6
+    },
+    {
+     "w": "fecha",
+     "t": 2.24
+    },
+    {
+     "w": "às",
+     "t": 2.56
+    },
+    {
+     "w": "dez",
+     "t": 2.92
+    },
+    {
+     "w": "da",
+     "t": 3.12
+    },
+    {
+     "w": "noite.",
+     "t": 3.28
+    }
+   ],
+   "audio": "cena_012.wav",
+   "nota": "aviso NOVAS REGRAS"
+  },
+  {
+   "inicio": 55.3,
+   "dur": 3.38,
+   "fala": 3.2,
+   "janela": 0,
+   "texto": "MÃE! Tem gente do Japão jogando!",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "MÃE!",
+     "t": 0.0
+    },
+    {
+     "w": "Tem",
+     "t": 0.92
+    },
+    {
+     "w": "gente",
+     "t": 1.08
+    },
+    {
+     "w": "do",
+     "t": 1.4
+    },
+    {
+     "w": "Japão",
+     "t": 1.52
+    },
+    {
+     "w": "jogando!",
+     "t": 2.08
+    }
+   ],
+   "audio": "cena_013.wav"
+  },
+  {
+   "inicio": 58.68,
+   "dur": 3.16,
+   "fala": 2.48,
+   "janela": 0,
+   "texto": "Então no Japão fecha às dez também.",
+   "quem": "mae",
+   "pausa": 0.5,
+   "palavras": [
+    {
+     "w": "Então",
+     "t": 0.0
+    },
+    {
+     "w": "no",
+     "t": 0.4
+    },
+    {
+     "w": "Japão",
+     "t": 0.52
+    },
+    {
+     "w": "fecha",
+     "t": 1.04
+    },
+    {
+     "w": "às",
+     "t": 1.36
+    },
+    {
+     "w": "dez",
+     "t": 1.52
+    },
+    {
+     "w": "também.",
+     "t": 1.84
+    }
+   ],
+   "audio": "cena_014.wav"
+  },
+  {
+   "inicio": 61.84,
+   "dur": 7.9,
+   "fala": 6.32,
+   "janela": 0,
+   "texto": "Regra dois: quem xingar no chat vai lavar a louça. A louça daqui de casa.",
+   "quem": "mae",
+   "pausa": 1.4,
+   "palavras": [
+    {
+     "w": "Regra",
+     "t": 0.0
+    },
+    {
+     "w": "dois:",
+     "t": 0.48
+    },
+    {
+     "w": "quem",
+     "t": 1.4
+    },
+    {
+     "w": "xingar",
+     "t": 1.68
+    },
+    {
+     "w": "no",
+     "t": 2.16
+    },
+    {
+     "w": "chat",
+     "t": 2.32
+    },
+    {
+     "w": "vai",
+     "t": 2.88
+    },
+    {
+     "w": "lavar",
+     "t": 3.08
+    },
+    {
+     "w": "a",
+     "t": 3.44
+    },
+    {
+     "w": "louça.",
+     "t": 3.6
+    },
+    {
+     "w": "A",
+     "t": 4.44
+    },
+    {
+     "w": "louça",
+     "t": 4.64
+    },
+    {
+     "w": "daqui",
+     "t": 5.04
+    },
+    {
+     "w": "de",
+     "t": 5.36
+    },
+    {
+     "w": "casa.",
+     "t": 5.56
+    }
+   ],
+   "audio": "cena_015.wav",
+   "nota": "fila de jogadores lavando pratos na cozinha"
+  },
+  {
+   "inicio": 69.74,
+   "dur": 2.58,
+   "fala": 2.4,
+   "janela": 0,
+   "texto": "Mãe, isso nem é possível!",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Mãe,",
+     "t": 0.0
+    },
+    {
+     "w": "isso",
+     "t": 0.64
+    },
+    {
+     "w": "nem",
+     "t": 1.04
+    },
+    {
+     "w": "é",
+     "t": 1.28
+    },
+    {
+     "w": "possível!",
+     "t": 1.56
+    }
+   ],
+   "audio": "cena_016.wav"
+  },
+  {
+   "inicio": 72.32,
+   "dur": 2.26,
+   "fala": 1.68,
+   "janela": 0,
+   "texto": "No meu servidor é.",
+   "quem": "mae",
+   "pausa": 0.4,
+   "palavras": [
+    {
+     "w": "No",
+     "t": 0.0
+    },
+    {
+     "w": "meu",
+     "t": 0.16
+    },
+    {
+     "w": "servidor",
+     "t": 0.44
+    },
+    {
+     "w": "é.",
+     "t": 1.12
+    }
+   ],
+   "audio": "cena_017.wav"
+  },
+  {
+   "inicio": 74.58,
+   "dur": 6.06,
+   "fala": 4.48,
+   "janela": 0,
+   "texto": "Regra três: todo mundo de casaco. Tá frio.",
+   "quem": "mae",
+   "pausa": 1.4,
+   "palavras": [
+    {
+     "w": "Regra",
+     "t": 0.0
+    },
+    {
+     "w": "três:",
+     "t": 0.48
+    },
+    {
+     "w": "todo",
+     "t": 1.52
+    },
+    {
+     "w": "mundo",
+     "t": 1.84
+    },
+    {
+     "w": "de",
+     "t": 2.16
+    },
+    {
+     "w": "casaco.",
+     "t": 2.4
+    },
+    {
+     "w": "Tá",
+     "t": 3.24
+    },
+    {
+     "w": "frio.",
+     "t": 3.52
+    }
+   ],
+   "audio": "cena_018.wav",
+   "nota": "jogadores de casaco no deserto, suando"
+  },
+  {
+   "inicio": 80.64,
+   "dur": 3.94,
+   "fala": 3.76,
+   "janela": 0,
+   "texto": "Cheguei! Ô Jorge, isso aí é pavê ou pacumê?",
+   "quem": "tio",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Cheguei!",
+     "t": 0.0
+    },
+    {
+     "w": "Ô",
+     "t": 1.04
+    },
+    {
+     "w": "Jorge,",
+     "t": 1.16
+    },
+    {
+     "w": "isso",
+     "t": 1.68
+    },
+    {
+     "w": "aí",
+     "t": 1.92
+    },
+    {
+     "w": "é",
+     "t": 2.08
+    },
+    {
+     "w": "pavê",
+     "t": 2.347
+    },
+    {
+     "w": "ou",
+     "t": 2.8
+    },
+    {
+     "w": "pacumê?",
+     "t": 3.04
+    }
+   ],
+   "audio": "cena_019.wav",
+   "nota": "campainha, tio entra no quintal"
+  },
+  {
+   "inicio": 84.58,
+   "dur": 1.7,
+   "fala": 1.52,
+   "janela": 0,
+   "texto": "É churrasco, Nando.",
+   "quem": "pai",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "É",
+     "t": 0.0
+    },
+    {
+     "w": "churrasco,",
+     "t": 0.16
+    },
+    {
+     "w": "Nando.",
+     "t": 0.84
+    }
+   ],
+   "audio": "cena_020.wav"
+  },
+  {
+   "inicio": 86.28,
+   "dur": 3.46,
+   "fala": 1.28,
+   "janela": 0,
+   "texto": "Então é pra cumê!",
+   "quem": "tio",
+   "pausa": 2.0,
+   "palavras": [
+    {
+     "w": "Então",
+     "t": 0.0
+    },
+    {
+     "w": "é",
+     "t": 0.36
+    },
+    {
+     "w": "pra",
+     "t": 0.52
+    },
+    {
+     "w": "cumê!",
+     "t": 0.76
+    }
+   ],
+   "audio": "cena_021.wav",
+   "nota": "silêncio, grilo"
+  },
+  {
+   "inicio": 89.74,
+   "dur": 2.9,
+   "fala": 1.52,
+   "janela": 0,
+   "texto": "Calma que eu resolvo.",
+   "quem": "pai",
+   "pausa": 1.2,
+   "palavras": [
+    {
+     "w": "Calma",
+     "t": 0.0
+    },
+    {
+     "w": "que",
+     "t": 0.36
+    },
+    {
+     "w": "eu",
+     "t": 0.44
+    },
+    {
+     "w": "resolvo.",
+     "t": 0.64
+    }
+   ],
+   "audio": "cena_022.wav",
+   "nota": "picanha pega fogo"
+  },
+  {
+   "inicio": 92.64,
+   "dur": 3.06,
+   "fala": 2.88,
+   "janela": 0,
+   "texto": "VÓ! A mãe tomou o meu servidor!",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "VÓ!",
+     "t": 0.0
+    },
+    {
+     "w": "A",
+     "t": 0.76
+    },
+    {
+     "w": "mãe",
+     "t": 0.88
+    },
+    {
+     "w": "tomou",
+     "t": 1.12
+    },
+    {
+     "w": "o",
+     "t": 1.467
+    },
+    {
+     "w": "meu",
+     "t": 1.52
+    },
+    {
+     "w": "servidor!",
+     "t": 1.8
+    }
+   ],
+   "audio": "cena_023.wav",
+   "nota": "Davi corre até a vó na sala"
+  },
+  {
+   "inicio": 95.7,
+   "dur": 3.46,
+   "fala": 3.28,
+   "janela": 0,
+   "texto": "Ô, meu anjo. Deixa que a vó resolve.",
+   "quem": "avo",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Ô,",
+     "t": 0.0
+    },
+    {
+     "w": "meu",
+     "t": 0.4
+    },
+    {
+     "w": "anjo.",
+     "t": 0.64
+    },
+    {
+     "w": "Deixa",
+     "t": 1.52
+    },
+    {
+     "w": "que",
+     "t": 1.84
+    },
+    {
+     "w": "a",
+     "t": 1.96
+    },
+    {
+     "w": "vó",
+     "t": 2.04
+    },
+    {
+     "w": "resolve.",
+     "t": 2.48
+    }
+   ],
+   "audio": "cena_024.wav"
+  },
+  {
+   "inicio": 99.16,
+   "dur": 2.9,
+   "fala": 2.72,
+   "janela": 0,
+   "texto": "Como é que manda mensagem pra todo mundo?",
+   "quem": "avo",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Como",
+     "t": 0.0
+    },
+    {
+     "w": "é",
+     "t": 0.267
+    },
+    {
+     "w": "que",
+     "t": 0.32
+    },
+    {
+     "w": "manda",
+     "t": 0.64
+    },
+    {
+     "w": "mensagem",
+     "t": 1.08
+    },
+    {
+     "w": "pra",
+     "t": 1.48
+    },
+    {
+     "w": "todo",
+     "t": 1.72
+    },
+    {
+     "w": "mundo?",
+     "t": 2.0
+    }
+   ],
+   "audio": "cena_025.wav",
+   "nota": "vó no computador, óculos"
+  },
+  {
+   "inicio": 102.06,
+   "dur": 2.02,
+   "fala": 1.44,
+   "janela": 0,
+   "texto": "Aperta ali, vó.",
+   "quem": "davi",
+   "pausa": 0.4,
+   "palavras": [
+    {
+     "w": "Aperta",
+     "t": 0.0
+    },
+    {
+     "w": "ali,",
+     "t": 0.52
+    },
+    {
+     "w": "vó.",
+     "t": 0.76
+    }
+   ],
+   "audio": "cena_026.wav"
+  },
+  {
+   "inicio": 104.08,
+   "dur": 6.78,
+   "fala": 5.6,
+   "janela": 0,
+   "texto": "BOM DIA, grupo! Bom dia, bom dia! Deus abençoe a todos!",
+   "quem": "avo",
+   "pausa": 1.0,
+   "palavras": [
+    {
+     "w": "BOM",
+     "t": 0.0
+    },
+    {
+     "w": "DIA,",
+     "t": 0.32
+    },
+    {
+     "w": "grupo!",
+     "t": 1.0
+    },
+    {
+     "w": "Bom",
+     "t": 1.56
+    },
+    {
+     "w": "dia,",
+     "t": 1.84
+    },
+    {
+     "w": "bom",
+     "t": 2.36
+    },
+    {
+     "w": "dia!",
+     "t": 2.64
+    },
+    {
+     "w": "Deus",
+     "t": 3.6
+    },
+    {
+     "w": "abençoe",
+     "t": 3.92
+    },
+    {
+     "w": "a",
+     "t": 4.48
+    },
+    {
+     "w": "todos!",
+     "t": 4.72
+    }
+   ],
+   "audio": "cena_027.wav",
+   "nota": "BOM DIA gigante + áudio de 4 min"
+  },
+  {
+   "inicio": 110.86,
+   "dur": 3.9,
+   "fala": 2.72,
+   "janela": 0,
+   "texto": "Vó. Você travou o servidor.",
+   "quem": "davi",
+   "pausa": 1.0,
+   "palavras": [
+    {
+     "w": "Vó.",
+     "t": 0.0
+    },
+    {
+     "w": "Você",
+     "t": 0.92
+    },
+    {
+     "w": "travou",
+     "t": 1.12
+    },
+    {
+     "w": "o",
+     "t": 1.56
+    },
+    {
+     "w": "servidor.",
+     "t": 1.68
+    }
+   ],
+   "audio": "cena_028.wav",
+   "nota": "tudo congela, até a fumaça"
+  },
+  {
+   "inicio": 114.76,
+   "dur": 2.5,
+   "fala": 2.32,
+   "janela": 0,
+   "texto": "Quem travou o MEU servidor?!",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Quem",
+     "t": 0.0
+    },
+    {
+     "w": "travou",
+     "t": 0.32
+    },
+    {
+     "w": "o",
+     "t": 0.72
+    },
+    {
+     "w": "MEU",
+     "t": 0.88
+    },
+    {
+     "w": "servidor?!",
+     "t": 1.2
+    }
+   ],
+   "audio": "cena_029.wav"
+  },
+  {
+   "inicio": 117.26,
+   "dur": 3.82,
+   "fala": 3.04,
+   "janela": 0,
+   "texto": "Fui eu. E deixa o menino jogar.",
+   "quem": "avo",
+   "pausa": 0.6,
+   "palavras": [
+    {
+     "w": "Fui",
+     "t": 0.0
+    },
+    {
+     "w": "eu.",
+     "t": 0.4
+    },
+    {
+     "w": "E",
+     "t": 1.12
+    },
+    {
+     "w": "deixa",
+     "t": 1.28
+    },
+    {
+     "w": "o",
+     "t": 1.56
+    },
+    {
+     "w": "menino",
+     "t": 1.68
+    },
+    {
+     "w": "jogar.",
+     "t": 2.04
+    }
+   ],
+   "audio": "cena_030.wav",
+   "nota": "confronto, barras de vida"
+  },
+  {
+   "inicio": 121.08,
+   "dur": 2.82,
+   "fala": 2.64,
+   "janela": 0,
+   "texto": "Mãe, ele tem lição pra fazer!",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Mãe,",
+     "t": 0.0
+    },
+    {
+     "w": "ele",
+     "t": 0.76
+    },
+    {
+     "w": "tem",
+     "t": 0.96
+    },
+    {
+     "w": "lição",
+     "t": 1.16
+    },
+    {
+     "w": "pra",
+     "t": 1.6
+    },
+    {
+     "w": "fazer!",
+     "t": 1.72
+    }
+   ],
+   "audio": "cena_031.wav"
+  },
+  {
+   "inicio": 123.9,
+   "dur": 3.02,
+   "fala": 1.44,
+   "janela": 0,
+   "texto": "Deixa o menino!",
+   "quem": "avo",
+   "pausa": 1.4,
+   "palavras": [
+    {
+     "w": "Deixa",
+     "t": 0.0
+    },
+    {
+     "w": "o",
+     "t": 0.36
+    },
+    {
+     "w": "menino!",
+     "t": 0.52
+    }
+   ],
+   "audio": "cena_032.wav",
+   "nota": "K.O., coroa volta pro Davi"
+  },
+  {
+   "inicio": 126.92,
+   "dur": 5.42,
+   "fala": 4.24,
+   "janela": 0,
+   "texto": "EU VOLTEI! Servidor aberto vinte e quatro horas!",
+   "quem": "davi",
+   "pausa": 1.0,
+   "palavras": [
+    {
+     "w": "EU",
+     "t": 0.0
+    },
+    {
+     "w": "VOLTEI!",
+     "t": 0.2
+    },
+    {
+     "w": "Servidor",
+     "t": 1.36
+    },
+    {
+     "w": "aberto",
+     "t": 1.84
+    },
+    {
+     "w": "vinte",
+     "t": 2.48
+    },
+    {
+     "w": "e",
+     "t": 2.8
+    },
+    {
+     "w": "quatro",
+     "t": 2.96
+    },
+    {
+     "w": "horas!",
+     "t": 3.36
+    }
+   ],
+   "audio": "cena_033.wav",
+   "nota": "jogadores comemoram e saem todos"
+  },
+  {
+   "inicio": 132.34,
+   "dur": 4.38,
+   "fala": 2.0,
+   "janela": 0,
+   "texto": "Ué. Cadê todo mundo?",
+   "quem": "davi",
+   "pausa": 2.2,
+   "palavras": [
+    {
+     "w": "Ué.",
+     "t": 0.0
+    },
+    {
+     "w": "Cadê",
+     "t": 0.84
+    },
+    {
+     "w": "todo",
+     "t": 1.16
+    },
+    {
+     "w": "mundo?",
+     "t": 1.36
+    }
+   ],
+   "audio": "cena_034.wav",
+   "nota": "tela: 1.000 jogadores foram comer churrasco na casa do Seu Jorge"
+  },
+  {
+   "inicio": 136.72,
+   "dur": 2.02,
+   "fala": 1.84,
+   "janela": 0,
+   "texto": "Eu falei que resolvia.",
+   "quem": "pai",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Eu",
+     "t": 0.0
+    },
+    {
+     "w": "falei",
+     "t": 0.2
+    },
+    {
+     "w": "que",
+     "t": 0.56
+    },
+    {
+     "w": "resolvia.",
+     "t": 0.76
+    }
+   ],
+   "audio": "cena_035.wav",
+   "nota": "quintal lotado"
+  },
+  {
+   "inicio": 138.74,
+   "dur": 3.14,
+   "fala": 2.96,
+   "janela": 0,
+   "texto": "Jorge. Isso aqui é pavê ou pacumê?",
+   "quem": "tio",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Jorge.",
+     "t": 0.0
+    },
+    {
+     "w": "Isso",
+     "t": 0.8
+    },
+    {
+     "w": "aqui",
+     "t": 0.96
+    },
+    {
+     "w": "é",
+     "t": 1.36
+    },
+    {
+     "w": "pavê",
+     "t": 1.56
+    },
+    {
+     "w": "ou",
+     "t": 2.16
+    },
+    {
+     "w": "pacumê?",
+     "t": 2.32
+    }
+   ],
+   "audio": "cena_036.wav"
+  },
+  {
+   "inicio": 141.88,
+   "dur": 3.02,
+   "fala": 1.44,
+   "janela": 0,
+   "texto": "É PRA CUMÊ!",
+   "quem": "todos",
+   "pausa": 1.4,
+   "palavras": [
+    {
+     "w": "É",
+     "t": 0.0
+    },
+    {
+     "w": "PRA",
+     "t": 0.2
+    },
+    {
+     "w": "CUMÊ!",
+     "t": 0.44
+    }
+   ],
+   "audio": "cena_037.wav",
+   "nota": "todos riem, tio chora de emoção"
+  },
+  {
+   "inicio": 144.9,
+   "dur": 4.5,
+   "fala": 3.12,
+   "janela": 0,
+   "texto": "Ótimo. Agora quem vai lavar essa louça?",
+   "quem": "mae",
+   "pausa": 1.2,
+   "palavras": [
+    {
+     "w": "Ótimo.",
+     "t": 0.0
+    },
+    {
+     "w": "Agora",
+     "t": 0.96
+    },
+    {
+     "w": "quem",
+     "t": 1.4
+    },
+    {
+     "w": "vai",
+     "t": 1.64
+    },
+    {
+     "w": "lavar",
+     "t": 1.8
+    },
+    {
+     "w": "essa",
+     "t": 2.08
+    },
+    {
+     "w": "louça?",
+     "t": 2.36
+    }
+   ],
+   "audio": "cena_038.wav",
+   "nota": "jogadores somem num poof, sobra Davi com pratos"
+  },
+  {
+   "inicio": 149.4,
+   "dur": 4.02,
+   "fala": 2.24,
+   "janela": 0,
+   "texto": "Isso não tem como dar errado.",
+   "quem": "davi",
+   "pausa": 1.6,
+   "palavras": [
+    {
+     "w": "Isso",
+     "t": 0.0
+    },
+    {
+     "w": "não",
+     "t": 0.4
+    },
+    {
+     "w": "tem",
+     "t": 0.72
+    },
+    {
+     "w": "como",
+     "t": 1.08
+    },
+    {
+     "w": "dar",
+     "t": 1.28
+    },
+    {
+     "w": "errado.",
+     "t": 1.44
+    }
+   ],
+   "audio": "cena_039.wav",
+   "nota": "chinelo vem na câmera, corta para o começo"
+  }
+ ]
+}

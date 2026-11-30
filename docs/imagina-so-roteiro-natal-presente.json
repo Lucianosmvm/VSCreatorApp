@@ -1,0 +1,33 @@
+{
+  "nome": "Imagina So 21 - Presente que realiza desejos",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {
+      "texto": "Você abriu o presente de Natal, e ele realiza tudo o que você fala. Literalmente."
+    },
+    {
+      "texto": "Você diz: tô morrendo de fome. E chove panetone na sala."
+    },
+    {
+      "texto": "Você reclama: que calor! E a casa vira um iglu."
+    },
+    {
+      "texto": "Você diz que o tio do pavê não para de falar. Ele vira um pavê."
+    },
+    {
+      "texto": "Você pede: queria que todo mundo sumisse. E a ceia fica vazia."
+    },
+    {
+      "texto": "Sozinho, a ceia inteira é sua. Mas não tem graça nenhuma."
+    },
+    {
+      "texto": "Você desesperado: queria minha família de volta!"
+    },
+    {
+      "texto": "E todos voltam. Inclusive o tio do pavê. Ainda feito de pavê."
+    },
+    {
+      "texto": "Agora você só fala uma coisa por ano: feliz Natal."
+    }
+  ]
+}

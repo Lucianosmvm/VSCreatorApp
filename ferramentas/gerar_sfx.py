@@ -21,6 +21,9 @@ Saída: remotion/public/sfx/*.wav (44,1 kHz, mono, 16 bits)
   risco     risco de disco (virada)
   martelo   batida de martelo de juiz
   piu       passarinho
+  grilo     cri-cri de grilo (piada sem graça)
+  campainha dim-dom de porta
+  fogo      chama acendendo (fwoosh + crepitar)
 """
 
 import os
@@ -232,6 +235,43 @@ def piu():
     return total
 
 
+def grilo():
+    """cri... cri... (3 trinados de 4 pulsos agudos)"""
+    total = np.zeros(int(TAXA * 2.0))
+    for ini in [0.1, 0.75, 1.4]:
+        for k in range(4):
+            xx = t(0.03)
+            c = np.sin(2 * np.pi * 4300 * xx) * np.sin(np.pi * xx / xx[-1])
+            i = int((ini + k * 0.045) * TAXA)
+            total[i:i + len(c)] += c
+    return total
+
+
+def campainha():
+    """dim-dom"""
+    total = np.zeros(int(TAXA * 1.4))
+    for ini, f in [(0.0, 880), (0.45, 698)]:
+        xx = t(0.9)
+        c = (np.sin(2 * np.pi * f * xx) + 0.3 * np.sin(2 * np.pi * 2 * f * xx)) * env(len(xx), 0.004, 4)
+        i = int(ini * TAXA)
+        total[i:i + len(c)] += c[: len(total) - i]
+    return total
+
+
+def fogo():
+    """fwoosh grave + crepitar"""
+    xx = t(1.4)
+    ruido = rng.normal(0, 1, len(xx))
+    graves = np.convolve(ruido, np.ones(60) / 60, mode="same")
+    corpo = graves * np.clip(xx / 0.15, 0, 1) * np.exp(-xx * 1.6) * 3
+    estalos = np.zeros(len(xx))
+    for _ in range(26):
+        i = int(rng.uniform(0.1, 1.3) * TAXA)
+        c = clique(0.015, rng.uniform(1500, 3500)) * rng.uniform(0.2, 0.6)
+        estalos[i:i + len(c)] += c[: len(xx) - i]
+    return corpo + estalos
+
+
 if __name__ == "__main__":
     salvar("tecla", tecla(), 0.55)
     salvar("pop", pop(), 0.7)
@@ -248,3 +288,6 @@ if __name__ == "__main__":
     salvar("risco", risco(), 0.55)
     salvar("martelo", martelo(), 0.7)
     salvar("piu", piu(), 0.5)
+    salvar("grilo", grilo(), 0.45)
+    salvar("campainha", campainha(), 0.55)
+    salvar("fogo", fogo(), 0.7)

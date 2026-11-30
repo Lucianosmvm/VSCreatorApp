@@ -185,5 +185,11 @@ Quando o pedido for do Imagina Só ("e se…", "imagina só se…", mãe/pai/av�
 - **"Mãe no controle"** em universos que o público conhece é o que mais retém (mãe dona do Roblox, motorista de Uber;
   testar "dona da escola", "criadora do Minecraft"…). Marcas só na fala/título, nunca desenhadas.
 - **Melhor piada nos primeiros 3 segundos** (regra absurda ou frase típica de mãe já na fala 1).
+- **Sem pergunta nem "comenta aí" no fim: o vídeo termina em loop** (volta ao quadro da abertura e corta). Na hora da pergunta o público passa o vídeo. Convite para comentar só na descrição.
+- **Formato definido em 30/11/2026** (`docs/imagina-so-analise-2026-11-30.md`): 33–38 s; alternar **A** "você + poder com defeito, começando na ação" e **B** "mãe no controle de universo conhecido"; sem cena de pergunta no fim (loop); desafio específico só no comentário fixado/descrição; título curto.
 Direção editorial completa: `docs/imagina-so-direcao.md`. Estado e próximo número: tabela de vídeos na skill
-(o #13 "mãe jogando Roblox" está esperando créditos da ElevenLabs — não narre sem o usuário confirmar o saldo).
+(#13 e #18 prontos em 30/11/2026).
+
+## Série "LÁ EM CASA" (piloto produzido)
+
+Série de episódios de 3–4 min em 16:9 com a família do Imagina Só (Davi, Dona Rosa, Seu Jorge, Vó Cida, Tio Nando), e Shorts cortados de cada episódio. Bíblia dos personagens, bordões e roteiro do piloto "A Mãe Admin": `docs/serie-la-em-casa.md`. Nomes e piloto APROVADOS (30/11/2026); as 5 vozes já estão na conta ElevenLabs ("LEC - Davi" etc.). Fluxo: roteiro em falas (`quem`/`texto`/`pausa`/`nota`, ex. `docs/la-em-casa-ep01-falas.json`) → `novo_projeto.py` → `python ferramentas/narrar_dialogo.py <id>` (cada fala com a voz do personagem; `todos` = coro) → montagem em `remotion/src/laemcasa/` com o kit `Kit.tsx` (sets, atores com boca automática, legenda 16:9) → comp `la-em-casa-epNN` (1920x1080) + Shorts verticais `la-em-casa-epNN-short-N`. Passo a passo e lições em "Como produzir um episódio" no doc. ~270 palavras de fala = ~2:30; para 3–4 min, ~400 palavras.

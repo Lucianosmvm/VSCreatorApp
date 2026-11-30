@@ -98,6 +98,9 @@ def main():
             f["titulo"] = str(c["titulo"]).strip()
         if c.get("placa"):
             f["placa"] = str(c["placa"]).strip()
+        for campo in ("quem", "pausa", "nota"):     # dialogo (serie LA EM CASA): ferramentas/narrar_dialogo.py
+            if c.get(campo) not in (None, ""):
+                f[campo] = c[campo]
         frames.append(f)
 
     projeto = modelo()

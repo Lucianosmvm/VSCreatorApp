@@ -70,16 +70,18 @@ export const Boneco3D: React.FC<{
   olhosBrilho?: number; segura?: React.ReactNode; seguraE?: React.ReactNode;
   gelo?: boolean; pele?: string; boca?: number; // boca: 0 fechada .. 1 aberta (fala)
   coroa?: boolean; casaco?: boolean; disfarce?: boolean;
+  gorro?: boolean; noel?: boolean; // gorro de Natal; noel = roupa vermelha de Papai Noel com cinto
+  vestido?: string; // cor do vestido de festa (saia rodada por cima das pernas + brilho)
 }> = ({ tipo, pos = [0, 0, 0], rotY = 0, esc = 1, expr = "feliz", bracoE = [0, -0.12], bracoD = [0, 0.12], pernaE = 0, pernaD = 0,
   cabeca = [0, 0], olhosBrilho = 0, segura, seguraE, gelo = false, pele: peleCor, boca = 0, coroa = false, casaco = false, disfarce = false,
-  social = false, avental = false, camisaCor, calcaCor, boneCor, trico = false, oculos = false, barba = 0, pedra = false, pernasOffset = [0,0,0] }) => {
+  social = false, avental = false, camisaCor, calcaCor, boneCor, trico = false, oculos = false, barba = 0, pedra = false, pernasOffset = [0,0,0], gorro = false, noel = false, vestido }) => {
   const avo = tipo === "avo";
   const mae = tipo === "mae";
   const pai = tipo === "pai";
   const fem = mae || avo;
   const G = (c: string) => (gelo ? "#bfe9ff" : pedra ? "#a3a3a8" : c);
-  const camisa = G(camisaCor ?? (trico ? "#ff9f43" : casaco ? "#c9a46b" : social ? "#f4f4f4" : mae ? C3.rosa : avo ? "#9b6fc6" : pai ? "#3a9d5d" : C3.azul));
-  const calca = G(calcaCor ?? (mae ? C3.rosaEsc : avo ? "#6d4c9f" : pai ? "#3b5a8f" : C3.azulEsc));
+  const camisa = G(camisaCor ?? (vestido ? vestido : noel ? "#d62d3a" : trico ? "#ff9f43" : casaco ? "#c9a46b" : social ? "#f4f4f4" : mae ? C3.rosa : avo ? "#9b6fc6" : pai ? "#3a9d5d" : C3.azul));
+  const calca = G(calcaCor ?? (noel ? "#b52230" : mae ? C3.rosaEsc : avo ? "#6d4c9f" : pai ? "#3b5a8f" : C3.azulEsc));
   const pele = G(peleCor ?? C3.pele);
   const cabelo = G(C3.cabelo);
   const bone = G(boneCor ?? C3.bone);
@@ -107,6 +109,16 @@ export const Boneco3D: React.FC<{
       </group>
       <Caixa p={[0, pai ? 1.44 : 1.42, 0]} s={pai ? [1.32, 1.12, 0.82] : [1.12, 1.05, 0.6]} cor={camisa} />
       {social && <Caixa p={[0, 1.6, 0.43]} s={[0.16, 0.6, 0.04]} cor={C3.vermelho} contorno={0.02} />}
+      {vestido && (
+        <group>
+          <Caixa p={[0, 0.72, 0]} s={[1.5, 0.75, 1.0]} cor={G(vestido)} contorno={0.04} />
+          <Caixa p={[0, 0.38, 0]} s={[1.75, 0.18, 1.2]} cor={G(vestido)} contorno={0.035} />
+          {[[-0.4, 0.8], [0.35, 0.55], [0.0, 1.0], [-0.2, 0.5], [0.45, 0.95]].map(([x, y], i) => <Caixa key={i} p={[x, y, 0.51]} s={[0.08, 0.08, 0.02]} cor="#fff6c2" contorno={0} brilho="#ffd000" forca={0.6} sombra={false} />)}
+        </group>
+      )}
+      {noel && <Caixa p={[0, 1.15, 0]} s={pai ? [1.36, 0.18, 0.86] : [1.16, 0.18, 0.64]} cor="#222" contorno={0.02} />}
+      {noel && <Caixa p={[0, 1.15, pai ? 0.44 : 0.33]} s={[0.24, 0.16, 0.03]} cor={C3.amarelo} contorno={0.015} />}
+      {noel && <Caixa p={[0, 1.5, pai ? 0.43 : 0.32]} s={[0.18, 0.7, 0.03]} cor="#ffffff" contorno={0} sombra={false} />}
       {avental && <Caixa p={[0, 1.3, 0.43]} s={[0.95, 1.0, 0.05]} cor="#e0364f" contorno={0.03} />}
       {mae && <Caixa p={[0, 1.5, 0.31]} s={[0.5, 0.6, 0.04]} cor="#ffffff" contorno={0.02} />}
       {avo && <Caixa p={[0, 1.78, 0]} s={[1.3, 0.42, 0.74]} cor={G("#e7b6d6")} contorno={0.035} />}
@@ -200,6 +212,14 @@ export const Boneco3D: React.FC<{
             <Caixa p={[0, 0.62, 0]} s={[1.18, 0.28, 1.08]} cor={bone} />
             <Caixa p={[0, 0.52, 0.72]} s={[1.0, 0.08, 0.52]} cor={bone} />
             <Caixa p={[0, 0.64, 0.55]} s={[0.2, 0.16, 0.03]} cor={C3.amarelo} contorno={0.015} />
+          </group>
+        )}
+        {gorro && (
+          <group position={[0, 0.62, 0]}>
+            <Caixa p={[0, 0, 0]} s={[1.22, 0.22, 1.12]} cor="#ffffff" contorno={0.03} />
+            <Caixa p={[0, 0.36, -0.05]} s={[0.95, 0.5, 0.9]} cor="#d62d3a" contorno={0.035} />
+            <Caixa p={[0.15, 0.78, -0.15]} s={[0.55, 0.4, 0.55]} rot={[0, 0, -0.35]} cor="#d62d3a" contorno={0.03} />
+            <Caixa p={[0.45, 0.95, -0.2]} s={[0.26, 0.26, 0.26]} cor="#ffffff" contorno={0.02} />
           </group>
         )}
         {coroa && (

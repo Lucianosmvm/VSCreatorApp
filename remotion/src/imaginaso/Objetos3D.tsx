@@ -625,3 +625,214 @@ export const Sanduiche3D: React.FC<{ pos?: V3; rot?: V3; esc?: number }> = ({ po
     <Caixa p={[0, 0.34, 0]} s={[0.8, 0.16, 0.6]} cor="#e0a85a" contorno={0.025} />
   </group>
 );
+
+/** Árvore de Natal de blocos com estrela e bolinhas piscando; `cresce` 0..1 monta a árvore. */
+export const ArvoreNatal3D: React.FC<{ t: number; pos?: V3; esc?: number; cresce?: number; acesa?: boolean }> = ({ t, pos = [0, 0, 0], esc = 1, cresce = 1, acesa = true }) => {
+  const niveis = [[2.6, 0.9], [2.0, 2.0], [1.4, 3.0], [0.8, 3.9]];
+  const cores = ["#ff3b3b", "#ffd23f", "#3f8cff", "#ff5fa2", "#5ad35a"];
+  return (
+    <group position={pos} scale={[esc, esc * Math.max(0.01, cresce), esc]}>
+      <Caixa p={[0, 0.3, 0]} s={[0.5, 0.6, 0.5]} cor="#7a4a2a" contorno={0.03} />
+      {niveis.map(([l, y], i) => <Caixa key={i} p={[0, y, 0]} s={[l, 1.0, l]} cor={i % 2 ? "#2e8b4a" : "#258040"} contorno={0.05} />)}
+      {Array.from({ length: 14 }).map((_, i) => {
+        const nv = niveis[i % 4];
+        const a = i * 2.39;
+        const on = acesa && Math.sin(t * 6 + i * 1.7) > -0.2;
+        return <Caixa key={i} p={[Math.cos(a) * nv[0] * 0.52, nv[1] - 0.3, Math.sin(a) * nv[0] * 0.52]} s={[0.2, 0.2, 0.2]} cor={cores[i % 5]} contorno={0.015} brilho={on ? cores[i % 5] : undefined} forca={0.9} sombra={false} />;
+      })}
+      <group position={[0, 4.75, 0]} rotation={[0, t * 1.5, 0]}>
+        <Caixa s={[0.5, 0.5, 0.12]} rot={[0, 0, Math.PI / 4]} cor={C3.amarelo} contorno={0.03} brilho={acesa ? "#ffd000" : undefined} forca={0.9} />
+        <Caixa s={[0.5, 0.5, 0.12]} cor={C3.amarelo} contorno={0.03} brilho={acesa ? "#ffd000" : undefined} forca={0.9} />
+      </group>
+    </group>
+  );
+};
+
+/** Pisca-pisca enrolado em espiral (raio `r`, altura `h`) em volta de um ponto. */
+export const PiscaPisca3D: React.FC<{ t: number; pos?: V3; r?: number; h?: number; voltas?: number; acesa?: boolean }> = ({ t, pos = [0, 0, 0], r = 0.75, h = 2.6, voltas = 4, acesa = true }) => {
+  const n = 36;
+  const cores = ["#ff3b3b", "#ffd23f", "#5ad35a", "#3f8cff", "#ff5fa2"];
+  return (
+    <group position={pos}>
+      {Array.from({ length: n }).map((_, i) => {
+        const q = i / n, a = q * voltas * Math.PI * 2;
+        const on = acesa && Math.sin(t * 8 + i) > 0;
+        return (
+          <group key={i}>
+            <Caixa p={[Math.cos(a) * r, q * h, Math.sin(a) * r]} s={[0.07, 0.07, 0.07]} cor="#2a5a2a" contorno={0} sombra={false} />
+            <Caixa p={[Math.cos(a) * (r + 0.06), q * h - 0.08, Math.sin(a) * (r + 0.06)]} s={[0.13, 0.18, 0.13]} cor={cores[i % 5]} contorno={0.01} brilho={on ? cores[i % 5] : undefined} forca={1} sombra={false} />
+          </group>
+        );
+      })}
+    </group>
+  );
+};
+
+/** Meia de Natal vermelha com barra branca. */
+export const Meia3D: React.FC<{ pos?: V3; rot?: V3; esc?: number }> = ({ pos = [0, 0, 0], rot = [0, 0, 0], esc = 1 }) => (
+  <group position={pos} rotation={rot} scale={esc}>
+    <Caixa p={[0, 0.1, 0]} s={[0.45, 0.8, 0.25]} cor="#d62d3a" contorno={0.025} />
+    <Caixa p={[0.18, -0.35, 0]} s={[0.8, 0.35, 0.25]} cor="#d62d3a" contorno={0.025} />
+    <Caixa p={[0, 0.6, 0]} s={[0.55, 0.22, 0.3]} cor="#ffffff" contorno={0.02} />
+  </group>
+);
+
+/** Panetone (domo dourado, faixa de papel, uvas-passas); `fatia` tira um pedaço que volta. */
+export const Panetone3D: React.FC<{ pos?: V3; esc?: number; fatia?: number }> = ({ pos = [0, 0, 0], esc = 1, fatia = 0 }) => (
+  <group position={pos} scale={esc}>
+    <Caixa p={[0, 0.45, 0]} s={[1.2, 0.9, 1.2]} cor="#e8b04a" contorno={0.04} />
+    <Caixa p={[0, 0.3, 0]} s={[1.26, 0.6, 1.26]} cor="#f2e6c8" contorno={0.03} />
+    <Caixa p={[0, 1.0, 0]} s={[1.0, 0.3, 1.0]} cor="#b8742a" contorno={0.04} />
+    {[[0.3, 0.6, 0.62], [-0.25, 0.75, 0.62], [0.05, 0.85, 0.62], [0.62, 0.7, 0.2], [-0.62, 0.55, -0.1]].map(([x, y, z], i) => (
+      <Caixa key={i} p={[x, y, z]} s={[0.12, 0.12, 0.04]} cor="#4a2a5a" contorno={0} sombra={false} />
+    ))}
+    {fatia > 0 && <Caixa p={[0.3, 0.6, 0.35]} s={[0.6, 1.0, 0.6]} cor="#f6e2b0" contorno={0.02} opacidade={1 - fatia} />}
+  </group>
+);
+
+/** Caixa de presente com laço; `aberta` 0..1 faz a tampa voar. */
+export const Presente3D: React.FC<{ pos?: V3; esc?: number; cor?: string; aberta?: number }> = ({ pos = [0, 0, 0], esc = 1, cor = "#d62d3a", aberta = 0 }) => (
+  <group position={pos} scale={esc}>
+    <Caixa p={[0, 0.4, 0]} s={[0.9, 0.8, 0.9]} cor={cor} contorno={0.035} />
+    <Caixa p={[0, 0.4, 0]} s={[0.18, 0.82, 0.92]} cor={C3.amarelo} contorno={0} />
+    <group position={[0, 0.88 + aberta * 1.6, 0]} rotation={[aberta * 1.2, 0, aberta * 0.8]}>
+      <Caixa s={[1.0, 0.16, 1.0]} cor={cor} contorno={0.03} />
+      <Caixa p={[0, 0.02, 0]} s={[0.2, 0.18, 1.02]} cor={C3.amarelo} contorno={0} />
+      {[-1, 1].map((l) => <Caixa key={l} p={[l * 0.16, 0.18, 0]} s={[0.22, 0.18, 0.1]} rot={[0, 0, l * 0.5]} cor={C3.amarelo} contorno={0.015} />)}
+    </group>
+  </group>
+);
+
+/** Bola de Natal (enfeite) com presilha. */
+export const BolaNatal3D: React.FC<{ pos?: V3; rot?: V3; esc?: number; cor?: string }> = ({ pos = [0, 0, 0], rot = [0, 0, 0], esc = 1, cor = "#d62d3a" }) => (
+  <group position={pos} rotation={rot} scale={esc}>
+    <mesh><sphereGeometry args={[0.5, 16, 12]} /><meshToonMaterial color={cor} emissive={cor} emissiveIntensity={0.15} /></mesh>
+    <mesh scale={1.06}><sphereGeometry args={[0.5, 16, 12]} /><meshBasicMaterial color={C3.linha} side={THREE.BackSide} /></mesh>
+    <Caixa p={[0, 0.55, 0]} s={[0.2, 0.14, 0.2]} cor={C3.amarelo} contorno={0.015} />
+    <Caixa p={[0.15, 0.1, 0.42]} s={[0.12, 0.12, 0.04]} cor="#ffffff" contorno={0} sombra={false} />
+  </group>
+);
+
+/** Bolsa de festa (alça + fecho dourado). */
+export const Bolsa3D: React.FC<{ pos?: V3; rot?: V3; esc?: number; cor?: string }> = ({ pos = [0, 0, 0], rot = [0, 0, 0], esc = 1, cor = "#7b4bd6" }) => (
+  <group position={pos} rotation={rot} scale={esc}>
+    <Caixa p={[0, -0.25, 0]} s={[0.6, 0.45, 0.25]} cor={cor} contorno={0.025} />
+    <Caixa p={[0, -0.05, 0.13]} s={[0.14, 0.1, 0.03]} cor={C3.amarelo} contorno={0.01} />
+    {[-1, 1].map((l) => <Caixa key={l} p={[l * 0.2, 0.12, 0]} s={[0.05, 0.35, 0.05]} rot={[0, 0, -l * 0.4]} cor={cor} contorno={0.01} />)}
+  </group>
+);
+
+/** Zumbi de blocos (verde, braços pra frente, frente para +z); `passo` anima o andar. */
+export const Zumbi3D: React.FC<{ t: number; pos?: V3; rotY?: number; esc?: number; passo?: number }> = ({ t, pos = [0, 0, 0], rotY = 0, esc = 1, passo = 1 }) => (
+  <group position={pos} rotation={[0, rotY, Math.sin(t * 4) * 0.05]} scale={esc}>
+    {[-0.28, 0.28].map((x, i) => (
+      <group key={x} position={[x, 0.9, 0]} rotation={[Math.sin(t * 6 + i * PI_) * 0.4 * passo, 0, 0]}>
+        <Caixa p={[0, -0.45, 0]} s={[0.46, 0.9, 0.5]} cor="#4a6b8a" contorno={0.035} />
+      </group>
+    ))}
+    <Caixa p={[0, 1.42, 0]} s={[1.1, 1.05, 0.6]} cor="#5f7f4a" contorno={0.045} />
+    <Caixa p={[0.25, 1.3, 0.31]} s={[0.3, 0.3, 0.03]} cor="#3d5a30" contorno={0} sombra={false} />
+    {[-0.8, 0.8].map((x) => (
+      <group key={x} position={[x, 1.85, 0]} rotation={[-1.5 + Math.sin(t * 3 + x) * 0.15, 0, 0]}>
+        <Caixa p={[0, -0.45, 0]} s={[0.38, 0.9, 0.4]} cor="#7fb35f" contorno={0.035} />
+      </group>
+    ))}
+    <group position={[0, 2.5, 0]} rotation={[0.15, Math.sin(t * 2) * 0.2, 0]}>
+      <Caixa s={[1.05, 0.95, 0.95]} cor="#7fb35f" contorno={0.045} />
+      {[-1, 1].map((l) => <Caixa key={l} p={[l * 0.22, 0.08, 0.49]} s={[0.18, 0.12, 0.03]} cor="#e8f05a" contorno={0} brilho="#e8f05a" forca={0.6} sombra={false} />)}
+      <Caixa p={[0, -0.25, 0.49]} s={[0.4, 0.1, 0.03]} cor="#2a3a20" contorno={0} sombra={false} />
+    </group>
+  </group>
+);
+const PI_ = Math.PI;
+
+/** TV com tela de jogo de blocos (céu, morros, bonequinho e moeda), frente para +z. */
+export const TVJogo3D: React.FC<{ t: number; pos?: V3; esc?: number; rotY?: number; caindo?: number }> = ({ t, pos = [0, 0, 0], esc = 1, rotY = 0, caindo = 0 }) => (
+  <group position={pos} scale={esc} rotation={[0, rotY, 0]}>
+    <Caixa p={[0, 2.6, 0]} s={[5.2, 3.2, 0.4]} cor="#222230" contorno={0.08} />
+    <Caixa p={[0, 2.6, 0.21]} s={[4.7, 2.7, 0.02]} cor="#7fd3ff" contorno={0} brilho="#7fd3ff" forca={0.35} sombra={false} />
+    {[[-1.6, 1.7, 1.4], [0.2, 1.75, 1.6], [1.7, 1.65, 1.2]].map(([x, y, w], i) => <Caixa key={i} p={[x, y, 0.23]} s={[w, 0.7, 0.02]} cor="#5ad35a" contorno={0} sombra={false} />)}
+    <Caixa p={[-0.3 - caindo * 0.6, 2.35 - caindo * 1.0, 0.24]} s={[0.22, 0.4, 0.02]} cor="#ff5fa2" contorno={0} sombra={false} />
+    <Caixa p={[1.2, 2.6 + Math.sin(t * 5) * 0.1, 0.24]} s={[0.2, 0.2, 0.02]} rot={[0, 0, Math.PI / 4]} cor={C3.amarelo} contorno={0} sombra={false} />
+    <Caixa p={[0, 0.5, 0]} s={[0.4, 1.0, 0.4]} cor="#222230" contorno={0.04} />
+    <Caixa p={[0, 0.05, 0]} s={[2.0, 0.1, 0.9]} cor="#222230" contorno={0.04} />
+  </group>
+);
+
+/** Trenó vermelho com esquis dourados e saco de presentes (frente para +x). */
+export const Treno3D: React.FC<{ pos?: V3; rot?: V3; esc?: number; saco?: boolean }> = ({ pos = [0, 0, 0], rot = [0, 0, 0], esc = 1, saco = true }) => (
+  <group position={pos} rotation={rot} scale={esc}>
+    {[-0.7, 0.7].map((z) => (
+      <group key={z}>
+        <Caixa p={[0, 0.08, z]} s={[3.0, 0.12, 0.14]} cor={C3.amarelo} contorno={0.025} />
+        <Caixa p={[1.55, 0.3, z]} s={[0.14, 0.5, 0.14]} rot={[0, 0, 0.5]} cor={C3.amarelo} contorno={0.02} />
+        {[-0.8, 0.6].map((x) => <Caixa key={x} p={[x, 0.3, z]} s={[0.12, 0.4, 0.12]} cor={C3.amarelo} contorno={0.02} />)}
+      </group>
+    ))}
+    <Caixa p={[0, 0.75, 0]} s={[2.4, 0.8, 1.6]} cor="#d62d3a" contorno={0.05} />
+    <Caixa p={[-1.1, 1.3, 0]} s={[0.3, 1.0, 1.6]} cor="#d62d3a" contorno={0.04} />
+    <Caixa p={[0, 1.18, 0]} s={[2.42, 0.1, 1.62]} cor={C3.amarelo} contorno={0.015} />
+    {saco && <Caixa p={[-0.6, 1.7, 0]} s={[1.0, 1.0, 1.0]} cor="#8a5a3c" contorno={0.04} />}
+    {saco && <Caixa p={[-0.6, 2.3, 0]} s={[0.4, 0.3, 0.4]} cor="#7a4a2a" contorno={0.03} />}
+  </group>
+);
+
+/** Rena marrom com chifres e nariz (frente para +z); `come` abaixa a cabeça. */
+export const Rena3D: React.FC<{ t: number; pos?: V3; rotY?: number; esc?: number; come?: number; nariz?: boolean }> = ({ t, pos = [0, 0, 0], rotY = 0, esc = 1, come = 0, nariz = false }) => (
+  <group position={pos} rotation={[0, rotY, 0]} scale={esc}>
+    {[[-0.35, -0.6], [0.35, -0.6], [-0.35, 0.6], [0.35, 0.6]].map(([x, z], i) => <Caixa key={i} p={[x, 0.5, z]} s={[0.22, 1.0, 0.22]} cor="#7a4a2a" contorno={0.03} />)}
+    <Caixa p={[0, 1.25, 0]} s={[1.0, 0.7, 1.7]} cor="#a8703e" contorno={0.045} />
+    <Caixa p={[0, 1.15, -0.9]} s={[0.15, 0.3, 0.15]} rot={[0.5, Math.sin(t * 8) * 0.4, 0]} cor="#f2e6c8" contorno={0.02} />
+    <group position={[0, 1.55, 0.85]} rotation={[0.3 + come * 1.0, 0, 0]}>
+      <Caixa p={[0, 0.3, 0]} s={[0.35, 0.7, 0.35]} cor="#a8703e" contorno={0.03} />
+      <group position={[0, 0.7, 0.15]}>
+        <Caixa s={[0.6, 0.5, 0.75]} cor="#a8703e" contorno={0.035} />
+        <Caixa p={[0, -0.05, 0.42]} s={[0.22, 0.2, 0.12]} cor={nariz ? C3.vermelho : "#3a2414"} contorno={0.015} brilho={nariz ? C3.vermelho : undefined} forca={0.8} />
+        {[-1, 1].map((l) => <Caixa key={l} p={[l * 0.18, 0.08, 0.38]} s={[0.08, 0.1, 0.03]} cor={C3.linha} contorno={0} sombra={false} />)}
+        {[-1, 1].map((l) => (
+          <group key={l} position={[l * 0.2, 0.3, -0.1]} rotation={[0, 0, l * 0.5]}>
+            <Caixa p={[0, 0.35, 0]} s={[0.08, 0.7, 0.08]} cor="#e0c89a" contorno={0.015} />
+            <Caixa p={[l * 0.18, 0.45, 0]} s={[0.35, 0.07, 0.07]} cor="#e0c89a" contorno={0.012} />
+          </group>
+        ))}
+      </group>
+    </group>
+  </group>
+);
+
+/** Pavê no pirex (camadas de creme e biscoito); com `rosto` vira o "tio de pavê". */
+export const Pave3D: React.FC<{ pos?: V3; esc?: number; rosto?: boolean; boca?: number }> = ({ pos = [0, 0, 0], esc = 1, rosto = false, boca = 0 }) => (
+  <group position={pos} scale={esc}>
+    <Caixa p={[0, 0.06, 0]} s={[1.5, 0.12, 1.0]} cor="#bfe9ff" contorno={0.03} opacidade={0.7} />
+    {["#f2e6c8", "#b8742a", "#f2e6c8", "#b8742a", "#fff6e6"].map((c, i) => <Caixa key={i} p={[0, 0.2 + i * 0.16, 0]} s={[1.4, 0.16, 0.92]} cor={c} contorno={i === 4 ? 0.03 : 0} />)}
+    {[[-0.4, 0.2], [0.3, -0.2], [0, 0.25]].map(([x, z], i) => <Caixa key={i} p={[x, 1.0, z]} s={[0.14, 0.12, 0.14]} cor={C3.vermelho} contorno={0.01} />)}
+    {rosto && (
+      <group position={[0, 0.65, 0.47]}>
+        {[-1, 1].map((l) => <Caixa key={l} p={[l * 0.25, 0.12, 0]} s={[0.12, 0.16, 0.03]} cor={C3.linha} contorno={0} sombra={false} />)}
+        <Caixa p={[0, -0.04, 0.01]} s={[0.4, 0.08, 0.03]} cor="#3a2414" contorno={0} sombra={false} />
+        <Caixa p={[0, -0.18, 0]} s={[0.26, 0.05 + boca * 0.14, 0.03]} cor="#5a1020" contorno={0} sombra={false} />
+      </group>
+    )}
+  </group>
+);
+
+/** Iglu de blocos de gelo envolvendo a sala (cúpula escalonada). */
+export const Iglu3D: React.FC<{ pos?: V3; esc?: number }> = ({ pos = [0, 0, 0], esc = 1 }) => (
+  <group position={pos} scale={esc}>
+    {[[6.0, 1.2], [5.0, 1.0], [3.8, 0.9], [2.4, 0.7]].map(([w, h], i) => {
+      const y = [0.6, 1.7, 2.65, 3.45][i];
+      return <Caixa key={i} p={[0, y, 0]} s={[w, h, w]} cor="#e8f6ff" contorno={0.05} />;
+    })}
+    {[0, 1, 2, 3, 4, 5].map((i) => <Caixa key={i} p={[Math.cos(i) * 3.02, 0.6, Math.sin(i) * 3.02]} s={[0.04, 1.2, 0.04]} cor="#bcdcf0" contorno={0} sombra={false} />)}
+  </group>
+);
+
+/** Ar-condicionado de parede (frente para +z). */
+export const ArCondicionado3D: React.FC<{ pos?: V3; esc?: number; ligado?: boolean; t?: number }> = ({ pos = [0, 0, 0], esc = 1, ligado = false, t = 0 }) => (
+  <group position={pos} scale={esc}>
+    <Caixa s={[1.8, 0.6, 0.45]} cor="#f4f6fa" contorno={0.03} />
+    <Caixa p={[0, -0.22, 0.24]} s={[1.6, 0.06, 0.04]} cor="#9aa5b1" contorno={0} />
+    <Caixa p={[0.7, 0.15, 0.23]} s={[0.08, 0.08, 0.02]} cor={ligado ? "#5ad35a" : "#9aa5b1"} contorno={0} brilho={ligado ? "#5ad35a" : undefined} forca={0.8} />
+    {ligado && [0, 1, 2].map((i) => <Caixa key={i} p={[-0.5 + i * 0.5, -0.5 - ((t * 1.5 + i * 0.3) % 1), 0.4]} s={[0.25, 0.04, 0.04]} cor="#bfe9ff" contorno={0} opacidade={0.7} sombra={false} />)}
+  </group>
+);

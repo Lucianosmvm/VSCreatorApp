@@ -1,0 +1,75 @@
+{
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "elModel": "eleven_v4",
+ "elVelocidade": "0.92",
+ "elModo": "faixa",
+ "fps": "30",
+ "resolution": "1080x1920",
+ "transition": "0",
+ "globalPos": 80,
+ "globalStyle": "outline",
+ "frameCount": "9",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "vidOn": false,
+ "appVersao": 2,
+ "nome": "Imagina So 19 - Voce virou o Papai Noel",
+ "frames": [
+  {
+   "id": "fmx34yilz-0",
+   "prompt": "",
+   "text": "Você virou o Papai Noel. E o trenó já caiu no telhado do vizinho.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yilz-1",
+   "prompt": "",
+   "text": "As renas não obedecem. Uma delas foi comer a sua grama.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yilz-2",
+   "prompt": "",
+   "text": "A lista tem 2 bilhões de crianças. Você tem uma noite.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yilz-3",
+   "prompt": "",
+   "text": "Você entra pela chaminé. Só que a casa não tem chaminé.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yilz-4",
+   "prompt": "",
+   "text": "Faz 38 graus. A roupa vermelha derrete com você dentro.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yilz-5",
+   "prompt": "",
+   "text": "O cachorro da casa acorda. E você descobre que Papai Noel também corre.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yilz-6",
+   "prompt": "",
+   "text": "O pedido mais difícil: um irmão que não mexe nas suas coisas.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yilz-7",
+   "prompt": "",
+   "text": "Às 6 da manhã, você termina. E o trenó fica sem bateria.",
+   "narration": ""
+  },
+  {
+   "id": "fmx34yilz-8",
+   "prompt": "",
+   "text": "E pela primeira vez, você entende por que ele dorme o ano inteiro.",
+   "narration": ""
+  }
+ ],
+ "salvoEm": "2026-11-30T10:39:14.000Z"
+}
