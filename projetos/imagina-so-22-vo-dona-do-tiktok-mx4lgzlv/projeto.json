@@ -1,0 +1,81 @@
+{
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "elModel": "eleven_v4",
+ "elVelocidade": "0.92",
+ "elModo": "faixa",
+ "fps": "30",
+ "resolution": "1080x1920",
+ "transition": "0",
+ "globalPos": 80,
+ "globalStyle": "outline",
+ "frameCount": "10",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "vidOn": false,
+ "appVersao": 2,
+ "nome": "Imagina So 22 - Vó dona do TikTok",
+ "frames": [
+  {
+   "id": "fmx4lgzlv-0",
+   "prompt": "",
+   "text": "Sua vó virou dona do TikTok. Agora todo vídeo começa com BOM DIA!",
+   "narration": ""
+  },
+  {
+   "id": "fmx4lgzlv-1",
+   "prompt": "",
+   "text": "Sua tela é só girassol, café e anjinho brilhando.",
+   "narration": ""
+  },
+  {
+   "id": "fmx4lgzlv-2",
+   "prompt": "",
+   "text": "O algoritmo só mostra receita de bolo de fubá.",
+   "narration": ""
+  },
+  {
+   "id": "fmx4lgzlv-3",
+   "prompt": "",
+   "text": "A dancinha do momento é hidroginástica.",
+   "narration": ""
+  },
+  {
+   "id": "fmx4lgzlv-4",
+   "prompt": "",
+   "text": "Live obrigatória às 5 da manhã: a bênção!",
+   "narration": ""
+  },
+  {
+   "id": "fmx4lgzlv-5",
+   "prompt": "",
+   "text": "Todo comentário vira Amém. Até o do seu crush.",
+   "narration": ""
+  },
+  {
+   "id": "fmx4lgzlv-6",
+   "prompt": "",
+   "text": "Você posta um vídeo, e ela comenta: tá magrinho, vem comer!",
+   "narration": ""
+  },
+  {
+   "id": "fmx4lgzlv-7",
+   "prompt": "",
+   "text": "E uma marmita sai voando da tela na sua cara.",
+   "narration": ""
+  },
+  {
+   "id": "fmx4lgzlv-8",
+   "prompt": "",
+   "text": "Aí sua vó manda um áudio de 4 minutos pra todo mundo.",
+   "narration": ""
+  },
+  {
+   "id": "fmx4lgzlv-9",
+   "prompt": "",
+   "text": "O app trava. O mundo para. E ela: BOM DIA!",
+   "narration": ""
+  }
+ ],
+ "salvoEm": "2026-12-01T11:09:16.000Z"
+}
