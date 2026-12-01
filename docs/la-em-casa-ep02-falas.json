@@ -1,0 +1,241 @@
+{
+  "nome": "Lá em Casa EP02 - Natal na casa da Vó",
+  "resolucao": "1920x1080",
+  "cenas": [
+    {
+      "quem": "avo",
+      "texto": "Este ano a ceia é aqui em casa! E a vó fez o pavê!",
+      "pausa": 0.6,
+      "nota": "sala da vó, árvore de Natal; vó entra com a travessa de pavê brilhando"
+    },
+    {
+      "quem": "davi",
+      "texto": "Um pavê só? Pra família inteira?"
+    },
+    {
+      "quem": "davi",
+      "texto": "Então eu vou comer esse pavê inteiro. Isso não tem como dar errado.",
+      "nota": "Davi encara o pavê, olhos brilhando"
+    },
+    {
+      "quem": "mae",
+      "texto": "Ninguém toca nesse pavê antes da meia-noite. Eu não vou falar duas vezes.",
+      "pausa": 1.2,
+      "nota": "mãe guarda o pavê na geladeira e põe um cadeado"
+    },
+    {
+      "quem": "narrador",
+      "texto": "Lá em casa! Episódio dois: Natal na casa da vó!",
+      "pausa": 1.4,
+      "nota": "vinheta"
+    },
+    {
+      "quem": "pai",
+      "texto": "Ceia sem churrasco não é ceia. Calma que eu resolvo.",
+      "pausa": 1.8,
+      "nota": "quintal, churrasqueira de gorro de Natal; fumaça e o alarme de incêndio da casa toca"
+    },
+    {
+      "quem": "avo",
+      "texto": "Jorge! Meu alarme de incêndio nunca tinha tocado!"
+    },
+    {
+      "quem": "pai",
+      "texto": "Ele tava esperando a minha picanha.",
+      "pausa": 0.6
+    },
+    {
+      "quem": "tio",
+      "texto": "HO HO HO! Quem quer presente?",
+      "nota": "campainha; Tio Nando entra de Papai Noel"
+    },
+    {
+      "quem": "davi",
+      "texto": "Tio, por que você tá vestido de Papai Noel?"
+    },
+    {
+      "quem": "tio",
+      "texto": "Porque o Papai Noel entra na casa dos outros e já vai comendo tudo.",
+      "pausa": 2.0,
+      "nota": "silêncio, grilo; a vó dá risadinha de pena"
+    },
+    {
+      "quem": "mae",
+      "texto": "Hora do amigo secreto! Cada um pega um papelzinho.",
+      "nota": "todos na mesa da ceia"
+    },
+    {
+      "quem": "pai",
+      "texto": "Eu tirei o Nando. Nando, um livro de piadas novas. Pelo amor de Deus, lê.",
+      "pausa": 0.6,
+      "nota": "pai entrega o livro; tio abraça o livro"
+    },
+    {
+      "quem": "avo",
+      "texto": "Eu tirei a Rosa! Uma meia de lã que a vó mesma fez.",
+      "nota": "meia de lã gigante"
+    },
+    {
+      "quem": "mae",
+      "texto": "Mãe, tá fazendo trinta graus."
+    },
+    {
+      "quem": "avo",
+      "texto": "Natal é Natal, minha filha.",
+      "pausa": 0.4
+    },
+    {
+      "quem": "mae",
+      "texto": "Eu tirei o Davi. E o meu presente é... um pano de prato novo.",
+      "pausa": 0.6,
+      "nota": "pano de prato com laço"
+    },
+    {
+      "quem": "davi",
+      "texto": "Mãe, isso é um presente ou uma ameaça?",
+      "pausa": 0.6
+    },
+    {
+      "quem": "davi",
+      "texto": "Eu tirei... a minha mãe.",
+      "pausa": 0.8,
+      "nota": "papel: MÃE"
+    },
+    {
+      "quem": "davi",
+      "texto": "E eu tenho dois reais e um chiclete.",
+      "pausa": 0.6,
+      "nota": "Davi abre a mão: moeda e chiclete"
+    },
+    {
+      "quem": "davi",
+      "texto": "Já sei! Eu dou o pavê de presente pra ela. Ela fica feliz, e eu como a metade.",
+      "nota": "lâmpada acende sobre a cabeça"
+    },
+    {
+      "quem": "avo",
+      "texto": "Esse menino é um gênio. Deixa o menino!"
+    },
+    {
+      "quem": "davi",
+      "texto": "Missão pavê. Começando agora.",
+      "pausa": 1.2,
+      "nota": "Davi de óculos escuros, se esgueirando até a cozinha"
+    },
+    {
+      "quem": "davi",
+      "texto": "A senha do cadeado é o aniversário da mãe. E eu não sei o aniversário da mãe.",
+      "pausa": 0.6
+    },
+    {
+      "quem": "avo",
+      "texto": "Vinte e cinco de março, meu anjo.",
+      "nota": "vó aparece atrás dele sussurrando"
+    },
+    {
+      "quem": "davi",
+      "texto": "Abriu!",
+      "pausa": 1.4,
+      "nota": "geladeira aberta: a travessa está pela metade e o Tio Nando está no chão da cozinha com uma colher"
+    },
+    {
+      "quem": "tio",
+      "texto": "Eu só tava conferindo se era pavê ou pacumê."
+    },
+    {
+      "quem": "davi",
+      "texto": "TIO! Era o presente da minha mãe!"
+    },
+    {
+      "quem": "tio",
+      "texto": "Então corre, que a outra metade é minha!",
+      "pausa": 2.4,
+      "nota": "perseguição pela casa com a travessa; a árvore de Natal cai"
+    },
+    {
+      "quem": "mae",
+      "texto": "QUEM DERRUBOU A ÁRVORE?",
+      "pausa": 0.6,
+      "nota": "mãe com o chinelo dourado"
+    },
+    {
+      "quem": "davi",
+      "texto": "Foi ele!",
+      "nota": "Davi e o tio apontam um pro outro"
+    },
+    {
+      "quem": "tio",
+      "texto": "Foi o Papai Noel!"
+    },
+    {
+      "quem": "pai",
+      "texto": "Calma que eu resolvo!",
+      "pausa": 1.2,
+      "nota": "pai levanta a árvore e fica enrolado no pisca-pisca"
+    },
+    {
+      "quem": "avo",
+      "texto": "Ficou lindo, Jorge. Agora você é a árvore.",
+      "pausa": 0.6
+    },
+    {
+      "quem": "avo",
+      "texto": "Meia-noite! Feliz Natal, minha família!",
+      "pausa": 0.6,
+      "nota": "relógio bate 12; todos na mesa"
+    },
+    {
+      "quem": "mae",
+      "texto": "Feliz Natal! Agora sim. Cadê o pavê?"
+    },
+    {
+      "quem": "davi",
+      "texto": "Mãe, o seu presente de amigo secreto é... uma travessa vazia.",
+      "pausa": 1.0,
+      "nota": "Davi entrega a travessa vazia com laço"
+    },
+    {
+      "quem": "tio",
+      "texto": "Com muito amor.",
+      "pausa": 0.8,
+      "nota": "tio com a boca suja de pavê"
+    },
+    {
+      "quem": "avo",
+      "texto": "Calma, gente. A vó sempre faz dois.",
+      "pausa": 1.2,
+      "nota": "vó tira um pavê GIGANTE de trás da árvore, brilhando"
+    },
+    {
+      "quem": "davi",
+      "texto": "Vó, por que você não falou antes?"
+    },
+    {
+      "quem": "avo",
+      "texto": "E perder esse show? A vó adora um Natal agitado.",
+      "pausa": 0.6
+    },
+    {
+      "quem": "tio",
+      "texto": "E esse aí, dona Cida? É pavê ou pacumê?"
+    },
+    {
+      "quem": "todos",
+      "texto": "É PRA CUMÊ!",
+      "pausa": 1.4,
+      "nota": "todos comemoram; a mãe ri"
+    },
+    {
+      "quem": "mae",
+      "texto": "Ótimo. Agora quem vai lavar a louça da ceia?",
+      "pausa": 1.2,
+      "nota": "todo mundo aponta pro Davi"
+    },
+    {
+      "quem": "davi",
+      "texto": "Isso não tem como dar errado.",
+      "pausa": 1.6,
+      "nota": "Davi diante da pilha de pratos; o chinelo vem na câmera e volta pro começo"
+    }
+  ]
+}

@@ -146,7 +146,7 @@ Tamanho: ~620 palavras de fala, ~3.400 caracteres (cabe na cota da ElevenLabs), 
 4. **Final do quintal + louça** → loop para o chinelo.
 
 ## Próximos episódios (ideias)
-- **EP02 "Natal na casa da Vó Cida"** — especial de dezembro: amigo secreto, ceia, o Tio Nando de Papai Noel.
+- **EP02 "Natal na casa da Vó"** — PRODUZIDO (01/12/2026): `docs/la-em-casa-ep02-falas.json` (45 falas, 3:08), `remotion/src/laemcasa/Ep02NatalVo.tsx`, comps `la-em-casa-ep02` + `la-em-casa-ep02-short-1..4`. Lições: na mesa da ceia os closes precisam ser ALTOS (câmera ~5,9, fov 34) para passar por cima dos gorros; o kit ganhou `Geladeira3D`, `CorteVertical`/`duracaoCorte` (Shorts genéricos) e `extra` nos atores (noel, gorro, disfarce).
 - **EP03 "Sem internet"** — a internet cai por um dia inteiro e cada um enlouquece de um jeito.
 - **EP04 "O dia que o pai foi o chefe"** — Dona Rosa viaja e Seu Jorge "resolve" a casa sozinho.
 - **EP05 "O chinelo sumiu"** — mistério: quem pegou o chinelo dourado? A casa entra em caos sem ele.

@@ -2,7 +2,7 @@
  "fps": 30,
  "largura": 1920,
  "altura": 1080,
- "duracao": 153.42,
+ "duracao": 156.38,
  "projeto": {
   "id": "la-em-casa-ep01-a-mae-admin-mx36uau2",
   "nome": "Lá em Casa EP01 - A Mãe Admin"
@@ -141,12 +141,12 @@
   },
   {
    "inicio": 13.76,
-   "dur": 3.5,
-   "fala": 1.12,
+   "dur": 5.26,
+   "fala": 3.68,
    "janela": 0,
-   "texto": "Lá em casa!",
+   "texto": "Lá em casa! Episódio um: a mãe admin!",
    "quem": "narrador",
-   "pausa": 2.2,
+   "pausa": 1.4,
    "palavras": [
     {
      "w": "Lá",
@@ -154,18 +154,38 @@
     },
     {
      "w": "em",
-     "t": 0.16
+     "t": 0.24
     },
     {
      "w": "casa!",
-     "t": 0.32
+     "t": 0.4
+    },
+    {
+     "w": "Episódio",
+     "t": 1.2
+    },
+    {
+     "w": "um:",
+     "t": 1.76
+    },
+    {
+     "w": "a",
+     "t": 2.32
+    },
+    {
+     "w": "mãe",
+     "t": 2.48
+    },
+    {
+     "w": "admin!",
+     "t": 2.72
     }
    ],
    "audio": "cena_004.wav",
    "nota": "vinheta: família corre pro sofá, Tio Nando já sentado comendo pavê"
   },
   {
-   "inicio": 17.26,
+   "inicio": 19.02,
    "dur": 5.3,
    "fala": 5.12,
    "janela": 0,
@@ -222,7 +242,7 @@
    "nota": "quarto, tela do jogo"
   },
   {
-   "inicio": 22.56,
+   "inicio": 24.32,
    "dur": 3.54,
    "fala": 3.36,
    "janela": 0,
@@ -278,7 +298,7 @@
    "audio": "cena_006.wav"
   },
   {
-   "inicio": 26.1,
+   "inicio": 27.86,
    "dur": 4.26,
    "fala": 4.08,
    "janela": 0,
@@ -330,7 +350,7 @@
    "audio": "cena_007.wav"
   },
   {
-   "inicio": 30.36,
+   "inicio": 32.12,
    "dur": 3.22,
    "fala": 3.04,
    "janela": 0,
@@ -374,7 +394,7 @@
    "audio": "cena_008.wav"
   },
   {
-   "inicio": 33.58,
+   "inicio": 35.34,
    "dur": 7.22,
    "fala": 5.44,
    "janela": 0,
@@ -447,7 +467,7 @@
    "nota": "coroa voa pra mãe, olhos brilham"
   },
   {
-   "inicio": 40.8,
+   "inicio": 42.56,
    "dur": 3.26,
    "fala": 2.48,
    "janela": 0,
@@ -467,7 +487,7 @@
    "audio": "cena_010.wav"
   },
   {
-   "inicio": 44.06,
+   "inicio": 45.82,
    "dur": 6.9,
    "fala": 5.12,
    "janela": 0,
@@ -532,7 +552,7 @@
    "nota": "cozinha/quintal, fumaça preta"
   },
   {
-   "inicio": 50.96,
+   "inicio": 52.72,
    "dur": 4.34,
    "fala": 4.16,
    "janela": 0,
@@ -585,7 +605,7 @@
    "nota": "aviso NOVAS REGRAS"
   },
   {
-   "inicio": 55.3,
+   "inicio": 57.06,
    "dur": 3.38,
    "fala": 3.2,
    "janela": 0,
@@ -621,7 +641,7 @@
    "audio": "cena_013.wav"
   },
   {
-   "inicio": 58.68,
+   "inicio": 60.44,
    "dur": 3.16,
    "fala": 2.48,
    "janela": 0,
@@ -661,7 +681,7 @@
    "audio": "cena_014.wav"
   },
   {
-   "inicio": 61.84,
+   "inicio": 63.6,
    "dur": 7.9,
    "fala": 6.32,
    "janela": 0,
@@ -734,7 +754,7 @@
    "nota": "fila de jogadores lavando pratos na cozinha"
   },
   {
-   "inicio": 69.74,
+   "inicio": 71.5,
    "dur": 2.58,
    "fala": 2.4,
    "janela": 0,
@@ -766,7 +786,7 @@
    "audio": "cena_016.wav"
   },
   {
-   "inicio": 72.32,
+   "inicio": 74.08,
    "dur": 2.26,
    "fala": 1.68,
    "janela": 0,
@@ -794,7 +814,7 @@
    "audio": "cena_017.wav"
   },
   {
-   "inicio": 74.58,
+   "inicio": 76.34,
    "dur": 6.06,
    "fala": 4.48,
    "janela": 0,
@@ -839,7 +859,7 @@
    "nota": "jogadores de casaco no deserto, suando"
   },
   {
-   "inicio": 80.64,
+   "inicio": 82.4,
    "dur": 3.94,
    "fala": 3.76,
    "janela": 0,
@@ -888,7 +908,7 @@
    "nota": "campainha, tio entra no quintal"
   },
   {
-   "inicio": 84.58,
+   "inicio": 86.34,
    "dur": 1.7,
    "fala": 1.52,
    "janela": 0,
@@ -912,13 +932,13 @@
    "audio": "cena_020.wav"
   },
   {
-   "inicio": 86.28,
-   "dur": 3.46,
+   "inicio": 88.04,
+   "dur": 4.66,
    "fala": 1.28,
    "janela": 0,
    "texto": "Então é pra cumê!",
    "quem": "tio",
-   "pausa": 2.0,
+   "pausa": 3.2,
    "palavras": [
     {
      "w": "Então",
@@ -938,10 +958,10 @@
     }
    ],
    "audio": "cena_021.wav",
-   "nota": "silêncio, grilo"
+   "nota": "silêncio, grilo; a picanha pega fogo"
   },
   {
-   "inicio": 89.74,
+   "inicio": 92.7,
    "dur": 2.9,
    "fala": 1.52,
    "janela": 0,
@@ -967,10 +987,10 @@
     }
    ],
    "audio": "cena_022.wav",
-   "nota": "picanha pega fogo"
+   "nota": "pai em pânico na frente do fogo"
   },
   {
-   "inicio": 92.64,
+   "inicio": 95.6,
    "dur": 3.06,
    "fala": 2.88,
    "janela": 0,
@@ -1011,7 +1031,7 @@
    "nota": "Davi corre até a vó na sala"
   },
   {
-   "inicio": 95.7,
+   "inicio": 98.66,
    "dur": 3.46,
    "fala": 3.28,
    "janela": 0,
@@ -1055,7 +1075,7 @@
    "audio": "cena_024.wav"
   },
   {
-   "inicio": 99.16,
+   "inicio": 102.12,
    "dur": 2.9,
    "fala": 2.72,
    "janela": 0,
@@ -1100,7 +1120,7 @@
    "nota": "vó no computador, óculos"
   },
   {
-   "inicio": 102.06,
+   "inicio": 105.02,
    "dur": 2.02,
    "fala": 1.44,
    "janela": 0,
@@ -1124,7 +1144,7 @@
    "audio": "cena_026.wav"
   },
   {
-   "inicio": 104.08,
+   "inicio": 107.04,
    "dur": 6.78,
    "fala": 5.6,
    "janela": 0,
@@ -1181,7 +1201,7 @@
    "nota": "BOM DIA gigante + áudio de 4 min"
   },
   {
-   "inicio": 110.86,
+   "inicio": 113.82,
    "dur": 3.9,
    "fala": 2.72,
    "janela": 0,
@@ -1214,7 +1234,7 @@
    "nota": "tudo congela, até a fumaça"
   },
   {
-   "inicio": 114.76,
+   "inicio": 117.72,
    "dur": 2.5,
    "fala": 2.32,
    "janela": 0,
@@ -1246,7 +1266,7 @@
    "audio": "cena_029.wav"
   },
   {
-   "inicio": 117.26,
+   "inicio": 120.22,
    "dur": 3.82,
    "fala": 3.04,
    "janela": 0,
@@ -1287,7 +1307,7 @@
    "nota": "confronto, barras de vida"
   },
   {
-   "inicio": 121.08,
+   "inicio": 124.04,
    "dur": 2.82,
    "fala": 2.64,
    "janela": 0,
@@ -1323,7 +1343,7 @@
    "audio": "cena_031.wav"
   },
   {
-   "inicio": 123.9,
+   "inicio": 126.86,
    "dur": 3.02,
    "fala": 1.44,
    "janela": 0,
@@ -1348,7 +1368,7 @@
    "nota": "K.O., coroa volta pro Davi"
   },
   {
-   "inicio": 126.92,
+   "inicio": 129.88,
    "dur": 5.42,
    "fala": 4.24,
    "janela": 0,
@@ -1393,7 +1413,7 @@
    "nota": "jogadores comemoram e saem todos"
   },
   {
-   "inicio": 132.34,
+   "inicio": 135.3,
    "dur": 4.38,
    "fala": 2.0,
    "janela": 0,
@@ -1422,7 +1442,7 @@
    "nota": "tela: 1.000 jogadores foram comer churrasco na casa do Seu Jorge"
   },
   {
-   "inicio": 136.72,
+   "inicio": 139.68,
    "dur": 2.02,
    "fala": 1.84,
    "janela": 0,
@@ -1451,7 +1471,7 @@
    "nota": "quintal lotado"
   },
   {
-   "inicio": 138.74,
+   "inicio": 141.7,
    "dur": 3.14,
    "fala": 2.96,
    "janela": 0,
@@ -1491,7 +1511,7 @@
    "audio": "cena_036.wav"
   },
   {
-   "inicio": 141.88,
+   "inicio": 144.84,
    "dur": 3.02,
    "fala": 1.44,
    "janela": 0,
@@ -1516,7 +1536,7 @@
    "nota": "todos riem, tio chora de emoção"
   },
   {
-   "inicio": 144.9,
+   "inicio": 147.86,
    "dur": 4.5,
    "fala": 3.12,
    "janela": 0,
@@ -1557,7 +1577,7 @@
    "nota": "jogadores somem num poof, sobra Davi com pratos"
   },
   {
-   "inicio": 149.4,
+   "inicio": 152.36,
    "dur": 4.02,
    "fala": 2.24,
    "janela": 0,

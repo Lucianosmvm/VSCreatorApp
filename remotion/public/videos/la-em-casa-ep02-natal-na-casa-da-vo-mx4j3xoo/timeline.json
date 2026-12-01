@@ -1,0 +1,2060 @@
+{
+ "fps": 30,
+ "largura": 1920,
+ "altura": 1080,
+ "duracao": 186.58,
+ "projeto": {
+  "id": "la-em-casa-ep02-natal-na-casa-da-vo-mx4j3xoo",
+  "nome": "Lá em Casa EP02 - Natal na casa da Vó"
+ },
+ "legenda": {
+  "pos": 80,
+  "estilo": "outline"
+ },
+ "cenas": [
+  {
+   "inicio": 0.0,
+   "dur": 5.42,
+   "fala": 4.64,
+   "janela": 0,
+   "texto": "Este ano a ceia é aqui em casa! E a vó fez o pavê!",
+   "quem": "avo",
+   "pausa": 0.6,
+   "palavras": [
+    {
+     "w": "Este",
+     "t": 0.0
+    },
+    {
+     "w": "ano",
+     "t": 0.48
+    },
+    {
+     "w": "a",
+     "t": 0.76
+    },
+    {
+     "w": "ceia",
+     "t": 0.96
+    },
+    {
+     "w": "é",
+     "t": 1.44
+    },
+    {
+     "w": "aqui",
+     "t": 1.64
+    },
+    {
+     "w": "em",
+     "t": 2.0
+    },
+    {
+     "w": "casa!",
+     "t": 2.12
+    },
+    {
+     "w": "E",
+     "t": 2.88
+    },
+    {
+     "w": "a",
+     "t": 3.04
+    },
+    {
+     "w": "vó",
+     "t": 3.2
+    },
+    {
+     "w": "fez",
+     "t": 3.52
+    },
+    {
+     "w": "o",
+     "t": 3.76
+    },
+    {
+     "w": "pavê!",
+     "t": 3.973
+    }
+   ],
+   "audio": "cena_000.wav",
+   "nota": "sala da vó, árvore de Natal; vó entra com a travessa de pavê brilhando"
+  },
+  {
+   "inicio": 5.42,
+   "dur": 3.38,
+   "fala": 3.2,
+   "janela": 0,
+   "texto": "Um pavê só? Pra família inteira?",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Um",
+     "t": 0.0
+    },
+    {
+     "w": "pavê",
+     "t": 0.24
+    },
+    {
+     "w": "só?",
+     "t": 0.8
+    },
+    {
+     "w": "Pra",
+     "t": 1.493
+    },
+    {
+     "w": "família",
+     "t": 1.68
+    },
+    {
+     "w": "inteira?",
+     "t": 2.28
+    }
+   ],
+   "audio": "cena_001.wav"
+  },
+  {
+   "inicio": 8.8,
+   "dur": 4.66,
+   "fala": 4.48,
+   "janela": 0,
+   "texto": "Então eu vou comer esse pavê inteiro. Isso não tem como dar errado.",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Então",
+     "t": 0.0
+    },
+    {
+     "w": "eu",
+     "t": 0.4
+    },
+    {
+     "w": "vou",
+     "t": 0.533
+    },
+    {
+     "w": "comer",
+     "t": 0.76
+    },
+    {
+     "w": "esse",
+     "t": 1.08
+    },
+    {
+     "w": "pavê",
+     "t": 1.28
+    },
+    {
+     "w": "inteiro.",
+     "t": 1.6
+    },
+    {
+     "w": "Isso",
+     "t": 2.56
+    },
+    {
+     "w": "não",
+     "t": 2.88
+    },
+    {
+     "w": "tem",
+     "t": 3.12
+    },
+    {
+     "w": "como",
+     "t": 3.4
+    },
+    {
+     "w": "dar",
+     "t": 3.6
+    },
+    {
+     "w": "errado.",
+     "t": 3.8
+    }
+   ],
+   "audio": "cena_002.wav",
+   "nota": "Davi encara o pavê, olhos brilhando"
+  },
+  {
+   "inicio": 13.46,
+   "dur": 7.22,
+   "fala": 5.84,
+   "janela": 0,
+   "texto": "Ninguém toca nesse pavê antes da meia-noite. Eu não vou falar duas vezes.",
+   "quem": "mae",
+   "pausa": 1.2,
+   "palavras": [
+    {
+     "w": "Ninguém",
+     "t": 0.0
+    },
+    {
+     "w": "toca",
+     "t": 0.68
+    },
+    {
+     "w": "nesse",
+     "t": 1.04
+    },
+    {
+     "w": "pavê",
+     "t": 1.28
+    },
+    {
+     "w": "antes",
+     "t": 1.84
+    },
+    {
+     "w": "da",
+     "t": 2.24
+    },
+    {
+     "w": "meia-noite.",
+     "t": 2.36
+    },
+    {
+     "w": "Eu",
+     "t": 3.44
+    },
+    {
+     "w": "não",
+     "t": 3.72
+    },
+    {
+     "w": "vou",
+     "t": 4.0
+    },
+    {
+     "w": "falar",
+     "t": 4.2
+    },
+    {
+     "w": "duas",
+     "t": 4.64
+    },
+    {
+     "w": "vezes.",
+     "t": 4.96
+    }
+   ],
+   "audio": "cena_003.wav",
+   "nota": "mãe guarda o pavê na geladeira e põe um cadeado"
+  },
+  {
+   "inicio": 20.68,
+   "dur": 5.82,
+   "fala": 4.24,
+   "janela": 0,
+   "texto": "Lá em casa! Episódio dois: Natal na casa da vó!",
+   "quem": "narrador",
+   "pausa": 1.4,
+   "palavras": [
+    {
+     "w": "Lá",
+     "t": 0.0
+    },
+    {
+     "w": "em",
+     "t": 0.24
+    },
+    {
+     "w": "casa!",
+     "t": 0.4
+    },
+    {
+     "w": "Episódio",
+     "t": 1.28
+    },
+    {
+     "w": "dois:",
+     "t": 1.84
+    },
+    {
+     "w": "Natal",
+     "t": 2.52
+    },
+    {
+     "w": "na",
+     "t": 3.04
+    },
+    {
+     "w": "casa",
+     "t": 3.16
+    },
+    {
+     "w": "da",
+     "t": 3.44
+    },
+    {
+     "w": "vó!",
+     "t": 3.6
+    }
+   ],
+   "audio": "cena_004.wav",
+   "nota": "vinheta"
+  },
+  {
+   "inicio": 26.5,
+   "dur": 5.98,
+   "fala": 4.0,
+   "janela": 0,
+   "texto": "Ceia sem churrasco não é ceia. Calma que eu resolvo.",
+   "quem": "pai",
+   "pausa": 1.8,
+   "palavras": [
+    {
+     "w": "Ceia",
+     "t": 0.0
+    },
+    {
+     "w": "sem",
+     "t": 0.44
+    },
+    {
+     "w": "churrasco",
+     "t": 0.6
+    },
+    {
+     "w": "não",
+     "t": 1.36
+    },
+    {
+     "w": "é",
+     "t": 1.6
+    },
+    {
+     "w": "ceia.",
+     "t": 1.76
+    },
+    {
+     "w": "Calma",
+     "t": 2.68
+    },
+    {
+     "w": "que",
+     "t": 2.92
+    },
+    {
+     "w": "eu",
+     "t": 3.0
+    },
+    {
+     "w": "resolvo.",
+     "t": 3.16
+    }
+   ],
+   "audio": "cena_005.wav",
+   "nota": "quintal, churrasqueira de gorro de Natal; fumaça e o alarme de incêndio da casa toca"
+  },
+  {
+   "inicio": 32.48,
+   "dur": 4.26,
+   "fala": 4.08,
+   "janela": 0,
+   "texto": "Jorge! Meu alarme de incêndio nunca tinha tocado!",
+   "quem": "avo",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Jorge!",
+     "t": 0.0
+    },
+    {
+     "w": "Meu",
+     "t": 1.08
+    },
+    {
+     "w": "alarme",
+     "t": 1.36
+    },
+    {
+     "w": "de",
+     "t": 1.64
+    },
+    {
+     "w": "incêndio",
+     "t": 1.84
+    },
+    {
+     "w": "nunca",
+     "t": 2.4
+    },
+    {
+     "w": "tinha",
+     "t": 2.88
+    },
+    {
+     "w": "tocado!",
+     "t": 3.387
+    }
+   ],
+   "audio": "cena_006.wav"
+  },
+  {
+   "inicio": 36.74,
+   "dur": 2.86,
+   "fala": 2.08,
+   "janela": 0,
+   "texto": "Ele tava esperando a minha picanha.",
+   "quem": "pai",
+   "pausa": 0.6,
+   "palavras": [
+    {
+     "w": "Ele",
+     "t": 0.0
+    },
+    {
+     "w": "tava",
+     "t": 0.28
+    },
+    {
+     "w": "esperando",
+     "t": 0.56
+    },
+    {
+     "w": "a",
+     "t": 0.907
+    },
+    {
+     "w": "minha",
+     "t": 0.96
+    },
+    {
+     "w": "picanha.",
+     "t": 1.16
+    }
+   ],
+   "audio": "cena_007.wav"
+  },
+  {
+   "inicio": 39.6,
+   "dur": 2.74,
+   "fala": 2.56,
+   "janela": 0,
+   "texto": "HO HO HO! Quem quer presente?",
+   "quem": "tio",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "HO",
+     "t": 0.0
+    },
+    {
+     "w": "HO",
+     "t": 0.32
+    },
+    {
+     "w": "HO!",
+     "t": 0.64
+    },
+    {
+     "w": "Quem",
+     "t": 1.32
+    },
+    {
+     "w": "quer",
+     "t": 1.52
+    },
+    {
+     "w": "presente?",
+     "t": 1.92
+    }
+   ],
+   "audio": "cena_008.wav",
+   "nota": "campainha; Tio Nando entra de Papai Noel"
+  },
+  {
+   "inicio": 42.34,
+   "dur": 3.3,
+   "fala": 3.12,
+   "janela": 0,
+   "texto": "Tio, por que você tá vestido de Papai Noel?",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Tio,",
+     "t": 0.0
+    },
+    {
+     "w": "por",
+     "t": 0.72
+    },
+    {
+     "w": "que",
+     "t": 0.84
+    },
+    {
+     "w": "você",
+     "t": 0.96
+    },
+    {
+     "w": "tá",
+     "t": 1.28
+    },
+    {
+     "w": "vestido",
+     "t": 1.48
+    },
+    {
+     "w": "de",
+     "t": 1.88
+    },
+    {
+     "w": "Papai",
+     "t": 2.0
+    },
+    {
+     "w": "Noel?",
+     "t": 2.32
+    }
+   ],
+   "audio": "cena_009.wav"
+  },
+  {
+   "inicio": 45.64,
+   "dur": 6.42,
+   "fala": 4.24,
+   "janela": 0,
+   "texto": "Porque o Papai Noel entra na casa dos outros e já vai comendo tudo.",
+   "quem": "tio",
+   "pausa": 2.0,
+   "palavras": [
+    {
+     "w": "Porque",
+     "t": 0.0
+    },
+    {
+     "w": "o",
+     "t": 0.28
+    },
+    {
+     "w": "Papai",
+     "t": 0.36
+    },
+    {
+     "w": "Noel",
+     "t": 0.72
+    },
+    {
+     "w": "entra",
+     "t": 1.2
+    },
+    {
+     "w": "na",
+     "t": 1.52
+    },
+    {
+     "w": "casa",
+     "t": 1.68
+    },
+    {
+     "w": "dos",
+     "t": 1.96
+    },
+    {
+     "w": "outros",
+     "t": 2.16
+    },
+    {
+     "w": "e",
+     "t": 2.56
+    },
+    {
+     "w": "já",
+     "t": 2.68
+    },
+    {
+     "w": "vai",
+     "t": 2.853
+    },
+    {
+     "w": "comendo",
+     "t": 3.04
+    },
+    {
+     "w": "tudo.",
+     "t": 3.547
+    }
+   ],
+   "audio": "cena_010.wav",
+   "nota": "silêncio, grilo; a vó dá risadinha de pena"
+  },
+  {
+   "inicio": 52.06,
+   "dur": 3.94,
+   "fala": 3.76,
+   "janela": 0,
+   "texto": "Hora do amigo secreto! Cada um pega um papelzinho.",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Hora",
+     "t": 0.0
+    },
+    {
+     "w": "do",
+     "t": 0.28
+    },
+    {
+     "w": "amigo",
+     "t": 0.4
+    },
+    {
+     "w": "secreto!",
+     "t": 0.8
+    },
+    {
+     "w": "Cada",
+     "t": 1.8
+    },
+    {
+     "w": "um",
+     "t": 2.16
+    },
+    {
+     "w": "pega",
+     "t": 2.4
+    },
+    {
+     "w": "um",
+     "t": 2.6
+    },
+    {
+     "w": "papelzinho.",
+     "t": 2.68
+    }
+   ],
+   "audio": "cena_011.wav",
+   "nota": "todos na mesa da ceia"
+  },
+  {
+   "inicio": 56.0,
+   "dur": 7.66,
+   "fala": 6.88,
+   "janela": 0,
+   "texto": "Eu tirei o Nando. Nando, um livro de piadas novas. Pelo amor de Deus, lê.",
+   "quem": "pai",
+   "pausa": 0.6,
+   "palavras": [
+    {
+     "w": "Eu",
+     "t": 0.0
+    },
+    {
+     "w": "tirei",
+     "t": 0.24
+    },
+    {
+     "w": "o",
+     "t": 0.52
+    },
+    {
+     "w": "Nando.",
+     "t": 0.64
+    },
+    {
+     "w": "Nando,",
+     "t": 1.6
+    },
+    {
+     "w": "um",
+     "t": 2.4
+    },
+    {
+     "w": "livro",
+     "t": 2.64
+    },
+    {
+     "w": "de",
+     "t": 2.96
+    },
+    {
+     "w": "piadas",
+     "t": 3.2
+    },
+    {
+     "w": "novas.",
+     "t": 3.68
+    },
+    {
+     "w": "Pelo",
+     "t": 4.56
+    },
+    {
+     "w": "amor",
+     "t": 4.8
+    },
+    {
+     "w": "de",
+     "t": 5.32
+    },
+    {
+     "w": "Deus,",
+     "t": 5.56
+    },
+    {
+     "w": "lê.",
+     "t": 6.0
+    }
+   ],
+   "audio": "cena_012.wav",
+   "nota": "pai entrega o livro; tio abraça o livro"
+  },
+  {
+   "inicio": 63.66,
+   "dur": 4.9,
+   "fala": 4.72,
+   "janela": 0,
+   "texto": "Eu tirei a Rosa! Uma meia de lã que a vó mesma fez.",
+   "quem": "avo",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Eu",
+     "t": 0.0
+    },
+    {
+     "w": "tirei",
+     "t": 0.24
+    },
+    {
+     "w": "a",
+     "t": 0.56
+    },
+    {
+     "w": "Rosa!",
+     "t": 0.72
+    },
+    {
+     "w": "Uma",
+     "t": 1.68
+    },
+    {
+     "w": "meia",
+     "t": 2.0
+    },
+    {
+     "w": "de",
+     "t": 2.32
+    },
+    {
+     "w": "lã",
+     "t": 2.48
+    },
+    {
+     "w": "que",
+     "t": 2.8
+    },
+    {
+     "w": "a",
+     "t": 2.96
+    },
+    {
+     "w": "vó",
+     "t": 3.12
+    },
+    {
+     "w": "mesma",
+     "t": 3.36
+    },
+    {
+     "w": "fez.",
+     "t": 3.84
+    }
+   ],
+   "audio": "cena_013.wav",
+   "nota": "meia de lã gigante"
+  },
+  {
+   "inicio": 68.56,
+   "dur": 3.06,
+   "fala": 2.88,
+   "janela": 0,
+   "texto": "Mãe, tá fazendo trinta graus.",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Mãe,",
+     "t": 0.0
+    },
+    {
+     "w": "tá",
+     "t": 0.72
+    },
+    {
+     "w": "fazendo",
+     "t": 0.853
+    },
+    {
+     "w": "trinta",
+     "t": 1.36
+    },
+    {
+     "w": "graus.",
+     "t": 1.84
+    }
+   ],
+   "audio": "cena_014.wav"
+  },
+  {
+   "inicio": 71.62,
+   "dur": 2.74,
+   "fala": 2.16,
+   "janela": 0,
+   "texto": "Natal é Natal, minha filha.",
+   "quem": "avo",
+   "pausa": 0.4,
+   "palavras": [
+    {
+     "w": "Natal",
+     "t": 0.0
+    },
+    {
+     "w": "é",
+     "t": 0.6
+    },
+    {
+     "w": "Natal,",
+     "t": 0.68
+    },
+    {
+     "w": "minha",
+     "t": 1.2
+    },
+    {
+     "w": "filha.",
+     "t": 1.52
+    }
+   ],
+   "audio": "cena_015.wav"
+  },
+  {
+   "inicio": 74.36,
+   "dur": 6.46,
+   "fala": 5.68,
+   "janela": 0,
+   "texto": "Eu tirei o Davi. E o meu presente é... um pano de prato novo.",
+   "quem": "mae",
+   "pausa": 0.6,
+   "palavras": [
+    {
+     "w": "Eu",
+     "t": 0.0
+    },
+    {
+     "w": "tirei",
+     "t": 0.24
+    },
+    {
+     "w": "o",
+     "t": 0.56
+    },
+    {
+     "w": "Davi.",
+     "t": 0.8
+    },
+    {
+     "w": "E",
+     "t": 1.48
+    },
+    {
+     "w": "o",
+     "t": 1.56
+    },
+    {
+     "w": "meu",
+     "t": 1.64
+    },
+    {
+     "w": "presente",
+     "t": 1.84
+    },
+    {
+     "w": "é...",
+     "t": 2.8
+    },
+    {
+     "w": "um",
+     "t": 3.6
+    },
+    {
+     "w": "pano",
+     "t": 3.84
+    },
+    {
+     "w": "de",
+     "t": 4.16
+    },
+    {
+     "w": "prato",
+     "t": 4.32
+    },
+    {
+     "w": "novo.",
+     "t": 4.72
+    }
+   ],
+   "audio": "cena_016.wav",
+   "nota": "pano de prato com laço"
+  },
+  {
+   "inicio": 80.82,
+   "dur": 4.38,
+   "fala": 3.6,
+   "janela": 0,
+   "texto": "Mãe, isso é um presente ou uma ameaça?",
+   "quem": "davi",
+   "pausa": 0.6,
+   "palavras": [
+    {
+     "w": "Mãe,",
+     "t": 0.0
+    },
+    {
+     "w": "isso",
+     "t": 0.72
+    },
+    {
+     "w": "é",
+     "t": 1.04
+    },
+    {
+     "w": "um",
+     "t": 1.12
+    },
+    {
+     "w": "presente",
+     "t": 1.6
+    },
+    {
+     "w": "ou",
+     "t": 2.16
+    },
+    {
+     "w": "uma",
+     "t": 2.44
+    },
+    {
+     "w": "ameaça?",
+     "t": 2.68
+    }
+   ],
+   "audio": "cena_017.wav"
+  },
+  {
+   "inicio": 85.2,
+   "dur": 3.3,
+   "fala": 2.32,
+   "janela": 0,
+   "texto": "Eu tirei... a minha mãe.",
+   "quem": "davi",
+   "pausa": 0.8,
+   "palavras": [
+    {
+     "w": "Eu",
+     "t": 0.0
+    },
+    {
+     "w": "tirei...",
+     "t": 0.24
+    },
+    {
+     "w": "a",
+     "t": 1.4
+    },
+    {
+     "w": "minha",
+     "t": 1.52
+    },
+    {
+     "w": "mãe.",
+     "t": 1.84
+    }
+   ],
+   "audio": "cena_018.wav",
+   "nota": "papel: MÃE"
+  },
+  {
+   "inicio": 88.5,
+   "dur": 3.58,
+   "fala": 2.8,
+   "janela": 0,
+   "texto": "E eu tenho dois reais e um chiclete.",
+   "quem": "davi",
+   "pausa": 0.6,
+   "palavras": [
+    {
+     "w": "E",
+     "t": 0.0
+    },
+    {
+     "w": "eu",
+     "t": 0.16
+    },
+    {
+     "w": "tenho",
+     "t": 0.4
+    },
+    {
+     "w": "dois",
+     "t": 0.72
+    },
+    {
+     "w": "reais",
+     "t": 1.04
+    },
+    {
+     "w": "e",
+     "t": 1.56
+    },
+    {
+     "w": "um",
+     "t": 1.68
+    },
+    {
+     "w": "chiclete.",
+     "t": 1.8
+    }
+   ],
+   "audio": "cena_019.wav",
+   "nota": "Davi abre a mão: moeda e chiclete"
+  },
+  {
+   "inicio": 92.08,
+   "dur": 6.1,
+   "fala": 5.92,
+   "janela": 0,
+   "texto": "Já sei! Eu dou o pavê de presente pra ela. Ela fica feliz, e eu como a metade.",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Já",
+     "t": 0.0
+    },
+    {
+     "w": "sei!",
+     "t": 0.4
+    },
+    {
+     "w": "Eu",
+     "t": 1.04
+    },
+    {
+     "w": "dou",
+     "t": 1.2
+    },
+    {
+     "w": "o",
+     "t": 1.36
+    },
+    {
+     "w": "pavê",
+     "t": 1.547
+    },
+    {
+     "w": "de",
+     "t": 1.92
+    },
+    {
+     "w": "presente",
+     "t": 2.08
+    },
+    {
+     "w": "pra",
+     "t": 2.56
+    },
+    {
+     "w": "ela.",
+     "t": 2.8
+    },
+    {
+     "w": "Ela",
+     "t": 3.333
+    },
+    {
+     "w": "fica",
+     "t": 3.56
+    },
+    {
+     "w": "feliz,",
+     "t": 3.88
+    },
+    {
+     "w": "e",
+     "t": 4.533
+    },
+    {
+     "w": "eu",
+     "t": 4.64
+    },
+    {
+     "w": "como",
+     "t": 4.84
+    },
+    {
+     "w": "a",
+     "t": 4.987
+    },
+    {
+     "w": "metade.",
+     "t": 5.04
+    }
+   ],
+   "audio": "cena_020.wav",
+   "nota": "lâmpada acende sobre a cabeça"
+  },
+  {
+   "inicio": 98.18,
+   "dur": 3.62,
+   "fala": 3.44,
+   "janela": 0,
+   "texto": "Esse menino é um gênio. Deixa o menino!",
+   "quem": "avo",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Esse",
+     "t": 0.0
+    },
+    {
+     "w": "menino",
+     "t": 0.4
+    },
+    {
+     "w": "é",
+     "t": 0.84
+    },
+    {
+     "w": "um",
+     "t": 0.96
+    },
+    {
+     "w": "gênio.",
+     "t": 1.28
+    },
+    {
+     "w": "Deixa",
+     "t": 2.16
+    },
+    {
+     "w": "o",
+     "t": 2.44
+    },
+    {
+     "w": "menino!",
+     "t": 2.64
+    }
+   ],
+   "audio": "cena_021.wav"
+  },
+  {
+   "inicio": 101.8,
+   "dur": 4.02,
+   "fala": 2.64,
+   "janela": 0,
+   "texto": "Missão pavê. Começando agora.",
+   "quem": "davi",
+   "pausa": 1.2,
+   "palavras": [
+    {
+     "w": "Missão",
+     "t": 0.0
+    },
+    {
+     "w": "pavê.",
+     "t": 0.56
+    },
+    {
+     "w": "Começando",
+     "t": 1.44
+    },
+    {
+     "w": "agora.",
+     "t": 1.96
+    }
+   ],
+   "audio": "cena_022.wav",
+   "nota": "Davi de óculos escuros, se esgueirando até a cozinha"
+  },
+  {
+   "inicio": 105.82,
+   "dur": 6.38,
+   "fala": 5.6,
+   "janela": 0,
+   "texto": "A senha do cadeado é o aniversário da mãe. E eu não sei o aniversário da mãe.",
+   "quem": "davi",
+   "pausa": 0.6,
+   "palavras": [
+    {
+     "w": "A",
+     "t": 0.0
+    },
+    {
+     "w": "senha",
+     "t": 0.24
+    },
+    {
+     "w": "do",
+     "t": 0.52
+    },
+    {
+     "w": "cadeado",
+     "t": 0.64
+    },
+    {
+     "w": "é",
+     "t": 1.36
+    },
+    {
+     "w": "o",
+     "t": 1.44
+    },
+    {
+     "w": "aniversário",
+     "t": 1.52
+    },
+    {
+     "w": "da",
+     "t": 2.32
+    },
+    {
+     "w": "mãe.",
+     "t": 2.48
+    },
+    {
+     "w": "E",
+     "t": 3.2
+    },
+    {
+     "w": "eu",
+     "t": 3.28
+    },
+    {
+     "w": "não",
+     "t": 3.52
+    },
+    {
+     "w": "sei",
+     "t": 3.76
+    },
+    {
+     "w": "o",
+     "t": 4.0
+    },
+    {
+     "w": "aniversário",
+     "t": 4.107
+    },
+    {
+     "w": "da",
+     "t": 4.72
+    },
+    {
+     "w": "mãe.",
+     "t": 4.84
+    }
+   ],
+   "audio": "cena_023.wav"
+  },
+  {
+   "inicio": 112.2,
+   "dur": 2.5,
+   "fala": 2.32,
+   "janela": 0,
+   "texto": "Vinte e cinco de março, meu anjo.",
+   "quem": "avo",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Vinte",
+     "t": 0.0
+    },
+    {
+     "w": "e",
+     "t": 0.32
+    },
+    {
+     "w": "cinco",
+     "t": 0.48
+    },
+    {
+     "w": "de",
+     "t": 0.72
+    },
+    {
+     "w": "março,",
+     "t": 0.96
+    },
+    {
+     "w": "meu",
+     "t": 1.44
+    },
+    {
+     "w": "anjo.",
+     "t": 1.68
+    }
+   ],
+   "audio": "cena_024.wav",
+   "nota": "vó aparece atrás dele sussurrando"
+  },
+  {
+   "inicio": 114.7,
+   "dur": 2.46,
+   "fala": 0.88,
+   "janela": 0,
+   "texto": "Abriu!",
+   "quem": "davi",
+   "pausa": 1.4,
+   "palavras": [
+    {
+     "w": "Abriu!",
+     "t": 0.0
+    }
+   ],
+   "audio": "cena_025.wav",
+   "nota": "geladeira aberta: a travessa está pela metade e o Tio Nando está no chão da cozinha com uma colher"
+  },
+  {
+   "inicio": 117.16,
+   "dur": 3.14,
+   "fala": 2.96,
+   "janela": 0,
+   "texto": "Eu só tava conferindo se era pavê ou pacumê.",
+   "quem": "tio",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Eu",
+     "t": 0.0
+    },
+    {
+     "w": "só",
+     "t": 0.12
+    },
+    {
+     "w": "tava",
+     "t": 0.28
+    },
+    {
+     "w": "conferindo",
+     "t": 0.56
+    },
+    {
+     "w": "se",
+     "t": 1.16
+    },
+    {
+     "w": "era",
+     "t": 1.28
+    },
+    {
+     "w": "pavê",
+     "t": 1.48
+    },
+    {
+     "w": "ou",
+     "t": 2.0
+    },
+    {
+     "w": "pacumê.",
+     "t": 2.28
+    }
+   ],
+   "audio": "cena_026.wav"
+  },
+  {
+   "inicio": 120.3,
+   "dur": 2.9,
+   "fala": 2.72,
+   "janela": 0,
+   "texto": "TIO! Era o presente da minha mãe!",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "TIO!",
+     "t": 0.0
+    },
+    {
+     "w": "Era",
+     "t": 0.88
+    },
+    {
+     "w": "o",
+     "t": 1.0
+    },
+    {
+     "w": "presente",
+     "t": 1.12
+    },
+    {
+     "w": "da",
+     "t": 1.6
+    },
+    {
+     "w": "minha",
+     "t": 1.72
+    },
+    {
+     "w": "mãe!",
+     "t": 2.0
+    }
+   ],
+   "audio": "cena_027.wav"
+  },
+  {
+   "inicio": 123.2,
+   "dur": 4.9,
+   "fala": 2.32,
+   "janela": 0,
+   "texto": "Então corre, que a outra metade é minha!",
+   "quem": "tio",
+   "pausa": 2.4,
+   "palavras": [
+    {
+     "w": "Então",
+     "t": 0.0
+    },
+    {
+     "w": "corre,",
+     "t": 0.4
+    },
+    {
+     "w": "que",
+     "t": 0.853
+    },
+    {
+     "w": "a",
+     "t": 0.96
+    },
+    {
+     "w": "outra",
+     "t": 1.04
+    },
+    {
+     "w": "metade",
+     "t": 1.32
+    },
+    {
+     "w": "é",
+     "t": 1.64
+    },
+    {
+     "w": "minha!",
+     "t": 1.8
+    }
+   ],
+   "audio": "cena_028.wav",
+   "nota": "perseguição pela casa com a travessa; a árvore de Natal cai"
+  },
+  {
+   "inicio": 128.1,
+   "dur": 2.38,
+   "fala": 1.6,
+   "janela": 0,
+   "texto": "QUEM DERRUBOU A ÁRVORE?",
+   "quem": "mae",
+   "pausa": 0.6,
+   "palavras": [
+    {
+     "w": "QUEM",
+     "t": 0.0
+    },
+    {
+     "w": "DERRUBOU",
+     "t": 0.24
+    },
+    {
+     "w": "A",
+     "t": 0.72
+    },
+    {
+     "w": "ÁRVORE?",
+     "t": 0.88
+    }
+   ],
+   "audio": "cena_029.wav",
+   "nota": "mãe com o chinelo dourado"
+  },
+  {
+   "inicio": 130.48,
+   "dur": 1.22,
+   "fala": 1.04,
+   "janela": 0,
+   "texto": "Foi ele!",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Foi",
+     "t": 0.0
+    },
+    {
+     "w": "ele!",
+     "t": 0.48
+    }
+   ],
+   "audio": "cena_030.wav",
+   "nota": "Davi e o tio apontam um pro outro"
+  },
+  {
+   "inicio": 131.7,
+   "dur": 1.38,
+   "fala": 1.2,
+   "janela": 0,
+   "texto": "Foi o Papai Noel!",
+   "quem": "tio",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Foi",
+     "t": 0.0
+    },
+    {
+     "w": "o",
+     "t": 0.2
+    },
+    {
+     "w": "Papai",
+     "t": 0.28
+    },
+    {
+     "w": "Noel!",
+     "t": 0.68
+    }
+   ],
+   "audio": "cena_031.wav"
+  },
+  {
+   "inicio": 133.08,
+   "dur": 2.9,
+   "fala": 1.52,
+   "janela": 0,
+   "texto": "Calma que eu resolvo!",
+   "quem": "pai",
+   "pausa": 1.2,
+   "palavras": [
+    {
+     "w": "Calma",
+     "t": 0.0
+    },
+    {
+     "w": "que",
+     "t": 0.36
+    },
+    {
+     "w": "eu",
+     "t": 0.44
+    },
+    {
+     "w": "resolvo!",
+     "t": 0.64
+    }
+   ],
+   "audio": "cena_032.wav",
+   "nota": "pai levanta a árvore e fica enrolado no pisca-pisca"
+  },
+  {
+   "inicio": 135.98,
+   "dur": 5.5,
+   "fala": 4.72,
+   "janela": 0,
+   "texto": "Ficou lindo, Jorge. Agora você é a árvore.",
+   "quem": "avo",
+   "pausa": 0.6,
+   "palavras": [
+    {
+     "w": "Ficou",
+     "t": 0.0
+    },
+    {
+     "w": "lindo,",
+     "t": 0.56
+    },
+    {
+     "w": "Jorge.",
+     "t": 1.12
+    },
+    {
+     "w": "Agora",
+     "t": 2.08
+    },
+    {
+     "w": "você",
+     "t": 2.72
+    },
+    {
+     "w": "é",
+     "t": 3.36
+    },
+    {
+     "w": "a",
+     "t": 3.48
+    },
+    {
+     "w": "árvore.",
+     "t": 3.68
+    }
+   ],
+   "audio": "cena_033.wav"
+  },
+  {
+   "inicio": 141.48,
+   "dur": 4.3,
+   "fala": 3.52,
+   "janela": 0,
+   "texto": "Meia-noite! Feliz Natal, minha família!",
+   "quem": "avo",
+   "pausa": 0.6,
+   "palavras": [
+    {
+     "w": "Meia-noite!",
+     "t": 0.0
+    },
+    {
+     "w": "Feliz",
+     "t": 1.44
+    },
+    {
+     "w": "Natal,",
+     "t": 1.8
+    },
+    {
+     "w": "minha",
+     "t": 2.4
+    },
+    {
+     "w": "família!",
+     "t": 2.64
+    }
+   ],
+   "audio": "cena_034.wav",
+   "nota": "relógio bate 12; todos na mesa"
+  },
+  {
+   "inicio": 145.78,
+   "dur": 4.1,
+   "fala": 3.92,
+   "janela": 0,
+   "texto": "Feliz Natal! Agora sim. Cadê o pavê?",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Feliz",
+     "t": 0.0
+    },
+    {
+     "w": "Natal!",
+     "t": 0.44
+    },
+    {
+     "w": "Agora",
+     "t": 1.52
+    },
+    {
+     "w": "sim.",
+     "t": 2.4
+    },
+    {
+     "w": "Cadê",
+     "t": 2.8
+    },
+    {
+     "w": "o",
+     "t": 3.013
+    },
+    {
+     "w": "pavê?",
+     "t": 3.12
+    }
+   ],
+   "audio": "cena_035.wav"
+  },
+  {
+   "inicio": 149.88,
+   "dur": 6.62,
+   "fala": 5.44,
+   "janela": 0,
+   "texto": "Mãe, o seu presente de amigo secreto é... uma travessa vazia.",
+   "quem": "davi",
+   "pausa": 1.0,
+   "palavras": [
+    {
+     "w": "Mãe,",
+     "t": 0.0
+    },
+    {
+     "w": "o",
+     "t": 0.68
+    },
+    {
+     "w": "seu",
+     "t": 0.8
+    },
+    {
+     "w": "presente",
+     "t": 1.16
+    },
+    {
+     "w": "de",
+     "t": 1.52
+    },
+    {
+     "w": "amigo",
+     "t": 1.6
+    },
+    {
+     "w": "secreto",
+     "t": 1.92
+    },
+    {
+     "w": "é...",
+     "t": 2.72
+    },
+    {
+     "w": "uma",
+     "t": 3.64
+    },
+    {
+     "w": "travessa",
+     "t": 3.84
+    },
+    {
+     "w": "vazia.",
+     "t": 4.48
+    }
+   ],
+   "audio": "cena_036.wav",
+   "nota": "Davi entrega a travessa vazia com laço"
+  },
+  {
+   "inicio": 156.5,
+   "dur": 2.26,
+   "fala": 1.28,
+   "janela": 0,
+   "texto": "Com muito amor.",
+   "quem": "tio",
+   "pausa": 0.8,
+   "palavras": [
+    {
+     "w": "Com",
+     "t": 0.0
+    },
+    {
+     "w": "muito",
+     "t": 0.32
+    },
+    {
+     "w": "amor.",
+     "t": 0.76
+    }
+   ],
+   "audio": "cena_037.wav",
+   "nota": "tio com a boca suja de pavê"
+  },
+  {
+   "inicio": 158.76,
+   "dur": 4.74,
+   "fala": 3.36,
+   "janela": 0,
+   "texto": "Calma, gente. A vó sempre faz dois.",
+   "quem": "avo",
+   "pausa": 1.2,
+   "palavras": [
+    {
+     "w": "Calma,",
+     "t": 0.0
+    },
+    {
+     "w": "gente.",
+     "t": 0.56
+    },
+    {
+     "w": "A",
+     "t": 1.4
+    },
+    {
+     "w": "vó",
+     "t": 1.52
+    },
+    {
+     "w": "sempre",
+     "t": 1.92
+    },
+    {
+     "w": "faz",
+     "t": 2.4
+    },
+    {
+     "w": "dois.",
+     "t": 2.72
+    }
+   ],
+   "audio": "cena_038.wav",
+   "nota": "vó tira um pavê GIGANTE de trás da árvore, brilhando"
+  },
+  {
+   "inicio": 163.5,
+   "dur": 2.74,
+   "fala": 2.56,
+   "janela": 0,
+   "texto": "Vó, por que você não falou antes?",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Vó,",
+     "t": 0.0
+    },
+    {
+     "w": "por",
+     "t": 0.72
+    },
+    {
+     "w": "que",
+     "t": 0.88
+    },
+    {
+     "w": "você",
+     "t": 1.04
+    },
+    {
+     "w": "não",
+     "t": 1.253
+    },
+    {
+     "w": "falou",
+     "t": 1.44
+    },
+    {
+     "w": "antes?",
+     "t": 1.96
+    }
+   ],
+   "audio": "cena_039.wav"
+  },
+  {
+   "inicio": 166.24,
+   "dur": 5.1,
+   "fala": 4.32,
+   "janela": 0,
+   "texto": "E perder esse show? A vó adora um Natal agitado.",
+   "quem": "avo",
+   "pausa": 0.6,
+   "palavras": [
+    {
+     "w": "E",
+     "t": 0.0
+    },
+    {
+     "w": "perder",
+     "t": 0.28
+    },
+    {
+     "w": "esse",
+     "t": 0.64
+    },
+    {
+     "w": "show?",
+     "t": 0.96
+    },
+    {
+     "w": "A",
+     "t": 1.76
+    },
+    {
+     "w": "vó",
+     "t": 1.92
+    },
+    {
+     "w": "adora",
+     "t": 2.32
+    },
+    {
+     "w": "um",
+     "t": 2.68
+    },
+    {
+     "w": "Natal",
+     "t": 2.8
+    },
+    {
+     "w": "agitado.",
+     "t": 3.2
+    }
+   ],
+   "audio": "cena_040.wav"
+  },
+  {
+   "inicio": 171.34,
+   "dur": 3.3,
+   "fala": 3.12,
+   "janela": 0,
+   "texto": "E esse aí, dona Cida? É pavê ou pacumê?",
+   "quem": "tio",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "E",
+     "t": 0.0
+    },
+    {
+     "w": "esse",
+     "t": 0.16
+    },
+    {
+     "w": "aí,",
+     "t": 0.4
+    },
+    {
+     "w": "dona",
+     "t": 0.613
+    },
+    {
+     "w": "Cida?",
+     "t": 0.88
+    },
+    {
+     "w": "É",
+     "t": 1.44
+    },
+    {
+     "w": "pavê",
+     "t": 1.6
+    },
+    {
+     "w": "ou",
+     "t": 2.16
+    },
+    {
+     "w": "pacumê?",
+     "t": 2.4
+    }
+   ],
+   "audio": "cena_041.wav"
+  },
+  {
+   "inicio": 174.64,
+   "dur": 3.18,
+   "fala": 1.6,
+   "janela": 0,
+   "texto": "É PRA CUMÊ!",
+   "quem": "todos",
+   "pausa": 1.4,
+   "palavras": [
+    {
+     "w": "É",
+     "t": 0.0
+    },
+    {
+     "w": "PRA",
+     "t": 0.24
+    },
+    {
+     "w": "CUMÊ!",
+     "t": 0.56
+    }
+   ],
+   "audio": "cena_042.wav",
+   "nota": "todos comemoram; a mãe ri"
+  },
+  {
+   "inicio": 177.82,
+   "dur": 4.74,
+   "fala": 3.36,
+   "janela": 0,
+   "texto": "Ótimo. Agora quem vai lavar a louça da ceia?",
+   "quem": "mae",
+   "pausa": 1.2,
+   "palavras": [
+    {
+     "w": "Ótimo.",
+     "t": 0.0
+    },
+    {
+     "w": "Agora",
+     "t": 0.96
+    },
+    {
+     "w": "quem",
+     "t": 1.48
+    },
+    {
+     "w": "vai",
+     "t": 1.707
+    },
+    {
+     "w": "lavar",
+     "t": 1.84
+    },
+    {
+     "w": "a",
+     "t": 2.16
+    },
+    {
+     "w": "louça",
+     "t": 2.24
+    },
+    {
+     "w": "da",
+     "t": 2.56
+    },
+    {
+     "w": "ceia?",
+     "t": 2.72
+    }
+   ],
+   "audio": "cena_043.wav",
+   "nota": "todo mundo aponta pro Davi"
+  },
+  {
+   "inicio": 182.56,
+   "dur": 4.02,
+   "fala": 2.24,
+   "janela": 0,
+   "texto": "Isso não tem como dar errado.",
+   "quem": "davi",
+   "pausa": 1.6,
+   "palavras": [
+    {
+     "w": "Isso",
+     "t": 0.0
+    },
+    {
+     "w": "não",
+     "t": 0.48
+    },
+    {
+     "w": "tem",
+     "t": 0.8
+    },
+    {
+     "w": "como",
+     "t": 1.16
+    },
+    {
+     "w": "dar",
+     "t": 1.36
+    },
+    {
+     "w": "errado.",
+     "t": 1.52
+    }
+   ],
+   "audio": "cena_044.wav",
+   "nota": "Davi diante da pilha de pratos; o chinelo vem na câmera e volta pro começo"
+  }
+ ]
+}

@@ -2,45 +2,212 @@
   "nome": "Lá em Casa EP01 - A Mãe Admin",
   "resolucao": "1920x1080",
   "cenas": [
-    {"quem": "davi", "texto": "Pronto. Último nível. Só preciso de cinco minutos de silêncio.", "nota": "sala, Davi no sofá jogando"},
-    {"quem": "mae", "texto": "DAVI! JÁ LAVOU A LOUÇA?", "nota": "mãe fora de quadro"},
-    {"quem": "davi", "texto": "Quatro minutos.", "pausa": 2.2, "nota": "chinelo em câmera lenta acerta o controle, GAME OVER"},
-    {"quem": "davi", "texto": "Zero minutos.", "pausa": 0.6},
-    {"quem": "narrador", "texto": "Lá em casa!", "pausa": 2.2, "nota": "vinheta: família corre pro sofá, Tio Nando já sentado comendo pavê"},
-    {"quem": "davi", "texto": "Meu servidor tá bombando. Mil jogadores. E eu sou o dono.", "nota": "quarto, tela do jogo"},
-    {"quem": "mae", "texto": "Que barulho é esse? Isso aí é o tal do jogo?"},
-    {"quem": "davi", "texto": "Mãe, é o MEU servidor. Aqui quem manda sou eu."},
-    {"quem": "mae", "texto": "Ah, é? Então me deixa ver como funciona."},
-    {"quem": "davi", "texto": "Tá. Vou te dar admin. Só por um segundo. Isso não tem como dar errado.", "pausa": 1.6, "nota": "coroa voa pra mãe, olhos brilham"},
-    {"quem": "mae", "texto": "Hummm. Interessante.", "pausa": 0.6},
-    {"quem": "pai", "texto": "O Nando vem hoje. Vou fazer o churrasco perfeito. Calma que eu resolvo.", "pausa": 1.6, "nota": "cozinha/quintal, fumaça preta"},
-    {"quem": "mae", "texto": "Regra número um: o servidor fecha às dez da noite.", "nota": "aviso NOVAS REGRAS"},
-    {"quem": "davi", "texto": "MÃE! Tem gente do Japão jogando!"},
-    {"quem": "mae", "texto": "Então no Japão fecha às dez também.", "pausa": 0.5},
-    {"quem": "mae", "texto": "Regra dois: quem xingar no chat vai lavar a louça. A louça daqui de casa.", "pausa": 1.4, "nota": "fila de jogadores lavando pratos na cozinha"},
-    {"quem": "davi", "texto": "Mãe, isso nem é possível!"},
-    {"quem": "mae", "texto": "No meu servidor é.", "pausa": 0.4},
-    {"quem": "mae", "texto": "Regra três: todo mundo de casaco. Tá frio.", "pausa": 1.4, "nota": "jogadores de casaco no deserto, suando"},
-    {"quem": "tio", "texto": "Cheguei! Ô Jorge, isso aí é pavê ou pacumê?", "nota": "campainha, tio entra no quintal"},
-    {"quem": "pai", "texto": "É churrasco, Nando."},
-    {"quem": "tio", "texto": "Então é pra cumê!", "pausa": 2.0, "nota": "silêncio, grilo"},
-    {"quem": "pai", "texto": "Calma que eu resolvo.", "pausa": 1.2, "nota": "picanha pega fogo"},
-    {"quem": "davi", "texto": "VÓ! A mãe tomou o meu servidor!", "nota": "Davi corre até a vó na sala"},
-    {"quem": "avo", "texto": "Ô, meu anjo. Deixa que a vó resolve."},
-    {"quem": "avo", "texto": "Como é que manda mensagem pra todo mundo?", "nota": "vó no computador, óculos"},
-    {"quem": "davi", "texto": "Aperta ali, vó.", "pausa": 0.4},
-    {"quem": "avo", "texto": "BOM DIA, grupo! Bom dia, bom dia! Deus abençoe a todos!", "pausa": 1.0, "nota": "BOM DIA gigante + áudio de 4 min"},
-    {"quem": "davi", "texto": "Vó. Você travou o servidor.", "pausa": 1.0, "nota": "tudo congela, até a fumaça"},
-    {"quem": "mae", "texto": "Quem travou o MEU servidor?!"},
-    {"quem": "avo", "texto": "Fui eu. E deixa o menino jogar.", "pausa": 0.6, "nota": "confronto, barras de vida"},
-    {"quem": "mae", "texto": "Mãe, ele tem lição pra fazer!"},
-    {"quem": "avo", "texto": "Deixa o menino!", "pausa": 1.4, "nota": "K.O., coroa volta pro Davi"},
-    {"quem": "davi", "texto": "EU VOLTEI! Servidor aberto vinte e quatro horas!", "pausa": 1.0, "nota": "jogadores comemoram e saem todos"},
-    {"quem": "davi", "texto": "Ué. Cadê todo mundo?", "pausa": 2.2, "nota": "tela: 1.000 jogadores foram comer churrasco na casa do Seu Jorge"},
-    {"quem": "pai", "texto": "Eu falei que resolvia.", "nota": "quintal lotado"},
-    {"quem": "tio", "texto": "Jorge. Isso aqui é pavê ou pacumê?"},
-    {"quem": "todos", "texto": "É PRA CUMÊ!", "pausa": 1.4, "nota": "todos riem, tio chora de emoção"},
-    {"quem": "mae", "texto": "Ótimo. Agora quem vai lavar essa louça?", "pausa": 1.2, "nota": "jogadores somem num poof, sobra Davi com pratos"},
-    {"quem": "davi", "texto": "Isso não tem como dar errado.", "pausa": 1.6, "nota": "chinelo vem na câmera, corta para o começo"}
+    {
+      "quem": "davi",
+      "texto": "Pronto. Último nível. Só preciso de cinco minutos de silêncio.",
+      "nota": "sala, Davi no sofá jogando"
+    },
+    {
+      "quem": "mae",
+      "texto": "DAVI! JÁ LAVOU A LOUÇA?",
+      "nota": "mãe fora de quadro"
+    },
+    {
+      "quem": "davi",
+      "texto": "Quatro minutos.",
+      "pausa": 2.2,
+      "nota": "chinelo em câmera lenta acerta o controle, GAME OVER"
+    },
+    {
+      "quem": "davi",
+      "texto": "Zero minutos.",
+      "pausa": 0.6
+    },
+    {
+      "quem": "narrador",
+      "texto": "Lá em casa! Episódio um: a mãe admin!",
+      "pausa": 1.4,
+      "nota": "vinheta: família corre pro sofá, Tio Nando já sentado comendo pavê"
+    },
+    {
+      "quem": "davi",
+      "texto": "Meu servidor tá bombando. Mil jogadores. E eu sou o dono.",
+      "nota": "quarto, tela do jogo"
+    },
+    {
+      "quem": "mae",
+      "texto": "Que barulho é esse? Isso aí é o tal do jogo?"
+    },
+    {
+      "quem": "davi",
+      "texto": "Mãe, é o MEU servidor. Aqui quem manda sou eu."
+    },
+    {
+      "quem": "mae",
+      "texto": "Ah, é? Então me deixa ver como funciona."
+    },
+    {
+      "quem": "davi",
+      "texto": "Tá. Vou te dar admin. Só por um segundo. Isso não tem como dar errado.",
+      "pausa": 1.6,
+      "nota": "coroa voa pra mãe, olhos brilham"
+    },
+    {
+      "quem": "mae",
+      "texto": "Hummm. Interessante.",
+      "pausa": 0.6
+    },
+    {
+      "quem": "pai",
+      "texto": "O Nando vem hoje. Vou fazer o churrasco perfeito. Calma que eu resolvo.",
+      "pausa": 1.6,
+      "nota": "cozinha/quintal, fumaça preta"
+    },
+    {
+      "quem": "mae",
+      "texto": "Regra número um: o servidor fecha às dez da noite.",
+      "nota": "aviso NOVAS REGRAS"
+    },
+    {
+      "quem": "davi",
+      "texto": "MÃE! Tem gente do Japão jogando!"
+    },
+    {
+      "quem": "mae",
+      "texto": "Então no Japão fecha às dez também.",
+      "pausa": 0.5
+    },
+    {
+      "quem": "mae",
+      "texto": "Regra dois: quem xingar no chat vai lavar a louça. A louça daqui de casa.",
+      "pausa": 1.4,
+      "nota": "fila de jogadores lavando pratos na cozinha"
+    },
+    {
+      "quem": "davi",
+      "texto": "Mãe, isso nem é possível!"
+    },
+    {
+      "quem": "mae",
+      "texto": "No meu servidor é.",
+      "pausa": 0.4
+    },
+    {
+      "quem": "mae",
+      "texto": "Regra três: todo mundo de casaco. Tá frio.",
+      "pausa": 1.4,
+      "nota": "jogadores de casaco no deserto, suando"
+    },
+    {
+      "quem": "tio",
+      "texto": "Cheguei! Ô Jorge, isso aí é pavê ou pacumê?",
+      "nota": "campainha, tio entra no quintal"
+    },
+    {
+      "quem": "pai",
+      "texto": "É churrasco, Nando."
+    },
+    {
+      "quem": "tio",
+      "texto": "Então é pra cumê!",
+      "pausa": 3.2,
+      "nota": "silêncio, grilo; a picanha pega fogo"
+    },
+    {
+      "quem": "pai",
+      "texto": "Calma que eu resolvo.",
+      "pausa": 1.2,
+      "nota": "pai em pânico na frente do fogo"
+    },
+    {
+      "quem": "davi",
+      "texto": "VÓ! A mãe tomou o meu servidor!",
+      "nota": "Davi corre até a vó na sala"
+    },
+    {
+      "quem": "avo",
+      "texto": "Ô, meu anjo. Deixa que a vó resolve."
+    },
+    {
+      "quem": "avo",
+      "texto": "Como é que manda mensagem pra todo mundo?",
+      "nota": "vó no computador, óculos"
+    },
+    {
+      "quem": "davi",
+      "texto": "Aperta ali, vó.",
+      "pausa": 0.4
+    },
+    {
+      "quem": "avo",
+      "texto": "BOM DIA, grupo! Bom dia, bom dia! Deus abençoe a todos!",
+      "pausa": 1.0,
+      "nota": "BOM DIA gigante + áudio de 4 min"
+    },
+    {
+      "quem": "davi",
+      "texto": "Vó. Você travou o servidor.",
+      "pausa": 1.0,
+      "nota": "tudo congela, até a fumaça"
+    },
+    {
+      "quem": "mae",
+      "texto": "Quem travou o MEU servidor?!"
+    },
+    {
+      "quem": "avo",
+      "texto": "Fui eu. E deixa o menino jogar.",
+      "pausa": 0.6,
+      "nota": "confronto, barras de vida"
+    },
+    {
+      "quem": "mae",
+      "texto": "Mãe, ele tem lição pra fazer!"
+    },
+    {
+      "quem": "avo",
+      "texto": "Deixa o menino!",
+      "pausa": 1.4,
+      "nota": "K.O., coroa volta pro Davi"
+    },
+    {
+      "quem": "davi",
+      "texto": "EU VOLTEI! Servidor aberto vinte e quatro horas!",
+      "pausa": 1.0,
+      "nota": "jogadores comemoram e saem todos"
+    },
+    {
+      "quem": "davi",
+      "texto": "Ué. Cadê todo mundo?",
+      "pausa": 2.2,
+      "nota": "tela: 1.000 jogadores foram comer churrasco na casa do Seu Jorge"
+    },
+    {
+      "quem": "pai",
+      "texto": "Eu falei que resolvia.",
+      "nota": "quintal lotado"
+    },
+    {
+      "quem": "tio",
+      "texto": "Jorge. Isso aqui é pavê ou pacumê?"
+    },
+    {
+      "quem": "todos",
+      "texto": "É PRA CUMÊ!",
+      "pausa": 1.4,
+      "nota": "todos riem, tio chora de emoção"
+    },
+    {
+      "quem": "mae",
+      "texto": "Ótimo. Agora quem vai lavar essa louça?",
+      "pausa": 1.2,
+      "nota": "jogadores somem num poof, sobra Davi com pratos"
+    },
+    {
+      "quem": "davi",
+      "texto": "Isso não tem como dar errado.",
+      "pausa": 1.6,
+      "nota": "chinelo vem na câmera, corta para o começo"
+    }
   ]
 }

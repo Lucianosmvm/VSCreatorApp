@@ -24,6 +24,7 @@ Saída: remotion/public/sfx/*.wav (44,1 kHz, mono, 16 bits)
   grilo     cri-cri de grilo (piada sem graça)
   campainha dim-dom de porta
   fogo      chama acendendo (fwoosh + crepitar)
+  alarme    alarme de incêndio (bip-bip agudo)
 """
 
 import os
@@ -272,6 +273,17 @@ def fogo():
     return corpo + estalos
 
 
+def alarme():
+    """bip-bip de alarme de incêndio (6 bipes)"""
+    total = np.zeros(int(TAXA * 1.9))
+    for k in range(6):
+        xx = t(0.16)
+        c = np.sign(np.sin(2 * np.pi * 3100 * xx)) * 0.6 * np.clip(xx / 0.005, 0, 1)
+        i = int(k * 0.3 * TAXA)
+        total[i:i + len(c)] += c
+    return total
+
+
 if __name__ == "__main__":
     salvar("tecla", tecla(), 0.55)
     salvar("pop", pop(), 0.7)
@@ -291,3 +303,4 @@ if __name__ == "__main__":
     salvar("grilo", grilo(), 0.45)
     salvar("campainha", campainha(), 0.55)
     salvar("fogo", fogo(), 0.7)
+    salvar("alarme", alarme(), 0.4)

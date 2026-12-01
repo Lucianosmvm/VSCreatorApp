@@ -1,0 +1,391 @@
+{
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "elModel": "eleven_v4",
+ "elVelocidade": "0.92",
+ "elModo": "faixa",
+ "fps": "30",
+ "resolution": "1920x1080",
+ "transition": "0",
+ "globalPos": 80,
+ "globalStyle": "outline",
+ "frameCount": "45",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "vidOn": false,
+ "appVersao": 2,
+ "nome": "Lá em Casa EP02 - Natal na casa da Vó",
+ "frames": [
+  {
+   "id": "fmx4j3xoo-0",
+   "prompt": "",
+   "text": "Este ano a ceia é aqui em casa! E a vó fez o pavê!",
+   "narration": "",
+   "quem": "avo",
+   "pausa": 0.6,
+   "nota": "sala da vó, árvore de Natal; vó entra com a travessa de pavê brilhando"
+  },
+  {
+   "id": "fmx4j3xoo-1",
+   "prompt": "",
+   "text": "Um pavê só? Pra família inteira?",
+   "narration": "",
+   "quem": "davi"
+  },
+  {
+   "id": "fmx4j3xoo-2",
+   "prompt": "",
+   "text": "Então eu vou comer esse pavê inteiro. Isso não tem como dar errado.",
+   "narration": "",
+   "quem": "davi",
+   "nota": "Davi encara o pavê, olhos brilhando"
+  },
+  {
+   "id": "fmx4j3xoo-3",
+   "prompt": "",
+   "text": "Ninguém toca nesse pavê antes da meia-noite. Eu não vou falar duas vezes.",
+   "narration": "",
+   "quem": "mae",
+   "pausa": 1.2,
+   "nota": "mãe guarda o pavê na geladeira e põe um cadeado"
+  },
+  {
+   "id": "fmx4j3xoo-4",
+   "prompt": "",
+   "text": "Lá em casa! Episódio dois: Natal na casa da vó!",
+   "narration": "",
+   "quem": "narrador",
+   "pausa": 1.4,
+   "nota": "vinheta"
+  },
+  {
+   "id": "fmx4j3xoo-5",
+   "prompt": "",
+   "text": "Ceia sem churrasco não é ceia. Calma que eu resolvo.",
+   "narration": "",
+   "quem": "pai",
+   "pausa": 1.8,
+   "nota": "quintal, churrasqueira de gorro de Natal; fumaça e o alarme de incêndio da casa toca"
+  },
+  {
+   "id": "fmx4j3xoo-6",
+   "prompt": "",
+   "text": "Jorge! Meu alarme de incêndio nunca tinha tocado!",
+   "narration": "",
+   "quem": "avo"
+  },
+  {
+   "id": "fmx4j3xoo-7",
+   "prompt": "",
+   "text": "Ele tava esperando a minha picanha.",
+   "narration": "",
+   "quem": "pai",
+   "pausa": 0.6
+  },
+  {
+   "id": "fmx4j3xoo-8",
+   "prompt": "",
+   "text": "HO HO HO! Quem quer presente?",
+   "narration": "",
+   "quem": "tio",
+   "nota": "campainha; Tio Nando entra de Papai Noel"
+  },
+  {
+   "id": "fmx4j3xoo-9",
+   "prompt": "",
+   "text": "Tio, por que você tá vestido de Papai Noel?",
+   "narration": "",
+   "quem": "davi"
+  },
+  {
+   "id": "fmx4j3xoo-10",
+   "prompt": "",
+   "text": "Porque o Papai Noel entra na casa dos outros e já vai comendo tudo.",
+   "narration": "",
+   "quem": "tio",
+   "pausa": 2.0,
+   "nota": "silêncio, grilo; a vó dá risadinha de pena"
+  },
+  {
+   "id": "fmx4j3xoo-11",
+   "prompt": "",
+   "text": "Hora do amigo secreto! Cada um pega um papelzinho.",
+   "narration": "",
+   "quem": "mae",
+   "nota": "todos na mesa da ceia"
+  },
+  {
+   "id": "fmx4j3xoo-12",
+   "prompt": "",
+   "text": "Eu tirei o Nando. Nando, um livro de piadas novas. Pelo amor de Deus, lê.",
+   "narration": "",
+   "quem": "pai",
+   "pausa": 0.6,
+   "nota": "pai entrega o livro; tio abraça o livro"
+  },
+  {
+   "id": "fmx4j3xoo-13",
+   "prompt": "",
+   "text": "Eu tirei a Rosa! Uma meia de lã que a vó mesma fez.",
+   "narration": "",
+   "quem": "avo",
+   "nota": "meia de lã gigante"
+  },
+  {
+   "id": "fmx4j3xoo-14",
+   "prompt": "",
+   "text": "Mãe, tá fazendo trinta graus.",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmx4j3xoo-15",
+   "prompt": "",
+   "text": "Natal é Natal, minha filha.",
+   "narration": "",
+   "quem": "avo",
+   "pausa": 0.4
+  },
+  {
+   "id": "fmx4j3xoo-16",
+   "prompt": "",
+   "text": "Eu tirei o Davi. E o meu presente é... um pano de prato novo.",
+   "narration": "",
+   "quem": "mae",
+   "pausa": 0.6,
+   "nota": "pano de prato com laço"
+  },
+  {
+   "id": "fmx4j3xoo-17",
+   "prompt": "",
+   "text": "Mãe, isso é um presente ou uma ameaça?",
+   "narration": "",
+   "quem": "davi",
+   "pausa": 0.6
+  },
+  {
+   "id": "fmx4j3xoo-18",
+   "prompt": "",
+   "text": "Eu tirei... a minha mãe.",
+   "narration": "",
+   "quem": "davi",
+   "pausa": 0.8,
+   "nota": "papel: MÃE"
+  },
+  {
+   "id": "fmx4j3xoo-19",
+   "prompt": "",
+   "text": "E eu tenho dois reais e um chiclete.",
+   "narration": "",
+   "quem": "davi",
+   "pausa": 0.6,
+   "nota": "Davi abre a mão: moeda e chiclete"
+  },
+  {
+   "id": "fmx4j3xoo-20",
+   "prompt": "",
+   "text": "Já sei! Eu dou o pavê de presente pra ela. Ela fica feliz, e eu como a metade.",
+   "narration": "",
+   "quem": "davi",
+   "nota": "lâmpada acende sobre a cabeça"
+  },
+  {
+   "id": "fmx4j3xoo-21",
+   "prompt": "",
+   "text": "Esse menino é um gênio. Deixa o menino!",
+   "narration": "",
+   "quem": "avo"
+  },
+  {
+   "id": "fmx4j3xoo-22",
+   "prompt": "",
+   "text": "Missão pavê. Começando agora.",
+   "narration": "",
+   "quem": "davi",
+   "pausa": 1.2,
+   "nota": "Davi de óculos escuros, se esgueirando até a cozinha"
+  },
+  {
+   "id": "fmx4j3xoo-23",
+   "prompt": "",
+   "text": "A senha do cadeado é o aniversário da mãe. E eu não sei o aniversário da mãe.",
+   "narration": "",
+   "quem": "davi",
+   "pausa": 0.6
+  },
+  {
+   "id": "fmx4j3xoo-24",
+   "prompt": "",
+   "text": "Vinte e cinco de março, meu anjo.",
+   "narration": "",
+   "quem": "avo",
+   "nota": "vó aparece atrás dele sussurrando"
+  },
+  {
+   "id": "fmx4j3xoo-25",
+   "prompt": "",
+   "text": "Abriu!",
+   "narration": "",
+   "quem": "davi",
+   "pausa": 1.4,
+   "nota": "geladeira aberta: a travessa está pela metade e o Tio Nando está no chão da cozinha com uma colher"
+  },
+  {
+   "id": "fmx4j3xoo-26",
+   "prompt": "",
+   "text": "Eu só tava conferindo se era pavê ou pacumê.",
+   "narration": "",
+   "quem": "tio"
+  },
+  {
+   "id": "fmx4j3xoo-27",
+   "prompt": "",
+   "text": "TIO! Era o presente da minha mãe!",
+   "narration": "",
+   "quem": "davi"
+  },
+  {
+   "id": "fmx4j3xoo-28",
+   "prompt": "",
+   "text": "Então corre, que a outra metade é minha!",
+   "narration": "",
+   "quem": "tio",
+   "pausa": 2.4,
+   "nota": "perseguição pela casa com a travessa; a árvore de Natal cai"
+  },
+  {
+   "id": "fmx4j3xoo-29",
+   "prompt": "",
+   "text": "QUEM DERRUBOU A ÁRVORE?",
+   "narration": "",
+   "quem": "mae",
+   "pausa": 0.6,
+   "nota": "mãe com o chinelo dourado"
+  },
+  {
+   "id": "fmx4j3xoo-30",
+   "prompt": "",
+   "text": "Foi ele!",
+   "narration": "",
+   "quem": "davi",
+   "nota": "Davi e o tio apontam um pro outro"
+  },
+  {
+   "id": "fmx4j3xoo-31",
+   "prompt": "",
+   "text": "Foi o Papai Noel!",
+   "narration": "",
+   "quem": "tio"
+  },
+  {
+   "id": "fmx4j3xoo-32",
+   "prompt": "",
+   "text": "Calma que eu resolvo!",
+   "narration": "",
+   "quem": "pai",
+   "pausa": 1.2,
+   "nota": "pai levanta a árvore e fica enrolado no pisca-pisca"
+  },
+  {
+   "id": "fmx4j3xoo-33",
+   "prompt": "",
+   "text": "Ficou lindo, Jorge. Agora você é a árvore.",
+   "narration": "",
+   "quem": "avo",
+   "pausa": 0.6
+  },
+  {
+   "id": "fmx4j3xoo-34",
+   "prompt": "",
+   "text": "Meia-noite! Feliz Natal, minha família!",
+   "narration": "",
+   "quem": "avo",
+   "pausa": 0.6,
+   "nota": "relógio bate 12; todos na mesa"
+  },
+  {
+   "id": "fmx4j3xoo-35",
+   "prompt": "",
+   "text": "Feliz Natal! Agora sim. Cadê o pavê?",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmx4j3xoo-36",
+   "prompt": "",
+   "text": "Mãe, o seu presente de amigo secreto é... uma travessa vazia.",
+   "narration": "",
+   "quem": "davi",
+   "pausa": 1.0,
+   "nota": "Davi entrega a travessa vazia com laço"
+  },
+  {
+   "id": "fmx4j3xoo-37",
+   "prompt": "",
+   "text": "Com muito amor.",
+   "narration": "",
+   "quem": "tio",
+   "pausa": 0.8,
+   "nota": "tio com a boca suja de pavê"
+  },
+  {
+   "id": "fmx4j3xoo-38",
+   "prompt": "",
+   "text": "Calma, gente. A vó sempre faz dois.",
+   "narration": "",
+   "quem": "avo",
+   "pausa": 1.2,
+   "nota": "vó tira um pavê GIGANTE de trás da árvore, brilhando"
+  },
+  {
+   "id": "fmx4j3xoo-39",
+   "prompt": "",
+   "text": "Vó, por que você não falou antes?",
+   "narration": "",
+   "quem": "davi"
+  },
+  {
+   "id": "fmx4j3xoo-40",
+   "prompt": "",
+   "text": "E perder esse show? A vó adora um Natal agitado.",
+   "narration": "",
+   "quem": "avo",
+   "pausa": 0.6
+  },
+  {
+   "id": "fmx4j3xoo-41",
+   "prompt": "",
+   "text": "E esse aí, dona Cida? É pavê ou pacumê?",
+   "narration": "",
+   "quem": "tio"
+  },
+  {
+   "id": "fmx4j3xoo-42",
+   "prompt": "",
+   "text": "É PRA CUMÊ!",
+   "narration": "",
+   "quem": "todos",
+   "pausa": 1.4,
+   "nota": "todos comemoram; a mãe ri"
+  },
+  {
+   "id": "fmx4j3xoo-43",
+   "prompt": "",
+   "text": "Ótimo. Agora quem vai lavar a louça da ceia?",
+   "narration": "",
+   "quem": "mae",
+   "pausa": 1.2,
+   "nota": "todo mundo aponta pro Davi"
+  },
+  {
+   "id": "fmx4j3xoo-44",
+   "prompt": "",
+   "text": "Isso não tem como dar errado.",
+   "narration": "",
+   "quem": "davi",
+   "pausa": 1.6,
+   "nota": "Davi diante da pilha de pratos; o chinelo vem na câmera e volta pro começo"
+  }
+ ],
+ "salvoEm": "2026-12-01T10:03:08.000Z"
+}

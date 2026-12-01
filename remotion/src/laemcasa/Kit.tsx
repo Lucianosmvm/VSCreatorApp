@@ -1,5 +1,6 @@
 import React, { createContext, useContext } from "react";
 import { Caixa, C3, Boneco3D, type Expr } from "../imaginaso/Bloco3D";
+import { AbsoluteFill, Sequence } from "remotion";
 import { COR, mola, useT } from "../imaginaso/Bloco";
 import type { Fala } from "../imaginaso/Camada2D";
 
@@ -13,6 +14,7 @@ export type Ator = {
   bracoE?: [number, number]; bracoD?: [number, number]; pernaE?: number; pernaD?: number; cabeca?: [number, number];
   segura?: React.ReactNode; seguraE?: React.ReactNode; coroa?: boolean; olhosBrilho?: number; gelo?: boolean;
   casaco?: boolean; avental?: boolean; boca?: number; pele?: string; rot?: V3;
+  extra?: Record<string, unknown>; // props extras do Boneco3D (noel, gorro, disfarce, oculos...)
 };
 
 const TIPO: Record<Pessoa, { tipo: "mae" | "filho" | "pai" | "avo"; extra: Record<string, unknown> }> = {
@@ -43,7 +45,7 @@ export const Atores: React.FC<{ atores: Ator[]; t: number; falando: (q: string) 
         <group key={a.quem} position={a.pos} rotation={a.rot ?? [0, 0, 0]}>
           <Boneco3D tipo={base.tipo} {...base.extra} rotY={a.rotY ?? 0} esc={a.esc ?? (fig ? 0.72 : 1)} expr={a.expr ?? "feliz"}
             bracoE={a.bracoE} bracoD={a.bracoD} pernaE={a.pernaE} pernaD={a.pernaD} cabeca={a.cabeca} segura={a.segura} seguraE={a.seguraE}
-            coroa={a.coroa} olhosBrilho={a.olhosBrilho} gelo={a.gelo} pele={a.pele} boca={boca}
+            coroa={a.coroa} olhosBrilho={a.olhosBrilho} gelo={a.gelo} pele={a.pele} boca={boca} {...(a.extra ?? {})}
             {...(a.casaco !== undefined ? { casaco: a.casaco } : {})} {...(a.avental !== undefined ? { avental: a.avental } : {})} />
         </group>
       );
@@ -254,3 +256,48 @@ export const Selo: React.FC = () => (
 
 export const cartao: React.CSSProperties = { background: "#ffffff", border: `8px solid ${COR.linha}`, borderRadius: 30, boxShadow: "0 12px 0 rgba(0,0,0,.25)",
   fontFamily: "Poppins", fontWeight: 900, color: COR.linha };
+
+/** Geladeira (frente +z) com porta que abre (`abre` 0..1, dobradiça à esquerda) e cadeado opcional. */
+export const Geladeira3D: React.FC<{ pos: V3; rotY?: number; abre?: number; cadeado?: boolean; children?: React.ReactNode }> = ({ pos, rotY = 0, abre = 0, cadeado = false, children }) => (
+  <group position={pos} rotation={[0, rotY, 0]}>
+    <Caixa p={[0, 1.9, -0.05]} s={[2.0, 3.8, 1.5]} cor="#e9eef2" contorno={0.06} />
+    <Caixa p={[0, 1.9, 0.62]} s={[1.8, 3.6, 0.1]} cor="#fdfdfd" contorno={0} />
+    {[1.0, 2.0].map((y) => <Caixa key={y} p={[0, y, 0.1]} s={[1.75, 0.06, 1.2]} cor="#cfe3ef" contorno={0.015} />)}
+    {children}
+    <group position={[-1.0, 0, 0.72]} rotation={[0, -abre * 1.9, 0]}>
+      <Caixa p={[1.0, 1.9, 0]} s={[2.0, 3.8, 0.16]} cor="#dfe7ee" contorno={0.05} />
+      <Caixa p={[1.75, 2.3, 0.14]} s={[0.12, 1.0, 0.12]} cor="#9aa5b1" contorno={0.03} />
+      <Caixa p={[0.6, 2.9, 0.1]} s={[0.4, 0.3, 0.03]} cor="#ff5fa2" contorno={0.015} />
+      <Caixa p={[1.2, 3.0, 0.1]} s={[0.3, 0.3, 0.03]} cor="#ffd23f" contorno={0.015} />
+      {cadeado && (
+        <group position={[1.75, 1.8, 0.25]} scale={0.32}>
+          <Caixa s={[1.6, 1.3, 0.6]} cor={C3.amarelo} contorno={0.07} brilho="#ffb000" forca={0.2} />
+          {[-1, 1].map((l) => <Caixa key={l} p={[l * 0.5, 1.0, 0]} s={[0.2, 0.75, 0.25]} cor="#9aa5b1" contorno={0.04} />)}
+          <Caixa p={[0, 1.42, 0]} s={[1.2, 0.2, 0.25]} cor="#9aa5b1" contorno={0.04} />
+        </group>
+      )}
+    </group>
+  </group>
+);
+
+/** Corte vertical (Shorts 1080x1920) de um episódio: cola os trechos [início, fim] (s) com o modo Vertical ligado. */
+const quadrosDe = (tr: [number, number][]) => tr.map(([a, b]) => [Math.round(a * 30), Math.round(b * 30)] as const);
+export const duracaoCorte = (tr: [number, number][]) => quadrosDe(tr).reduce((s, [a, b]) => s + b - a, 0);
+export const CorteVertical: React.FC<{ trechos: [number, number][]; Ep: React.FC }> = ({ trechos, Ep }) => {
+  let acc = 0;
+  return (
+    <Vertical.Provider value>
+      <AbsoluteFill style={{ background: "#2a1f3d" }}>
+        {quadrosDe(trechos).map(([a, b], i) => {
+          const de = acc;
+          acc += b - a;
+          return (
+            <Sequence key={i} from={de} durationInFrames={b - a}>
+              <Sequence from={-a}><Ep /></Sequence>
+            </Sequence>
+          );
+        })}
+      </AbsoluteFill>
+    </Vertical.Provider>
+  );
+};

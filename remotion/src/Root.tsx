@@ -20,6 +20,8 @@ import { ImaginaSoPapaiNoel3D, NOEL_DUR } from "./imaginaso/PapaiNoel3D";
 import { ImaginaSoAmigoSecreto3D, AMIGO_DUR } from "./imaginaso/AmigoSecreto3D";
 import { ImaginaSoPresente3D, PRESENTE_DUR } from "./imaginaso/PresenteMagico3D";
 import { LaEmCasaEp01, EP01_DUR, EP01_SHORTS, LaEmCasaEp01Short, curtoDur } from "./laemcasa/Ep01MaeAdmin";
+import { LaEmCasaEp02, EP02_DUR, EP02_SHORTS, LaEmCasaEp02Short } from "./laemcasa/Ep02NatalVo";
+import { duracaoCorte } from "./laemcasa/Kit";
 import { ImaginaSoNatal3D, NATAL_3D_DUR } from "./imaginaso/Natal3D";
 import { ImaginaSoDinos3D, DINOS_3D_DUR } from "./imaginaso/Dinos3D";
 import { ImaginaSoProfessora3D, PROFESSORA_DUR } from "./imaginaso/MaeProfessora3D";
@@ -81,6 +83,12 @@ export const Root: React.FC = () => (
     durationInFrames={Math.round(NATAL_3D_DUR * 30)} />
   <Composition id="la-em-casa-ep01" component={LaEmCasaEp01} width={1920} height={1080} fps={30}
     durationInFrames={Math.round(EP01_DUR * 30)} />
+  <Composition id="la-em-casa-ep02" component={LaEmCasaEp02} width={1920} height={1080} fps={30}
+    durationInFrames={Math.round(EP02_DUR * 30)} />
+  {EP02_SHORTS.map((c) => (
+    <Composition key={c.id} id={c.id} component={LaEmCasaEp02Short} width={1080} height={1920} fps={30}
+      durationInFrames={duracaoCorte(c.trechos)} defaultProps={{ trechos: c.trechos }} />
+  ))}
   {EP01_SHORTS.map((c) => (
     <Composition key={c.id} id={c.id} component={LaEmCasaEp01Short} width={1080} height={1920} fps={30}
       durationInFrames={curtoDur(c.trechos)} defaultProps={{ trechos: c.trechos }} />

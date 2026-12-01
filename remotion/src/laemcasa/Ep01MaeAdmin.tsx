@@ -22,9 +22,9 @@ const QUEM = C.map((c) => c.quem);
 
 const IMPACTO = FIM(2) + 1.7;           // chinelo acerta o controle
 const COROA_VAI = FIM(9) + 0.1;         // coroa voa do Davi para a mãe
-const FUMACA = FIM(11) + 0.1;
+const FUMACA = W(11, "Calma") - 0.5;     // a fumaça sobe e ENTÃO ele diz "calma que eu resolvo"
 const GRILO = FIM(21) + 0.15;
-const FOGO = FIM(22) - 0.2;
+const FOGO = GRILO + 1.5;                  // a picanha pega fogo no silêncio, antes do "calma que eu resolvo"
 const BOMDIA = S[27];
 const KO = W(32, "menino!") + 0.1;
 const SAEM = FIM(33) + 0.1;
@@ -274,10 +274,10 @@ const estado = (t: number): Estado => {
     const entra = prog(t, S[19] - 0.1, S[19] + 1.8);
     const tioPos = lerp3([0, 0, -6.6], TIO_Q, entra);
     const silencio = t >= GRILO && k === 21;
-    const fogo = k === 22 && t >= FOGO;
+    const fogo = (k === 21 || k === 22) && t >= FOGO;
     const camK: Plano = k === 19 ? lerpPlano({ pos: [0, 4.2, 4.0], alvo: [0, 2.2, -5.0], fov: 46 }, camQuintal, prog(t, S[19] + 1.2, S[20]))
       : k === 20 ? close(PAI_Q, -0.4, 4.6, 3.4) : k === 21 && !silencio ? close(TIO_Q, 0.4, 4.6, 3.4)
-      : k === 21 ? lerpPlano(camQuintal, { pos: [0.6, 3.6, 6.4], alvo: [0.5, 2.2, -1.6], fov: 46 }, prog(t, GRILO, S[22]))
+      : k === 21 && !fogo ? lerpPlano(camQuintal, { pos: [0.6, 3.6, 6.4], alvo: [0.5, 2.2, -1.6], fov: 46 }, prog(t, GRILO, S[22]))
       : fogo ? { pos: [2.8, 4.8, 7.0], alvo: [2.6, 2.4, -2.6], fov: 48 } : close(PAI_Q, -0.3, 4.6, 3.4);
     return {
       local: "quintal", cam: camK,
@@ -602,8 +602,8 @@ const Escuro: React.FC = () => {
 const BANNERS: Banner[] = [
   { t0: IMPACTO, t1: S[4], txt: "💀 GAME OVER", y: 70, tam: 120, cor: COR.vermelho },
   { t0: W(14, "dez") + 0.2, t1: S[15], txt: "🔒 22:00 — FECHADO (ATÉ NO JAPÃO)", y: 760, tam: 64, cor: "#ffffff" },
-  { t0: GRILO, t1: S[22], txt: "🦗 cri... cri...", y: 120, tam: 90, cor: "#ffffff" },
-  { t0: FOGO + 0.1, t1: S[23], txt: "🔥 RESOLVIDO?", y: 90, tam: 96 },
+  { t0: GRILO, t1: FOGO, txt: "🦗 cri... cri...", y: 120, tam: 90, cor: "#ffffff" },
+  { t0: FIM(22) + 0.1, t1: S[23], txt: "🔥 RESOLVIDO?", y: 90, tam: 96 },
   { t0: S[28], t1: S[29], txt: "⏳ SERVIDOR TRAVADO", y: 90, tam: 96, cor: "#bfe9ff" },
   { t0: KO, t1: S[33], txt: "💥 K.O.!", y: 200, tam: 180, cor: COR.amarelo },
   { t0: S[33] + 0.2, t1: SAEM, txt: "👑 DE VOLTA!", y: 140, tam: 90 },
