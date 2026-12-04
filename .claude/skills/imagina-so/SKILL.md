@@ -79,6 +79,35 @@ Detalhes e números em `docs/imagina-so-analise-2026-11-30.md`. Resumo:
   "Inventa um poder… quem responder escolhe o defeito", que gerou 78 comentários) vai no **comentário fixado e na descrição**.
 - **Título curto**, 1–2 palavras em MAIÚSCULAS + emoji + #shorts (título longo com nome de jogo entre parênteses rendeu pouco).
 
+## Padrão de vídeo novo — modelo Skylox (04/12/2026, vale para TODO vídeo a partir do #23)
+
+Comparação com o canal @SkyloxStory (3,6 mi no top; curtida/view 2–3× a nossa). Análise completa, números e grades em
+`docs/imagina-so-modelo-skylox.md`. Mantém o NOSSO visual (3D de bloco, família fixa); muda abertura, rosto, cor, legenda e arco.
+
+1. **Quadro 0 = close no rosto** do protagonista em expressão extrema (`closeRosto(pos, { rotY })` → `<Camera {...} />`),
+   fundo simples. Nada de plano aberto com personagem pequeno abrindo o vídeo.
+2. **3–4 mudanças nos primeiros 3 s**: expressão a cada ~0,7 s (`exprSeq(t, [[0,"furiosa"],[0.7,"choque"],[1.4,"maniaca"]])`),
+   zoom/corte, objeto entrando. Plano parado > 1,5 s na abertura é proibido.
+3. **Rosto expressivo em toda fala**: use as expressões novas do `Boneco3D` (`choque`, `maniaca`, `furiosa`, `chorando`,
+   `tonta`, `estrabica`, `desconfiada`, `apaixonada`, `orgulhosa`) + `suor`, `lagrimas`, `bochecha` (0..1).
+   Folha de referência: comp `imagina-so-expressoes` (quadro 10 = grade; 90+ = close com exprSeq).
+   As 4 antigas (`feliz/brava/medo/sono`) continuam iguais para não mudar vídeos prontos.
+4. **Paleta viva** (`VIVO` em `Bloco3D.tsx`): `VIVO.ceu` no fundo, luzes `VIVO.luz`; personagem em cor que contraste.
+   Evitar entardecer bege/marrom; noite só se a história pedir (`VIVO.ceuRoxo` = noite clara).
+5. **Palavra-chave gigante** no meio: `<Chave3D chaves={chavesAuto(F)} />` (ou lista à mão com `W(k, "palavra")`),
+   e a legenda de leitura menor embaixo: `<Legenda3D fala={F} fim={DUR} escala={0.72} />`. Sem banner repetindo a fala.
+6. **Arco com virada**: regra/poder → subida (cada cena maior) → **"E aí…" aos ~85%** (revelação que muda o sentido)
+   → desfecho que **reinicia** (loop). Não é lista de piadas soltas.
+7. **Final com vitória ou ternura** de vez em quando (a mãe ensina, ganha por você, vocês dois juntos), não só bronca.
+8. **Duração**: alternar 33–38 s (padrão) com **teste de 45–50 s quando houver arco**; comparar no Studio.
+9. **Título**: `E se + PESSOA/COISA EM MAIÚSCULAS + emoji + #shorts`. Descrição: "🔁 Comenta LOOP se assistiu mais de uma vez" +
+   desafio específico (só na descrição/comentário fixado).
+
+**#23 "E se você pudesse PARAR O TEMPO? ⏸️"** — 1º no padrão novo, teste de ~45 s com arco. Roteiro em
+`docs/imagina-so-roteiro-23-parar-o-tempo.json` (13 cenas: mãe imune ao tempo parado → virada "ela parava o tempo todo dia"
+→ ensina o truque → regra "nunca contar pro seu pai" → o pai pisca e continua andando = loop com a cena 1).
+Aguarda `.env` com `ELEVENLABS_API_KEY` para narrar. Abertura: close na mãe `furiosa→choque→maniaca`, mundo congelado atrás.
+
 ## Diretrizes de retenção (análise do canal, 26/11/2026)
 
 Vieram da análise de desempenho dos Shorts publicados (o usuário pediu para anotar). Valem para todo vídeo novo:
@@ -146,14 +175,14 @@ Peças prontas em `remotion/src/imaginaso/`:
 
 | Arquivo | O quê |
 |---|---|
-| `Bloco3D.tsx` | `Caixa` (toon + contorno), `Camera`, `Boneco3D` (tipos `mae/filho/pai/avo`; `expr` `feliz/brava/medo/sono`; `bracoE/D [rotX, rotZ]`, `pernaE/D`, `cabeca`, `olhosBrilho`, `boca` (fala), `segura/seguraE`, `gelo`, `pele`, `coroa`, `casaco`, `trico`, `disfarce`, `social`, `avental`, `oculos`, `barba` 0..1, `pedra` (estátua cinza), `gorro` (gorro de Natal), `noel` (roupa de Papai Noel), `vestido` (cor do vestido de festa), cores; `amassa` = escala [x,y,z] no grupo do ator para esticar/achatar), `Mundo3D` (pátio + casa), `Aura`, `Poeira`, `Brilhos`, `Laser`, `Chinelo3D`, `Controle3D`, `Tigela3D`, `Coracao3D`, `Pia3D`, `tremor` |
+| `Bloco3D.tsx` | `Caixa` (toon + contorno), `Camera`, `Boneco3D` (tipos `mae/filho/pai/avo`; `expr` `feliz/brava/medo/sono`; `bracoE/D [rotX, rotZ]`, `pernaE/D`, `cabeca`, `olhosBrilho`, `boca` (fala), `segura/seguraE`, `gelo`, `pele`, `coroa`, `casaco`, `trico`, `disfarce`, `social`, `avental`, `oculos`, `barba` 0..1, `pedra` (estátua cinza), `gorro` (gorro de Natal), `noel` (roupa de Papai Noel), `vestido` (cor do vestido de festa), cores; `amassa` = escala [x,y,z] no grupo do ator para esticar/achatar), `Mundo3D` (pátio + casa), `Aura`, `Poeira`, `Brilhos`, `Laser`, `Chinelo3D`, `Controle3D`, `Tigela3D`, `Coracao3D`, `Pia3D`, `tremor`. **Novos (04/12):** expressões `choque/maniaca/furiosa/chorando/tonta/estrabica/desconfiada/apaixonada/orgulhosa`, `suor`, `lagrimas`, `bochecha`; `exprSeq` (troca de cara no tempo); `closeRosto` (câmera em close); `VIVO` (paleta viva) |
 | `Objetos3D.tsx` | `Trono3D`, `Relogio3D` (h decimal), `Brocolis3D`, `Cadeado3D`, `Lupa3D`, `Livro3D`, `Moeda3D`, `Poof3D`, `Porquinho3D`, `Pergaminho3D`, `Churrasqueira3D` (dourada), `Trofeu3D`, `Explosao3D`, `Holofote3D`, `Sofa3D`, `Espeto3D`, `CadeiraBalanco3D`, `Bolo3D` (inteiro/fatia), `Monstro3D` (cobertor), `Xicara3D`, `TV3D`, `Nota3D`, `Celular3D`, `Casaco3D`, `Lousa3D` (cheia, ✓), `Robo3D`, `Cachorro3D` (fala), `Portal3D`, `Lampada3D`, `Lapis3D`, `Mesa3D`, `Caderno3D`, `Spray3D`, `Botao3D`, `Mochila3D`, `Tradutor3D`, `FoguetePapelao3D`, `Bandeja3D`, `Esfregao3D`, `Balde3D`, `Marmita3D`, `Salgadinho3D`, `Martelo3D`, `Passaro3D` (voando), `Teia3D`, `WifiIcone3D` (`quebra` 0..1), `Roteador3D` (luzes; `morto`), `Antena3D`, `Jornal3D`, `Foto3D`, `Sanduiche3D`, `ArvoreNatal3D` (`cresce`, `acesa`), `PiscaPisca3D` (espiral, `acesa`), `Meia3D`, `Panetone3D` (`fatia`), `Presente3D` (`aberta`), `BolaNatal3D`, `Bolsa3D`, `Zumbi3D` (`passo`), `TVJogo3D` (tela de jogo de blocos; `caindo`), `Treno3D`, `Rena3D` (`come`, `nariz`), `Pave3D` (`rosto`, `boca` — o tio vira pavê), `Iglu3D`, `ArCondicionado3D` |
 | `Cenarios3D.tsx` | `Rua3D` (mundo que corre com `desloc`, janelas quebráveis), `Nuvens3D`, `Onibus3D`, `Guepardo3D`, `CarroCorrida3D`, `Aviao3D`, `Estrelas3D`, `Terra3D`, `Lua3D`, `Riscos3D` (velocidade da luz), `ConeSom3D`, `Anel3D`, `Rastro3D`, `Cacos3D`, `Dinossauro3D` (T-rex, frente +z; `boca`, `andando`, `pisao`), `PescocoLongo3D` (frente +x, costas planas y≈3.5 para passageiros), `Raptor3D`, `Pterodatilo3D`, `Asteroide3D`, `Escola3D`, `Piscina3D`, `Onda3D`, `CarroFamilia3D` (vidros transparentes, só o banco do motorista na frente; motorista x 0.75 z −0.5, banco de trás x −1.0 z 0.5; `janela`), `Mercado3D` |
 | `EscolaInterior3D.tsx` | `SalaAula3D`, `CarteiraEscolar3D`, `CadeiraEscolar3D`, `Carimbo3D`, `ZeroNota3D`, `CopoEscola3D`, `HistoricoJogo3D`, `PilhaPratos3D` |
 | `Floresta3D.tsx` | `Floresta3D`, `ArvoreFloresta3D`, `Fogueira3D`, `Lanterna3D`, `FeixeLanterna3D`, `PortaoMadeira3D`, `BancoTronco3D` |
 | `Sobrevivencia3D.tsx` | `Machado3D`, `Lenha3D`, `Tenda3D`, `AcampamentoGameplay3D`, `GalhosCoroa3D`, `CavernaResgate3D` |
 | `Ceia3D.tsx` | `MesaCeia3D` (mesa da ceia + árvore) e `LUGARES` (voce, mae, pai, avo, tio, primo em volta da mesa). Câmeras: plano geral **de cima** (`[0.6, 9, 6.2]`), close de uma pessoa **alto e na direção em que ela olha** (`close()` em `AmigoSecreto3D.tsx`); quem senta do lado da câmera some no plano de frente |
-| `Camada2D.tsx` | `montarFala(tl, {vel, inicio})` → `S[k]` (início da cena), `W(k, "palavra", n)` (instante da palavra, sem acento/pontuação), `Legenda3D`, `Faixa3D` (banners), `Balao3D` (digitado), `Sobe3D`, `Flash`, `Marca3D` |
+| `Camada2D.tsx` | `montarFala(tl, {vel, inicio})` → `S[k]` (início da cena), `W(k, "palavra", n)` (instante da palavra, sem acento/pontuação), `Legenda3D`, `Faixa3D` (banners), `Balao3D` (digitado), `Sobe3D`, `Flash`, `Marca3D`. **Novos (04/12):** `Chave3D` + `chavesAuto(F)` (palavra-chave gigante colorida no centro), `Legenda3D escala` |
 
 Passos:
 1. Copie o vídeo publicado mais parecido (tabela acima) para `<Nome>3D.tsx`; troque o import da timeline, `PASTA` e o nome do export.

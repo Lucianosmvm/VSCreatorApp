@@ -1,0 +1,19 @@
+{
+  "nome": "Imagina So 23 - Parar o tempo",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"texto": "Você parou o tempo. E a sua mãe continuou andando.", "titulo": "PAREI O TEMPO"},
+    {"texto": "O mundo inteiro congelado. Só o chinelo dela vindo."},
+    {"texto": "Você correu. Ela andou devagar, e chegou primeiro."},
+    {"texto": "Tentou se esconder atrás do seu pai. Ele virou estátua no churrasco."},
+    {"texto": "Você pegou a picanha que estava voando. Ela viu."},
+    {"texto": "Agora era um mundo parado. Só você e ela."},
+    {"texto": "E aí, ela sentou no sofá e disse: finalmente, silêncio."},
+    {"texto": "Ela parava o tempo todo dia. Era assim que dava conta de tudo."},
+    {"texto": "Lavava a louça, passava a roupa, e ainda tirava um cochilo."},
+    {"texto": "Por isso ela sempre sabe tudo que você faz."},
+    {"texto": "Ela te ensinou o truque. Agora vocês dois param o tempo juntos."},
+    {"texto": "Só tem uma regra: nunca contar pro seu pai."},
+    {"texto": "Aí o seu pai piscou. E continuou andando."}
+  ]
+}

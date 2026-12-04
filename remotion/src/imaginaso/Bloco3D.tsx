@@ -11,6 +11,17 @@ export const C3 = {
   parede: "#ffd9a6", telhado: "#ff8a3d", janela: "#8fd3ff", porta: "#8a5a3c", folha: "#4caf50", tronco: "#7a4a2a",
 };
 
+/** Paleta "viva" (modelo Skylox, 04/12/2026): céu e fundos claros e saturados para o personagem saltar na tela do
+ *  celular. Use em vídeo novo no lugar de entardecer bege/marrom; noite só quando a história pede.
+ *  `ceu` vai no AbsoluteFill atrás do ThreeCanvas; `luz` nas luzes do canvas. */
+export const VIVO = {
+  ceu: "linear-gradient(180deg, #2fa8ff 0%, #8fdcff 65%, #d6f4ff 100%)",
+  ceuRosa: "linear-gradient(180deg, #ff7ac0 0%, #ffc2e2 70%)", // momento de vitória/fofura
+  ceuRoxo: "linear-gradient(180deg, #7b4bd6 0%, #c3a6ff 75%)", // quarto à noite sem ficar escuro
+  grama: "#5fd65a", parede: "#ffe9a8", piso: "#ffb3d1", tapete: "#4fd8ff", lilas: "#b48cff", verde: "#5ad35a",
+  luz: { ambiente: 0.75, sol: 1.7 },
+};
+
 const degrau = (() => {
   const d = new Uint8Array([110, 185, 255]);
   const t = new THREE.DataTexture(d, 3, 1, THREE.RedFormat);
@@ -56,7 +67,120 @@ export const Camera: React.FC<{ pos: V3; alvo: V3; fov?: number; roll?: number }
   return null;
 };
 
-export type Expr = "feliz" | "brava" | "medo" | "sono";
+/** Expressões. As 4 primeiras são as originais (olho de ponto). As outras (modelo Skylox, 04/12/2026) usam olho
+ *  grande com branco + pupila e boca exagerada, para ler em close no celular:
+ *  choque (olho arregalado + boca O), maniaca (sorriso enorme com dentes), furiosa (sobrancelha em V + dentes
+ *  cerrados), chorando (olhos fechados chorando + boca triste; use `lagrimas`), tonta (olhos em X), estrabica
+ *  (olhos cruzados + sorriso bobo), desconfiada (um olho semicerrado + sobrancelha erguida), apaixonada (olhos
+ *  de coração), orgulhosa (olhos fechados sorrindo, nariz em pé). */
+export type Expr = "feliz" | "brava" | "medo" | "sono"
+  | "choque" | "maniaca" | "furiosa" | "chorando" | "tonta" | "estrabica" | "desconfiada" | "apaixonada" | "orgulhosa";
+export const EXPRS_NOVAS: Expr[] = ["choque", "maniaca", "furiosa", "chorando", "tonta", "estrabica", "desconfiada", "apaixonada", "orgulhosa"];
+
+/** Troca de expressão ao longo do tempo: `exprSeq(t, [[0, "brava"], [0.7, "choque"], [1.4, "maniaca"]])`.
+ *  Ritmo de abertura do modelo Skylox: uma cara nova a cada ~0,7 s nos 3 primeiros segundos. */
+export const exprSeq = (t: number, seq: [number, Expr][]): Expr => {
+  let e = seq[0][1];
+  for (const [t0, x] of seq) if (t >= t0) e = x;
+  return e;
+};
+
+/** Câmera em close no rosto de um boneco (pés em `pos`, virado para `rotY`). `dist` 3.6 (padrão) = rosto em ~70% da largura com ombros; 2.6 = cara inteira.
+ *  `alto` sobe o alvo um pouco para sobrar espaço para a legenda embaixo. */
+export const closeRosto = (pos: [number, number, number], { rotY = 0, esc = 1, dist = 3.6, alto = 0.35, lado = 0 } = {}) => {
+  const y = pos[1] + 2.5 * esc;
+  const ang = rotY + lado;
+  return {
+    pos: [pos[0] + Math.sin(ang) * dist * esc, y + 0.1 * esc, pos[2] + Math.cos(ang) * dist * esc] as [number, number, number],
+    alvo: [pos[0], y - alto * esc, pos[2]] as [number, number, number],
+    fov: 50,
+  };
+};
+
+/** Olhos, sobrancelhas e boca das expressões novas (lado +z da cabeça, centro em 0). */
+const RostoNovo: React.FC<{ expr: Expr; z: number; olhosBrilho: number; sobrCor: string; labio: string; mae: boolean; falando: boolean }> = ({
+  expr, z, olhosBrilho, sobrCor, labio, mae, falando }) => {
+  // contorno = placa escura um pouco maior logo atrás (o casco invertido da Caixa vaza como risco em peça fina)
+  const K = (k: string, p: V3, s: V3, cor: string, rot: V3 = [0, 0, 0], contorno = 0) => (
+    <group key={k} position={[p[0], p[1], z + p[2]]} rotation={rot}>
+      <Caixa s={s} cor={cor} contorno={0} sombra={false} />
+      {contorno > 0 && <Caixa p={[0, 0, -0.008]} s={[s[0] + 2.4 * contorno, s[1] + 2.4 * contorno, s[2]]} cor={C3.linha} contorno={0} sombra={false} />}
+    </group>
+  );
+  const pupila = olhosBrilho > 0 ? "#ff2030" : C3.linha;
+  const ESC = "#5a1020", LINGUA = "#ff7a9a", DENTE = "#ffffff";
+  const partes: React.ReactNode[] = [];
+  const grande = (l: number, sw: number, sh: number, pw: number, ph: number, px = 0, py = 0, y = 0.04) => {
+    partes.push(K(`b${l}`, [l * 0.22, y, 0], [sw, sh, 0.03], "#ffffff", [0, 0, 0], 0.018));
+    partes.push(K(`p${l}`, [l * 0.22 + px, y + py, 0.02], [pw, ph, 0.02], pupila));
+    if (olhosBrilho === 0) partes.push(K(`h${l}`, [l * 0.22 + px + 0.025, y + py + 0.035, 0.03], [0.035, 0.04, 0.01], "#ffffff"));
+    if (mae) partes.push(K(`c${l}`, [l * 0.38, y + sh / 2 - 0.02, 0], [0.08, 0.05, 0.03], C3.linha, [0, 0, l * 0.5]));
+  };
+  // sobrancelha até y 0.27: acima disso a franja/boné cobre
+  const sobr = (l: number, y: number, rot: number, w = 0.28, h = 0.07) => partes.push(K(`s${l}`, [l * 0.22, Math.min(y, 0.27) - (y > 0.27 ? 0 : 0.02), 0.01], [w, h, 0.03], sobrCor, [0, 0, rot]));
+  const fechado = (l: number, rot: number, y = 0.04) => {
+    partes.push(K(`f${l}a`, [l * 0.22 - 0.06, y, 0], [0.15, 0.05, 0.03], C3.linha, [0, 0, rot]));
+    partes.push(K(`f${l}b`, [l * 0.22 + 0.06, y, 0], [0.15, 0.05, 0.03], C3.linha, [0, 0, -rot]));
+  };
+  for (const l of [-1, 1]) {
+    switch (expr) {
+      case "choque": grande(l, 0.29, 0.34, 0.08, 0.1); sobr(l, 0.36, l * -0.15); break;
+      case "maniaca": grande(l, 0.28, 0.3, 0.13, 0.15); sobr(l, 0.3, l * 0.3); break;
+      case "furiosa": grande(l, 0.26, 0.18, 0.11, 0.12, 0, -0.01, 0.0); sobr(l, 0.16, l * 0.55, 0.32, 0.09); break;
+      case "estrabica": grande(l, 0.28, 0.3, 0.12, 0.14, -l * 0.07, -0.02); sobr(l, l < 0 ? 0.3 : 0.34, l < 0 ? 0.2 : -0.25); break;
+      case "desconfiada":
+        if (l < 0) { grande(l, 0.27, 0.28, 0.12, 0.13, 0.04); sobr(l, 0.34, -0.3); }
+        else { grande(l, 0.27, 0.1, 0.12, 0.08, 0.04, 0, -0.01); sobr(l, 0.12, 0.12, 0.3, 0.08); }
+        break;
+      case "tonta":
+        partes.push(K(`x${l}a`, [l * 0.22, 0.04, 0], [0.28, 0.06, 0.03], C3.linha, [0, 0, Math.PI / 4]));
+        partes.push(K(`x${l}b`, [l * 0.22, 0.04, 0], [0.28, 0.06, 0.03], C3.linha, [0, 0, -Math.PI / 4]));
+        sobr(l, 0.3, l * -0.25); break;
+      case "chorando": fechado(l, l * 0.5 > 0 ? -0.45 : 0.45, 0.02); sobr(l, 0.27, l * -0.45); break;
+      case "orgulhosa": fechado(l, 0.55); sobr(l, 0.33, l * -0.12); break;
+      case "apaixonada":
+        partes.push(K(`ha${l}`, [l * 0.22 - 0.05, 0.08, 0], [0.12, 0.12, 0.03], "#ff2d55", [0, 0, Math.PI / 4], 0.012));
+        partes.push(K(`hb${l}`, [l * 0.22 + 0.05, 0.08, 0], [0.12, 0.12, 0.03], "#ff2d55", [0, 0, Math.PI / 4], 0.012));
+        partes.push(K(`hc${l}`, [l * 0.22, 0.0, 0], [0.16, 0.16, 0.03], "#ff2d55", [0, 0, Math.PI / 4], 0.012));
+        sobr(l, 0.32, l * -0.2); break;
+    }
+  }
+  if (!falando) {
+    switch (expr) {
+      case "choque":
+        partes.push(K("m", [0, -0.3, 0], [0.26, 0.3, 0.03], ESC, [0, 0, 0], 0.015));
+        partes.push(K("ml", [0, -0.4, 0.01], [0.16, 0.08, 0.02], LINGUA)); break;
+      case "maniaca":
+        partes.push(K("m", [0, -0.28, 0], [0.64, 0.25, 0.03], ESC, [0, 0, 0], 0.015));
+        partes.push(K("md", [0, -0.195, 0.01], [0.6, 0.08, 0.02], DENTE));
+        partes.push(K("ml", [0, -0.37, 0.01], [0.26, 0.06, 0.02], LINGUA)); break;
+      case "furiosa":
+        partes.push(K("m", [0, -0.29, 0], [0.5, 0.16, 0.03], DENTE, [0, 0, 0], 0.022));
+        for (const x of [-0.12, 0, 0.12]) partes.push(K(`mt${x}`, [x, -0.29, 0.01], [0.022, 0.16, 0.02], C3.linha));
+        partes.push(K("mh", [0, -0.29, 0.01], [0.5, 0.02, 0.02], C3.linha)); break;
+      case "chorando":
+        partes.push(K("m", [0, -0.3, 0], [0.42, 0.2, 0.03], ESC, [0, 0, 0], 0.015));
+        partes.push(K("md", [0, -0.225, 0.01], [0.38, 0.05, 0.02], DENTE));
+        partes.push(K("ml", [0, -0.37, 0.01], [0.2, 0.05, 0.02], LINGUA)); break;
+      case "tonta":
+        partes.push(K("m1", [-0.12, -0.27, 0], [0.14, 0.05, 0.03], labio, [0, 0, 0.45]));
+        partes.push(K("m2", [0, -0.29, 0], [0.14, 0.05, 0.03], labio, [0, 0, -0.45]));
+        partes.push(K("m3", [0.12, -0.27, 0], [0.14, 0.05, 0.03], labio, [0, 0, 0.45]));
+        partes.push(K("ml", [0.1, -0.36, 0.01], [0.1, 0.13, 0.02], LINGUA, [0, 0, 0], 0.01)); break;
+      case "estrabica":
+        partes.push(K("m", [0, -0.27, 0], [0.44, 0.12, 0.03], ESC, [0, 0, 0], 0.015));
+        partes.push(K("md", [-0.07, -0.235, 0.01], [0.08, 0.07, 0.02], DENTE)); break;
+      case "desconfiada": partes.push(K("m", [0.1, -0.28, 0], [0.24, 0.06, 0.03], labio, [0, 0, 0.18])); break;
+      case "apaixonada":
+        partes.push(K("m", [0, -0.26, 0], [0.36, 0.08, 0.03], labio));
+        for (const l of [-1, 1]) partes.push(K(`mc${l}`, [l * 0.2, -0.2, 0], [0.08, 0.1, 0.03], labio)); break;
+      case "orgulhosa":
+        partes.push(K("m", [0.03, -0.27, 0], [0.32, 0.07, 0.03], labio));
+        partes.push(K("mc", [0.2, -0.22, 0], [0.08, 0.12, 0.03], labio, [0, 0, -0.3])); break;
+    }
+  }
+  return <group>{partes}</group>;
+};
 
 /** Boneco de bloco. Pés em y=0, cabeça até ~y=3.
  *  pai: cabelo curto, bigode e barriga; `social` = camisa social, gravata, bermuda e meia; `avental` de churrasco.
@@ -72,7 +196,8 @@ export const Boneco3D: React.FC<{
   coroa?: boolean; casaco?: boolean; disfarce?: boolean;
   gorro?: boolean; noel?: boolean; // gorro de Natal; noel = roupa vermelha de Papai Noel com cinto
   vestido?: string; // cor do vestido de festa (saia rodada por cima das pernas + brilho)
-}> = ({ tipo, pos = [0, 0, 0], rotY = 0, esc = 1, expr = "feliz", bracoE = [0, -0.12], bracoD = [0, 0.12], pernaE = 0, pernaD = 0,
+  suor?: number; lagrimas?: number; bochecha?: number; // 0..1: gota de suor na testa, rios de lágrima, vermelho de vergonha
+}> = ({ suor = 0, lagrimas = 0, bochecha = 0, tipo, pos = [0, 0, 0], rotY = 0, esc = 1, expr = "feliz", bracoE = [0, -0.12], bracoD = [0, 0.12], pernaE = 0, pernaD = 0,
   cabeca = [0, 0], olhosBrilho = 0, segura, seguraE, gelo = false, pele: peleCor, boca = 0, coroa = false, casaco = false, disfarce = false,
   social = false, avental = false, camisaCor, calcaCor, boneCor, trico = false, oculos = false, barba = 0, pedra = false, pernasOffset = [0,0,0], gorro = false, noel = false, vestido }) => {
   const avo = tipo === "avo";
@@ -89,6 +214,7 @@ export const Boneco3D: React.FC<{
   const olho = olhosBrilho > 0 ? "#ff2030" : C3.linha;
   const z = 0.51;
   const sobr = expr === "brava" ? 0.38 : expr === "medo" ? -0.3 : 0;
+  const nova = EXPRS_NOVAS.includes(expr);
   return (
     <group position={pos} rotation={[0, rotY, 0]} scale={esc}>
       {/* pernas */}
@@ -150,12 +276,12 @@ export const Boneco3D: React.FC<{
         {/* olhos */}
         {[-1, 1].map((l) => (
           <group key={l}>
-            <Caixa p={[l * 0.22, expr === "sono" ? -0.02 : 0.04, z]} s={[expr === "sono" ? 0.2 : 0.14, expr === "medo" ? 0.26 : expr === "sono" ? 0.05 : 0.22, 0.03]}
-              cor={olho} contorno={0} brilho={olhosBrilho > 0 ? "#ff1020" : undefined} forca={olhosBrilho * 3} sombra={false} />
-            {olhosBrilho === 0 && expr !== "sono" && <Caixa p={[l * 0.22 + 0.03, 0.1, z + 0.02]} s={[0.05, 0.06, 0.02]} cor="#ffffff" contorno={0} sombra={false} />}
-            <Caixa p={[l * 0.22, expr === "medo" ? 0.3 : 0.25, z]} s={[0.26, 0.06, 0.03]} cor={mae ? cabelo : avo ? "#b5b5b5" : C3.linha} contorno={0}
-              rot={[0, 0, l * sobr]} sombra={false} />
-            {mae && <Caixa p={[l * 0.33, 0.15, z]} s={[0.07, 0.06, 0.03]} cor={C3.linha} contorno={0} rot={[0, 0, l * 0.5]} sombra={false} />}
+            {!nova && <Caixa p={[l * 0.22, expr === "sono" ? -0.02 : 0.04, z]} s={[expr === "sono" ? 0.2 : 0.14, expr === "medo" ? 0.26 : expr === "sono" ? 0.05 : 0.22, 0.03]}
+              cor={olho} contorno={0} brilho={olhosBrilho > 0 ? "#ff1020" : undefined} forca={olhosBrilho * 3} sombra={false} />}
+            {!nova && olhosBrilho === 0 && expr !== "sono" && <Caixa p={[l * 0.22 + 0.03, 0.1, z + 0.02]} s={[0.05, 0.06, 0.02]} cor="#ffffff" contorno={0} sombra={false} />}
+            {!nova && <Caixa p={[l * 0.22, expr === "medo" ? 0.3 : 0.25, z]} s={[0.26, 0.06, 0.03]} cor={mae ? cabelo : avo ? "#b5b5b5" : C3.linha} contorno={0}
+              rot={[0, 0, l * sobr]} sombra={false} />}
+            {!nova && mae && <Caixa p={[l * 0.33, 0.15, z]} s={[0.07, 0.06, 0.03]} cor={C3.linha} contorno={0} rot={[0, 0, l * 0.5]} sombra={false} />}
             {fem && <Caixa p={[l * 0.36, -0.13, z]} s={[0.18, 0.09, 0.02]} cor="#ff8fb0" contorno={0} sombra={false} />}
             {(avo || oculos) && (
               <group>
@@ -167,8 +293,22 @@ export const Boneco3D: React.FC<{
             )}
           </group>
         ))}
+        {nova && <RostoNovo expr={expr} z={z} olhosBrilho={olhosBrilho} sobrCor={mae ? cabelo : avo ? "#b5b5b5" : C3.linha} mae={mae}
+          labio={mae ? "#e0364f" : avo ? "#d0607a" : C3.linha} falando={boca > 0} />}
+        {suor > 0.02 && (
+          <group position={[0.43, 0.2, z]} scale={0.4 + 0.45 * suor}>
+            <Caixa p={[0, 0, 0.06]} s={[0.12, 0.18, 0.06]} cor="#8fd3ff" contorno={0.02} sombra={false} />
+            <Caixa p={[0, 0.12, 0.06]} s={[0.06, 0.08, 0.05]} cor="#8fd3ff" contorno={0.015} sombra={false} rot={[0, 0, Math.PI / 4]} />
+          </group>
+        )}
+        {lagrimas > 0.02 && [-1, 1].map((l) => (
+          <Caixa key={`lg${l}`} p={[l * 0.22, -0.08 - 0.32 * lagrimas, z + 0.03]} s={[0.1, 0.1 + 0.64 * lagrimas, 0.03]} cor="#5ec8ff" contorno={0.012} sombra={false} />
+        ))}
+        {bochecha > 0.02 && [-1, 1].map((l) => (
+          <Caixa key={`bc${l}`} p={[l * 0.36, -0.12, z + 0.01]} s={[0.22, 0.12, 0.02]} cor="#ff4d6d" contorno={0} sombra={false} opacidade={Math.min(1, bochecha)} />
+        ))}
         {/* boca */}
-        {boca > 0 && <Caixa p={[0, -0.27, z]} s={[0.26, 0.06 + 0.16 * boca, 0.03]} cor="#5a1020" contorno={0} sombra={false} />}
+        {boca > 0 &&<Caixa p={[0, -0.27, z]} s={[0.26, 0.06 + 0.16 * boca, 0.03]} cor="#5a1020" contorno={0} sombra={false} />}
         {boca === 0 && expr === "feliz" && (
           <group>
             <Caixa p={[0, -0.26, z]} s={[0.36, 0.08, 0.03]} cor={mae ? "#e0364f" : avo ? "#d0607a" : C3.linha} contorno={0} sombra={false} />

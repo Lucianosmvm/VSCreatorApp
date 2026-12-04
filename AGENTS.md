@@ -187,6 +187,7 @@ Quando o pedido for do Imagina Só ("e se…", "imagina só se…", mãe/pai/av�
 - **Melhor piada nos primeiros 3 segundos** (regra absurda ou frase típica de mãe já na fala 1).
 - **Sem pergunta nem "comenta aí" no fim: o vídeo termina em loop** (volta ao quadro da abertura e corta). Na hora da pergunta o público passa o vídeo. Convite para comentar só na descrição.
 - **Formato definido em 30/11/2026** (`docs/imagina-so-analise-2026-11-30.md`): 33–38 s; alternar **A** "você + poder com defeito, começando na ação" e **B** "mãe no controle de universo conhecido"; sem cena de pergunta no fim (loop); desafio específico só no comentário fixado/descrição; título curto.
+- **Padrão novo (04/12/2026, modelo Skylox, vale a partir do #23)**: close no rosto no quadro 0, 3–4 mudanças nos 3 primeiros s, expressões novas do `Boneco3D`, paleta `VIVO`, palavra-chave gigante (`Chave3D`), arco com virada "E aí…" aos ~85% e loop. Detalhes na skill e em `docs/imagina-so-modelo-skylox.md`.
 Direção editorial completa: `docs/imagina-so-direcao.md`. Estado e próximo número: tabela de vídeos na skill
 (#13 e #18 prontos em 30/11/2026).
 

@@ -65,7 +65,47 @@ export type Fala = ReturnType<typeof montarFala>;
 
 const contorno = (px: number) => ({ WebkitTextStroke: `${px}px ${COR.linha}`, paintOrder: "stroke fill" as const });
 
-export const Legenda3D: React.FC<{ fala: Fala; fim: number; top?: number }> = ({ fala, fim, top = 1290 }) => {
+// ── Palavra-chave gigante (modelo Skylox, 04/12/2026) ────────────────────
+// 1–2 palavras enormes e coloridas no meio da tela, trocando a cada ideia. A legenda de leitura (Legenda3D,
+// use `escala={0.72}`) continua embaixo para quem assiste sem som.
+
+export type Chave = { t: number; txt: string; cor?: string; dur?: number };
+export const CORES_CHAVE = ["#ff5fa2", "#5ad35a", "#ffd23f", "#4fd8ff", "#ff8a3d"];
+
+const PARADAS = new Set(["voce", "sua", "seu", "suas", "seus", "que", "pra", "para", "com", "uma", "um", "mas", "ela", "ele",
+  "isso", "esse", "essa", "nao", "tem", "tudo", "todo", "toda", "quando", "depois", "entao", "porque", "mais", "muito", "dos", "das", "nos", "nas"]);
+
+/** Uma palavra-chave por bloco de legenda: número se houver, senão a palavra mais longa que não seja de ligação. */
+export const chavesAuto = (fala: Fala): Chave[] =>
+  fala.blocos.map((b, i) => {
+    const ws = b.map((j) => fala.palavras[j]);
+    const limpa = (w: string) => w.replace(/[.,:;!?…"]/g, "");
+    const num = ws.find((p) => /\d/.test(p.w));
+    const melhor = num ?? [...ws].filter((p) => !PARADAS.has(norm(p.w)) && norm(p.w).length >= 3)
+      .sort((a, c) => limpa(c.w).length - limpa(a.w).length)[0] ?? ws[0];
+    return { t: melhor.t, txt: limpa(melhor.w).toUpperCase(), cor: CORES_CHAVE[i % CORES_CHAVE.length] };
+  });
+
+export const Chave3D: React.FC<{ chaves: Chave[]; y?: number; tam?: number }> = ({ chaves, y = 700, tam = 200 }) => {
+  const { t, fps } = useT();
+  let i = -1;
+  chaves.forEach((c, k) => { if (t >= c.t - 0.04) i = k; });
+  if (i < 0) return null;
+  const c = chaves[i];
+  const fim = c.dur != null ? c.t + c.dur : (chaves[i + 1]?.t ?? c.t + 1.4);
+  if (t > fim) return null;
+  const s = mola(t, c.t - 0.04, fps, 9, 320);
+  const sai = interpolate(t, [fim - 0.12, fim], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const longo = c.txt.length > 8;
+  return (
+    <div style={{ position: "absolute", left: 20, right: 20, top: y, textAlign: "center", opacity: sai,
+      transform: `scale(${0.4 + 0.6 * s}) rotate(${(i % 2 ? 1 : -1) * 3}deg)`, fontFamily: "Poppins", fontWeight: 900,
+      fontSize: longo ? tam * 0.72 : tam, lineHeight: 1, color: c.cor ?? CORES_CHAVE[i % CORES_CHAVE.length], whiteSpace: "nowrap",
+      textShadow: `0 14px 0 ${COR.linha}`, ...contorno(26) }}>{c.txt}</div>
+  );
+};
+
+export const Legenda3D: React.FC<{ fala: Fala; fim: number; top?: number; escala?: number }> = ({ fala, fim, top = 1290, escala = 1 }) => {
   const { t } = useT();
   const { palavras, blocos } = fala;
   let atual = -1;
@@ -80,7 +120,7 @@ export const Legenda3D: React.FC<{ fala: Fala; fim: number; top?: number }> = ({
   const letras = b.map((i) => palavras[i].w).join(" ").length;
   return (
     <div style={{ position: "absolute", left: 40, right: 40, top, textAlign: "center", transform: `scale(${0.85 + 0.15 * Math.min(1, pop)}) rotate(${(atual % 2 ? 1 : -1) * 1.5}deg)`,
-      fontFamily: "Poppins", fontWeight: 900, fontSize: letras > 18 ? 86 : letras > 11 ? 100 : 124, lineHeight: 1.12, textTransform: "uppercase", wordSpacing: "0.12em", ...contorno(20) }}>
+      fontFamily: "Poppins", fontWeight: 900, fontSize: (letras > 18 ? 86 : letras > 11 ? 100 : 124) * escala, lineHeight: 1.12, textTransform: "uppercase", wordSpacing: "0.12em", ...contorno(20 * escala) }}>
       {b.map((i) => (
         <React.Fragment key={i}>
           <span style={{ color: t >= palavras[i].t ? COR.amarelo : "#ffffff" }}>{palavras[i].w.replace(/[.,:;!]/g, "")}</span>{" "}
