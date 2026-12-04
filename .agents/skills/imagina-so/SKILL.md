@@ -130,7 +130,14 @@ tablet da mãe (Léo DENTRO da tela: boneco atrás de moldura vazada, `Tablet le
 Léo = `filho` com camisa verde e boné laranja (`LEO_ROUPA`). Fonte `MelhorAmigo3D.tsx`, comp `imagina-so-26-3d`, projeto
 `projetos/imagina-so-26-melhor-amigo-se-mudou-mx9ahl7d`. **Feito e exportado (04/12/2026)**: `exportacoes/imagina-so/imagina-so-26-melhor-amigo-3d.mp4`
 (42,3 s) + `imagina-so-26-youtube.txt`. Lição: plano por cima do ombro para uma tela — câmera alta e de lado, ninguém entre a câmera e a tela.
-Próximo número livre: **27**.
+Próximo número livre: **27** → ver #27.
+**#27 "E se o seu CACHORRO engolisse a sua MÃE? 🐶😱"** — versão nossa do "Pet swallowed your mom" (803 mil). O Bolinha engole a mãe
+e manda na casa com a voz dela: medidor fixo "🏠 ARRUMAÇÃO" (barra 0% → 100%), faxina na barriga (bolhas), só brócolis, bom dia
+pro carteiro, desliga a TV com a pata, pai na louça, virada "E aí, de noite…" (saudade do abraço), cócegas com pena → ATCHIM, mãe voa
+e abraça o filho; loop: o Bolinha olha pra ela e abre a boca. Cachorro próprio do episódio `Bolinha` (barriga 0..1, boca, brava,
+dorme, pata, treme; escala 1.8) em `CachorroMae3D.tsx`, comp `imagina-so-27-3d`, projeto `projetos/imagina-so-27-cachorro-engoliu-a-mae-mx9cwnnh`.
+**Feito e exportado (04/12/2026)**: `exportacoes/imagina-so/imagina-so-27-cachorro-engoliu-mae-3d.mp4` (42,8 s) + `imagina-so-27-youtube.txt`.
+Lição: cachorro na escala 1.8 pede close com distância ≥ 4,2 (`closeDog`) e planos abertos a ~10 de distância. Próximo número livre: **28**.
 Rede da empresa derruba resposta grande da ElevenLabs (`RemoteDisconnected`): narre com `VSC_EL_BLOCO=220 python ferramentas/narrar.py <id>`.
 
 ## Diretrizes de retenção (análise do canal, 26/11/2026)

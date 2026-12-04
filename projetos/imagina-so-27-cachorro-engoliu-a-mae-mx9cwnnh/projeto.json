@@ -1,0 +1,118 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1080x1920",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "12",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Imagina So 27 - cachorro engoliu a mae",
+ "frames": [
+  {
+   "id": "fmx9cwnnh-0",
+   "prompt": "",
+   "text": "O seu cachorro engoliu a sua mãe. Inteira.",
+   "narration": "",
+   "titulo": "CACHORRO 🐶😱"
+  },
+  {
+   "id": "fmx9cwnnh-1",
+   "prompt": "",
+   "text": "O Bolinha ficou redondo. E lá de dentro veio a voz: quem fez essa bagunça?",
+   "narration": ""
+  },
+  {
+   "id": "fmx9cwnnh-2",
+   "prompt": "",
+   "text": "Em 1 minuto, ela fez faxina na barriga dele.",
+   "narration": ""
+  },
+  {
+   "id": "fmx9cwnnh-3",
+   "prompt": "",
+   "text": "Em 1 hora, o Bolinha recusou a ração. Agora ele só come brócolis.",
+   "narration": ""
+  },
+  {
+   "id": "fmx9cwnnh-4",
+   "prompt": "",
+   "text": "Ele parou de latir pro carteiro. Agora ele dá bom dia.",
+   "narration": ""
+  },
+  {
+   "id": "fmx9cwnnh-5",
+   "prompt": "",
+   "text": "Você ligou o videogame. O Bolinha desligou a TV com a pata.",
+   "narration": ""
+  },
+  {
+   "id": "fmx9cwnnh-6",
+   "prompt": "",
+   "text": "O seu pai deu risada. O Bolinha mandou ele lavar a louça.",
+   "narration": ""
+  },
+  {
+   "id": "fmx9cwnnh-7",
+   "prompt": "",
+   "text": "A casa nunca esteve tão arrumada.",
+   "narration": ""
+  },
+  {
+   "id": "fmx9cwnnh-8",
+   "prompt": "",
+   "text": "E aí, de noite, você sentiu falta do abraço dela.",
+   "narration": ""
+  },
+  {
+   "id": "fmx9cwnnh-9",
+   "prompt": "",
+   "text": "Você fez cócegas no nariz do Bolinha. Atchim!",
+   "narration": ""
+  },
+  {
+   "id": "fmx9cwnnh-10",
+   "prompt": "",
+   "text": "A sua mãe saiu voando e te deu o abraço mais apertado do mundo.",
+   "narration": ""
+  },
+  {
+   "id": "fmx9cwnnh-11",
+   "prompt": "",
+   "text": "Mas o Bolinha olhou pra ela de novo. E abriu a boca.",
+   "narration": ""
+  }
+ ],
+ "salvoEm": "2026-12-04T19:08:21.000Z"
+}
