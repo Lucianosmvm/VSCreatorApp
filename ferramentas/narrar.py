@@ -18,6 +18,8 @@ Saida: remotion/public/videos/<id>/timeline.json + cena_000.wav, cena_001.wav...
 """
 
 import base64
+import http.client
+import time
 import json
 import math
 import os
@@ -36,7 +38,7 @@ VIDEOS = os.path.join(APP_DIR, "remotion", "public", "videos")
 EL_API = "https://api.elevenlabs.io/v1"
 VOZ_PADRAO = "BY2YHOQTNuJ2oMUKv3Kg"
 SEP = "\n\n"          # separador entre cenas: vira pausa natural na locucao
-BLOCO = 1200
+BLOCO = int(os.environ.get("VSC_EL_BLOCO", "1200"))  # rede que derruba resposta grande: VSC_EL_BLOCO=220
 CTX_MAX = 300
 
 
@@ -125,8 +127,9 @@ def tts(key, voz, corpo):
             if e.code < 500 and e.code != 429:
                 sys.exit("ElevenLabs HTTP %d: %s" % (e.code, msg))
             ultimo = "HTTP %d: %s" % (e.code, msg)
-        except (urllib.error.URLError, TimeoutError) as e:
-            ultimo = str(e)
+        except (urllib.error.URLError, TimeoutError, http.client.HTTPException, ConnectionError) as e:
+            ultimo = "%s: %s" % (type(e).__name__, e)
+            time.sleep(3)
     sys.exit("ElevenLabs falhou 3x: %s" % ultimo)
 
 

@@ -37,6 +37,7 @@ Nunca recrie peça que já existe: confira a lista do kit abaixo antes de desenh
 | 20 | Amigo secreto da família | `AmigoSecreto3D.tsx` | `imagina-so-20-3d` | família na ceia, 1.0x, ~35 s, **sem CTA, loop** | tirou o próprio nome, tio do pavê, avó entrega, meia repetida, primo, papel de 50, vale-abraço |
 | 21 | Presente que realiza tudo que você fala | `PresenteMagico3D.tsx` | `imagina-so-21-3d` | formato A, 1.1x, ~36 s, **sem CTA, loop** | chuva de panetone, casa vira iglu, tio vira pavê, família some e volta |
 | 22 | E se a sua VÓ fosse dona do TikTok | `VoTikTok3D.tsx` | `imagina-so-22-3d` | formato B com a **vó** no controle, 1.0x, ~35 s, **sem CTA, loop** | sala do kit `laemcasa/Kit.tsx` (`Sala3D`, `Atores`), trono + celular gigante na parede, BOM DIA com girassóis (abre e fecha o loop), bolos caindo, piscina na sala, live às 5h, chuva de "Amém", marmita na cara, áudio de 4:00, tudo congela |
+| 24 | E se a sua MÃE te desse só 10 SEGUNDOS de CELULAR | `CelularDez3D.tsx` | `imagina-so-24-3d` | **1º no padrão novo (Skylox)**, 1.05x, ~45 s, **sem CTA, loop** | contador na tela o vídeo todo (`Contador`, vermelho no 4, verde no +10), cartão "SEGUNDO N", close no rosto com `exprSeq`, `Chave3D`, `VIVO`, quarto do `laemcasa/Kit.tsx` (`Quarto3D`), chefão de jogo (figurante `esc 2.4`), `Pizza3D` voando pela janela, multidão de figurantes, tela 2D do celular com botão "+10 SEGUNDOS", mãe voando em câmera lenta, pilhas de pratos |
 
 MP4 e texto do YouTube de cada um em `exportacoes/imagina-so/` (`imagina-so-NN-*.mp4`, `imagina-so-NN-youtube.txt`).
 Os EP07 a EP12 estão exportados e narrados; publicação confirmada no Studio em 27/11/2026. Do #10 vale a **v2** (`imagina-so-10-mae-motorista-uber-3d-v2.mp4`). Próximo número livre: **18**. #13 continua reservado e aguardando créditos. #14 V4 está narrado e exportado com o roteiro integral do usuário.
@@ -111,8 +112,10 @@ Aguarda `.env` com `ELEVENLABS_API_KEY` para narrar. Abertura: close na mãe `fu
 **#24 "E se a sua MÃE te desse só 10 SEGUNDOS de CELULAR? ⏰"** — versão nossa da estrutura do vídeo mais visto do Skylox
 (3,6 mi): contador na tela o vídeo todo, cada "segundo" uma conquista mais absurda, mãe volta no "Quatro…", botão "+10 segundos",
 preço = lavar a louça por 10 anos, "de novo não!" → contador volta a 0:10 (loop). Roteiro `docs/imagina-so-roteiro-24-10-segundos-celular.json`;
-plano visual cena a cena e o vídeo de referência destrinchado em `docs/imagina-so-modelo-skylox.md`. Contador = painel 2D local
-(cartão "SEGUNDO N" grande a cada troca, vira vermelho a partir do 4). Aguarda narração.
+plano visual cena a cena e o vídeo de referência destrinchado em `docs/imagina-so-modelo-skylox.md`.
+**Feito e exportado (04/12/2026)**: projeto `projetos/imagina-so-24-10-segundos-de-celular-mx8vo62t`, voz clonada "Luciano Original" + `eleven_v4`,
+`exportacoes/imagina-so/imagina-so-24-10-segundos-celular-3d.mp4` + `imagina-so-24-youtube.txt`. Próximo número livre: **25** (#23 parar o tempo ainda sem narração).
+Rede da empresa derruba resposta grande da ElevenLabs (`RemoteDisconnected`): narre com `VSC_EL_BLOCO=220 python ferramentas/narrar.py <id>`.
 
 ## Diretrizes de retenção (análise do canal, 26/11/2026)
 

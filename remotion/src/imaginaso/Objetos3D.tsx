@@ -836,3 +836,14 @@ export const ArCondicionado3D: React.FC<{ pos?: V3; esc?: number; ligado?: boole
     {ligado && [0, 1, 2].map((i) => <Caixa key={i} p={[-0.5 + i * 0.5, -0.5 - ((t * 1.5 + i * 0.3) % 1), 0.4]} s={[0.25, 0.04, 0.04]} cor="#bfe9ff" contorno={0} opacidade={0.7} sombra={false} />)}
   </group>
 );
+
+/** Pizza de bloco (deitada, frente +y): massa octogonal, queijo e calabresa. */
+export const Pizza3D: React.FC<{ pos?: V3; rot?: V3; esc?: number }> = ({ pos = [0, 0, 0], rot = [0, 0, 0], esc = 1 }) => (
+  <group position={pos} rotation={rot} scale={esc}>
+    {[0, Math.PI / 4].map((r) => <Caixa key={r} rot={[0, r, 0]} s={[1.1, 0.1, 1.1]} cor="#e8a85a" contorno={0.03} />)}
+    {[0, Math.PI / 4].map((r) => <Caixa key={`q${r}`} p={[0, 0.06, 0]} rot={[0, r, 0]} s={[0.92, 0.04, 0.92]} cor="#ffd86b" contorno={0} />)}
+    {[[0.25, 0.2], [-0.3, 0.1], [0.05, -0.32], [-0.1, 0.36], [0.33, -0.2], [-0.32, -0.25]].map(([x, z], i) => (
+      <Caixa key={i} p={[x, 0.1, z]} s={[0.17, 0.04, 0.17]} cor="#d62d3a" contorno={0.012} />
+    ))}
+  </group>
+);
