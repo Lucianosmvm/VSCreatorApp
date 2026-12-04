@@ -1,0 +1,19 @@
+{
+  "nome": "Imagina So 25 - 1 real por piscada",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"texto": "Você ganha 1 real cada vez que pisca.", "titulo": "R$ 1 POR PISCADA"},
+    {"texto": "Você piscou feito louco. Em 1 minuto, 300 reais."},
+    {"texto": "Em 1 hora, você comprou um videogame de cada cor."},
+    {"texto": "No primeiro dia, 10 mil reais. Sua mãe quase desmaiou."},
+    {"texto": "Aí ela fez uma regra: metade vai pra poupança."},
+    {"texto": "Você piscou tanto que o seu olho virou uva-passa."},
+    {"texto": "E descobriu o problema: dormindo, você não ganha nada."},
+    {"texto": "Então você parou de dormir. Um dia. Dois dias. Três dias."},
+    {"texto": "Você já tinha 1 milhão. E uma olheira até o queixo."},
+    {"texto": "E aí, a sua mãe sentou do seu lado, com cobertor e cafuné."},
+    {"texto": "Ela disse: nenhum dinheiro vale o seu sono, filho."},
+    {"texto": "Você dormiu 12 horas. E acordou com meio milhão na poupança."},
+    {"texto": "Aí você abriu o olho. E piscou."}
+  ]
+}

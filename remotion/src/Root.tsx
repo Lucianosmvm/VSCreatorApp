@@ -28,6 +28,7 @@ import { ImaginaSoNatal3D, NATAL_3D_DUR } from "./imaginaso/Natal3D";
 import { ImaginaSoExpressoes3D, EXPRESSOES_DUR } from "./imaginaso/Expressoes3D";
 import { ImaginaSoCelularDez3D, CELULAR_DEZ_DUR } from "./imaginaso/CelularDez3D";
 import { ImaginaSoPararTempo3D, PARAR_TEMPO_DUR } from "./imaginaso/PararTempo3D";
+import { ImaginaSoRealPiscada3D, REAL_PISCADA_DUR } from "./imaginaso/RealPiscada3D";
 import { ImaginaSoDinos3D, DINOS_3D_DUR } from "./imaginaso/Dinos3D";
 import { ImaginaSoProfessora3D, PROFESSORA_DUR } from "./imaginaso/MaeProfessora3D";
 import { ImaginaSoProfessoraV2Previa, PROFESSORA_V2_PREVIA_DUR } from "./imaginaso/MaeProfessoraV2";
@@ -84,6 +85,8 @@ export const Root: React.FC = () => (
     durationInFrames={Math.round(INTERNET_3D_DUR * 30)} />
   <Composition id="imagina-so-12-3d" component={ImaginaSoDinos3D} width={1080} height={1920} fps={30}
     durationInFrames={Math.round(DINOS_3D_DUR * 30)} />
+  <Composition id="imagina-so-25-3d" component={ImaginaSoRealPiscada3D} width={1080} height={1920} fps={30}
+    durationInFrames={Math.round(REAL_PISCADA_DUR * 30)} />
   <Composition id="imagina-so-23-3d" component={ImaginaSoPararTempo3D} width={1080} height={1920} fps={30}
     durationInFrames={Math.round(PARAR_TEMPO_DUR * 30)} />
   <Composition id="imagina-so-24-3d" component={ImaginaSoCelularDez3D} width={1080} height={1920} fps={30}

@@ -116,7 +116,13 @@ Comparação com o canal @SkyloxStory (3,6 mi no top; curtida/view 2–3× a nos
 preço = lavar a louça por 10 anos, "de novo não!" → contador volta a 0:10 (loop). Roteiro `docs/imagina-so-roteiro-24-10-segundos-celular.json`;
 plano visual cena a cena e o vídeo de referência destrinchado em `docs/imagina-so-modelo-skylox.md`.
 **Feito e exportado (04/12/2026)**: projeto `projetos/imagina-so-24-10-segundos-de-celular-mx8vo62t`, voz clonada "Luciano Original" + `eleven_v4`,
-`exportacoes/imagina-so/imagina-so-24-10-segundos-celular-3d.mp4` + `imagina-so-24-youtube.txt`. Próximo número livre: **25** (#23 e #24 prontos).
+`exportacoes/imagina-so/imagina-so-24-10-segundos-celular-3d.mp4` + `imagina-so-24-youtube.txt`. Próximo número livre: **25** → ver #25.
+**#25 "E se você ganhasse R$ 1 cada vez que PISCASSE? 👁️💰"** — contador de dinheiro fixo no topo (vira 💰 + 🐷 poupança na
+regra da mãe), "+R$ 1" a cada piscada, olho uva-passa, dias sem dormir, virada "E aí… a mãe sentou do seu lado" (cobertor + cafuné,
+céu rosa), dorme 12 h e acorda com meio milhão guardado; loop: abre o olho e pisca → R$ 0. Fonte `RealPiscada3D.tsx`, comp `imagina-so-25-3d`,
+roteiro `docs/imagina-so-roteiro-25-real-por-piscada.json`, projeto `projetos/imagina-so-25-1-real-por-piscada-mx98qo0q`.
+**Feito e exportado (04/12/2026)**: `exportacoes/imagina-so/imagina-so-25-real-por-piscada-3d.mp4` (46,1 s) + `imagina-so-25-youtube.txt`.
+Lição: popups "+R$" ficam abaixo do rosto (top ≥ 760); contador com `whiteSpace: nowrap`. Próximo número livre: **26** (#23, #24 e #25 prontos).
 Rede da empresa derruba resposta grande da ElevenLabs (`RemoteDisconnected`): narre com `VSC_EL_BLOCO=220 python ferramentas/narrar.py <id>`.
 
 ## Diretrizes de retenção (análise do canal, 26/11/2026)
