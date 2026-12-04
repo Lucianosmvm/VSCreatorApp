@@ -108,6 +108,12 @@ Comparação com o canal @SkyloxStory (3,6 mi no top; curtida/view 2–3× a nos
 → ensina o truque → regra "nunca contar pro seu pai" → o pai pisca e continua andando = loop com a cena 1).
 Aguarda `.env` com `ELEVENLABS_API_KEY` para narrar. Abertura: close na mãe `furiosa→choque→maniaca`, mundo congelado atrás.
 
+**#24 "E se a sua MÃE te desse só 10 SEGUNDOS de CELULAR? ⏰"** — versão nossa da estrutura do vídeo mais visto do Skylox
+(3,6 mi): contador na tela o vídeo todo, cada "segundo" uma conquista mais absurda, mãe volta no "Quatro…", botão "+10 segundos",
+preço = lavar a louça por 10 anos, "de novo não!" → contador volta a 0:10 (loop). Roteiro `docs/imagina-so-roteiro-24-10-segundos-celular.json`;
+plano visual cena a cena e o vídeo de referência destrinchado em `docs/imagina-so-modelo-skylox.md`. Contador = painel 2D local
+(cartão "SEGUNDO N" grande a cada troca, vira vermelho a partir do 4). Aguarda narração.
+
 ## Diretrizes de retenção (análise do canal, 26/11/2026)
 
 Vieram da análise de desempenho dos Shorts publicados (o usuário pediu para anotar). Valem para todo vídeo novo:

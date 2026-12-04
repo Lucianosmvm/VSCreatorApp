@@ -112,3 +112,49 @@ O que dá para copiar está abaixo, em ordem de impacto provável.
 4. Arco com virada "E aí…".
 5. Legenda com palavra-chave grande (A/B com a atual).
 6. Um vídeo de 45–50 s.
+
+## O vídeo top destrinchado: "What If MOM Gave You 10 Seconds of Roblox?" (3,6 mi, 50 s)
+
+Grades de 36 quadros (a cada 1,4 s), 04/12/2026. Só a estrutura; cenas e piadas do #24 são nossas.
+
+| Tempo | Contador | O que acontece |
+|---|---|---|
+| 0–7 s | 0:10 | Quarto à noite; mãe na porta com relógio: "10 segundos de jogo… depois CAMA" |
+| 7–10 s | 0:10 | Close do filho confiante: "10 segundos? você é speedrunner" + cartão "SEGUNDO 10" |
+| 11–14 s | 0:09 | Zera um percurso de 100 fases num pulo |
+| 15–18 s | 0:08 | Chefão aparece, K.O. num soco (POW!) |
+| 19–24 s | 0:08–0:07 | Chuva de 999.999.999 moedas → compra a loja inteira → item absurdo (vira torradeira) |
+| 25–31 s | 0:06–0:05 | Multidão comemorando, item lendário mais raro do jogo |
+| 32 s | 0:04 | **Corte para a mãe furiosa em close: "QUATRO…"** (contador fica vermelho) |
+| 33–37 s | 0:03 | Pânico; acha botão "+10 SEGUNDOS" ("MAIS TEMPO?!") |
+| 39–43 s | 0:02 | Mãe mergulha em câmera lenta para pegar o aparelho |
+| 44 s | 0:01 | "Compra concluída +10 SEGUNDOS" (ka-ching) |
+| 46 s | 0:01 | Mãe: "DE NOVO!" → mensagem de sistema → volta ao início (loop) |
+| 47–50 s | — | Tela de comentários digitando "LOOP" (CTA visual) |
+
+**Por que funciona:** relógio na tela o tempo todo (tensão + progresso), cada segundo = conquista maior e mais absurda
+(fantasia de poder), a mãe interrompe aos 64% com contagem regressiva falada, a saída é um "hack" de última hora,
+e o fim reabre a história (loop perfeito). Cartão grande "SEGUNDO N" a cada troca.
+
+## #24 — nossa versão: "E se a sua MÃE te desse só 10 SEGUNDOS de CELULAR? ⏰"
+
+Roteiro: `docs/imagina-so-roteiro-24-10-segundos-celular.json` (13 cenas, ~45 s). Universo trocado (celular antes de dormir,
+realidade brasileira), conquistas nossas e o pagamento vira a piada da casa: **lavar a louça**. Sem marcas desenhadas.
+
+| # | Fala | Na tela (padrão novo: close, expressões, VIVO, Chave3D) | Contador |
+|---|---|---|---|
+| 1 | Sua mãe te deu 10 segundos de celular. E depois, cama. | Close mãe na porta `furiosa→desconfiada`, segurando `Relogio3D`; quarto `VIVO.ceuRoxo` | 0:10 |
+| 2 | 10 segundos? Pra você, isso é uma eternidade. | Close filho `orgulhosa→maniaca`, estala os dedos; cartão "SEGUNDO 10" | 0:10 |
+| 3 | No segundo 9, você respondeu 300 mensagens do grupo da família. | Dedos turbo, `Celular3D` soltando fumaça, balões voando, `Sobe3D` "300" | 0:09 |
+| 4 | No 8, assistiu 47 vídeos de gatinho. | Vídeos girando na tela do celular, filho `apaixonada` + `bochecha` | 0:08 |
+| 5 | No 7, zerou o jogo inteiro. Chefão final, um soco só. | Dentro do jogo de bloco: chefão gigante, soco, `Explosao3D`, "K.O." | 0:07 |
+| 6 | No 6, pediu uma pizza. Ela chegou voando pela janela. | Pizza atravessa a janela e cai na mão; filho `choque` | 0:06 |
+| 7 | No 5, você virou famoso. 1 milhão de seguidores no quintal. | Plano aberto de cima: multidão de figurantes no quintal, `Brilhos`, contador "1.000.000" | 0:05 |
+| 8 | Aí, a sua mãe voltou. Quatro... | **Corte seco** para close mãe `furiosa` + chinelo dourado; contador vira vermelho, som grave | 0:04 |
+| 9 | Três... Você achou um botão: mais 10 segundos. | Close filho `choque`+`suor`; botão brilhante na tela "+10 SEGUNDOS" | 0:03 |
+| 10 | Dois... Ela pulou em câmera lenta pra pegar o celular. | Mãe voando na horizontal em câmera lenta, cabelo ao vento; filho `estrabica` | 0:02 |
+| 11 | Um... Você apertou. Comprado! | Dedo no botão, `Flash`, "COMPRADO ✓" com plim | 0:01 |
+| 12 | Preço: lavar a louça. Por 10 anos. | Pilha de pratos até o teto (`Pia3D`), filho `chorando` + `lagrimas` | 0:01 |
+| 13 | E a sua mãe gritou: de novo não! | Mãe caída no chão `tonta`; contador volta a **0:10** → mesmo quadro da cena 1 (loop) | 0:10 |
+
+Descrição: "🔁 Comenta LOOP se você assistiu mais de uma vez" + "💬 O que VOCÊ faria em 10 segundos de celular?".

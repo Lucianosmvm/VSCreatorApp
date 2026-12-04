@@ -1,0 +1,19 @@
+{
+  "nome": "Imagina So 24 - 10 segundos de celular",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"texto": "Sua mãe te deu 10 segundos de celular. E depois, cama.", "titulo": "10 SEGUNDOS"},
+    {"texto": "10 segundos? Pra você, isso é uma eternidade."},
+    {"texto": "No segundo 9, você respondeu 300 mensagens do grupo da família."},
+    {"texto": "No 8, assistiu 47 vídeos de gatinho."},
+    {"texto": "No 7, zerou o jogo inteiro. Chefão final, um soco só."},
+    {"texto": "No 6, pediu uma pizza. Ela chegou voando pela janela."},
+    {"texto": "No 5, você virou famoso. 1 milhão de seguidores no quintal."},
+    {"texto": "Aí, a sua mãe voltou. Quatro..."},
+    {"texto": "Três... Você achou um botão: mais 10 segundos."},
+    {"texto": "Dois... Ela pulou em câmera lenta pra pegar o celular."},
+    {"texto": "Um... Você apertou. Comprado!"},
+    {"texto": "Preço: lavar a louça. Por 10 anos."},
+    {"texto": "E a sua mãe gritou: de novo não!"}
+  ]
+}
