@@ -1,0 +1,449 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1920x1080",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "48",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Lá em Casa EP03 - Sem internet",
+ "frames": [
+  {
+   "id": "fmx8ynbyw-0",
+   "prompt": "",
+   "text": "Não, não, não! A internet caiu!",
+   "narration": "",
+   "quem": "davi",
+   "pausa": 0.4,
+   "nota": "QUADRO 0: close no rosto do Davi no quarto, ícone de Wi-Fi do celular apagando; relógio do dia na tela: 08:00; expressão choque→chorando→furiosa"
+  },
+  {
+   "id": "fmx8ynbyw-1",
+   "prompt": "",
+   "text": "Ótimo. Hoje é dia de família.",
+   "narration": "",
+   "quem": "mae",
+   "nota": "cozinha, mãe tomando café com coroa, sorriso orgulhosa"
+  },
+  {
+   "id": "fmx8ynbyw-2",
+   "prompt": "",
+   "text": "Um dia inteiro? Sem internet? Eu não sobrevivo até o almoço!",
+   "narration": "",
+   "quem": "davi",
+   "nota": "close Davi, tonta, joelhos no chão"
+  },
+  {
+   "id": "fmx8ynbyw-3",
+   "prompt": "",
+   "text": "Calma que eu resolvo.",
+   "narration": "",
+   "quem": "pai",
+   "pausa": 1.0,
+   "nota": "pai na frente do roteador, estala os dedos"
+  },
+  {
+   "id": "fmx8ynbyw-4",
+   "prompt": "",
+   "text": "Lá em casa! Episódio três: sem internet!",
+   "narration": "",
+   "quem": "narrador",
+   "pausa": 1.4,
+   "nota": "vinheta"
+  },
+  {
+   "id": "fmx8ynbyw-5",
+   "prompt": "",
+   "text": "Desliga, espera dez segundos, liga de novo. Sempre funciona.",
+   "narration": "",
+   "quem": "pai",
+   "pausa": 1.2,
+   "nota": "08:30; contador TENTATIVA 1, 2, 3 subindo rápido"
+  },
+  {
+   "id": "fmx8ynbyw-6",
+   "prompt": "",
+   "text": "Tentativa quarenta e sete. Agora vai.",
+   "narration": "",
+   "quem": "pai",
+   "pausa": 0.8,
+   "nota": "contador 47; roteador soltando fumaça"
+  },
+  {
+   "id": "fmx8ynbyw-7",
+   "prompt": "",
+   "text": "Jorge, você queimou o roteador.",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmx8ynbyw-8",
+   "prompt": "",
+   "text": "Eu não queimei. Eu aposentei ele.",
+   "narration": "",
+   "quem": "pai",
+   "pausa": 0.6,
+   "nota": "pai cobre o roteador com um paninho, cara de orgulhosa"
+  },
+  {
+   "id": "fmx8ynbyw-9",
+   "prompt": "",
+   "text": "Tudo bem. Eu tenho um plano. Isso não tem como dar errado.",
+   "narration": "",
+   "quem": "davi",
+   "nota": "Davi com panela na cabeça e antena de cabide"
+  },
+  {
+   "id": "fmx8ynbyw-10",
+   "prompt": "",
+   "text": "Se eu subir no telhado, eu pego o Wi-Fi do vizinho.",
+   "narration": "",
+   "quem": "davi",
+   "pausa": 1.6,
+   "nota": "Davi no telhado se equilibrando; uma barrinha de sinal aparece"
+  },
+  {
+   "id": "fmx8ynbyw-11",
+   "prompt": "",
+   "text": "Uma barrinha! Uma barrinha!",
+   "narration": "",
+   "quem": "davi",
+   "pausa": 1.0,
+   "nota": "pombo pousa na antena e a barrinha some"
+  },
+  {
+   "id": "fmx8ynbyw-12",
+   "prompt": "",
+   "text": "Sai daí, pombo! Você tá roubando o meu sinal!",
+   "narration": "",
+   "quem": "davi",
+   "pausa": 0.8,
+   "nota": "pombo encara o Davi, desconfiada"
+  },
+  {
+   "id": "fmx8ynbyw-13",
+   "prompt": "",
+   "text": "Meu Deus! Como é que eu vou mandar bom dia pro grupo da família?",
+   "narration": "",
+   "quem": "avo",
+   "nota": "10:00; vó na cadeira de balanço com o celular apagado"
+  },
+  {
+   "id": "fmx8ynbyw-14",
+   "prompt": "",
+   "text": "Vou entregar pessoalmente.",
+   "narration": "",
+   "quem": "avo",
+   "pausa": 1.6,
+   "nota": "vó sai pela rua com uma cesta de girassóis"
+  },
+  {
+   "id": "fmx8ynbyw-15",
+   "prompt": "",
+   "text": "Bom dia! Bom dia! Deus abençoe! Bom dia!",
+   "narration": "",
+   "quem": "avo",
+   "pausa": 1.0,
+   "nota": "vó entrega girassol de porta em porta; o cachorro do vizinho também ganha um"
+  },
+  {
+   "id": "fmx8ynbyw-16",
+   "prompt": "",
+   "text": "Cheguei! Vim usar a internet de vocês.",
+   "narration": "",
+   "quem": "tio",
+   "nota": "11:00; tio entra pela porta com um notebook"
+  },
+  {
+   "id": "fmx8ynbyw-17",
+   "prompt": "",
+   "text": "A internet caiu, Nando.",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmx8ynbyw-18",
+   "prompt": "",
+   "text": "Então eu vim almoçar. É pavê ou pacumê?",
+   "narration": "",
+   "quem": "tio",
+   "pausa": 1.0,
+   "nota": "ninguém ri; grilo"
+  },
+  {
+   "id": "fmx8ynbyw-19",
+   "prompt": "",
+   "text": "Tenho uma nova. Por que o Wi-Fi não foi na festa? Porque não tinha conexão.",
+   "narration": "",
+   "quem": "tio",
+   "pausa": 1.4,
+   "nota": "silêncio total, só o grilo; a vó ri sozinha"
+  },
+  {
+   "id": "fmx8ynbyw-20",
+   "prompt": "",
+   "text": "Mãe, eu tô entediado. Eu vou morrer de tédio.",
+   "narration": "",
+   "quem": "davi",
+   "nota": "13:00; Davi deitado no chão da sala, olhos de estrábico"
+  },
+  {
+   "id": "fmx8ynbyw-21",
+   "prompt": "",
+   "text": "Ótimo. Vai arrumar o seu quarto.",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmx8ynbyw-22",
+   "prompt": "",
+   "text": "Peraí! Eu tô sentindo a internet voltar!",
+   "narration": "",
+   "quem": "davi",
+   "pausa": 1.2,
+   "nota": "Davi foge correndo pela casa com o celular pro alto"
+  },
+  {
+   "id": "fmx8ynbyw-23",
+   "prompt": "",
+   "text": "Já sei! Sinal de fumaça, igual os antigos!",
+   "narration": "",
+   "quem": "pai",
+   "pausa": 1.6,
+   "nota": "quintal; a fumaça da churrasqueira sai em formato de Wi-Fi"
+  },
+  {
+   "id": "fmx8ynbyw-24",
+   "prompt": "",
+   "text": "Jorge, isso é desculpa pra fazer churrasco.",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmx8ynbyw-25",
+   "prompt": "",
+   "text": "E tá funcionando.",
+   "narration": "",
+   "quem": "pai",
+   "pausa": 0.8,
+   "nota": "picanha na grelha; o tio já está do lado com o garfo"
+  },
+  {
+   "id": "fmx8ynbyw-26",
+   "prompt": "",
+   "text": "Vó, o que você fazia quando não tinha internet?",
+   "narration": "",
+   "quem": "davi",
+   "nota": "15:00; sala"
+  },
+  {
+   "id": "fmx8ynbyw-27",
+   "prompt": "",
+   "text": "A gente brincava, menino. De verdade.",
+   "narration": "",
+   "quem": "avo",
+   "nota": "vó tira uma caixa de jogos do armário, brilhos"
+  },
+  {
+   "id": "fmx8ynbyw-28",
+   "prompt": "",
+   "text": "Dominó, baralho, e o mais perigoso de todos: o jogo do banco.",
+   "narration": "",
+   "quem": "avo",
+   "pausa": 1.0,
+   "nota": "trovão dramático em cima do tabuleiro"
+  },
+  {
+   "id": "fmx8ynbyw-29",
+   "prompt": "",
+   "text": "Eu sou o banco!",
+   "narration": "",
+   "quem": "tio"
+  },
+  {
+   "id": "fmx8ynbyw-30",
+   "prompt": "",
+   "text": "Você não é o banco, Nando. Da última vez sumiu dinheiro.",
+   "narration": "",
+   "quem": "mae",
+   "pausa": 0.8,
+   "nota": "tio esconde notas de papel na manga"
+  },
+  {
+   "id": "fmx8ynbyw-31",
+   "prompt": "",
+   "text": "Comprei a rua mais cara do tabuleiro! Isso não tem como dar errado.",
+   "narration": "",
+   "quem": "davi",
+   "pausa": 0.6,
+   "nota": "17:00; todos no chão da sala em volta do tabuleiro"
+  },
+  {
+   "id": "fmx8ynbyw-32",
+   "prompt": "",
+   "text": "Caiu na prisão, filho.",
+   "narration": "",
+   "quem": "pai",
+   "nota": "dado gigante rolando"
+  },
+  {
+   "id": "fmx8ynbyw-33",
+   "prompt": "",
+   "text": "Como assim? Eu nem joguei ainda!",
+   "narration": "",
+   "quem": "davi",
+   "pausa": 1.0,
+   "nota": "Davi atrás de grades de papelão"
+  },
+  {
+   "id": "fmx8ynbyw-34",
+   "prompt": "",
+   "text": "Deixa o menino!",
+   "narration": "",
+   "quem": "avo",
+   "pausa": 0.8,
+   "nota": "vó arranca as grades; a mãe cruza os braços"
+  },
+  {
+   "id": "fmx8ynbyw-35",
+   "prompt": "",
+   "text": "Mãe, regra é regra.",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmx8ynbyw-36",
+   "prompt": "",
+   "text": "Eu sou a vó. A vó não segue regra.",
+   "narration": "",
+   "quem": "avo",
+   "pausa": 1.0,
+   "nota": "vó põe óculos escuros; o tio aplaude"
+  },
+  {
+   "id": "fmx8ynbyw-37",
+   "prompt": "",
+   "text": "E aí, passou a tarde. Passou a noite. E ninguém olhou o relógio.",
+   "narration": "",
+   "quem": "narrador",
+   "pausa": 2.4,
+   "nota": "VIRADA: montagem — família rindo, Davi e o pai jogando bola, vó ensinando baralho, tio perdendo; relógio pula 18:00, 20:00, 22:00"
+  },
+  {
+   "id": "fmx8ynbyw-38",
+   "prompt": "",
+   "text": "Mãe, hoje foi o melhor dia.",
+   "narration": "",
+   "quem": "davi",
+   "nota": "quintal à noite, todos deitados olhando as estrelas"
+  },
+  {
+   "id": "fmx8ynbyw-39",
+   "prompt": "",
+   "text": "Viu? Nem precisou de internet.",
+   "narration": "",
+   "quem": "mae",
+   "pausa": 2.0,
+   "nota": "PLIM: o Wi-Fi volta, todos os celulares acendem… e ninguém olha"
+  },
+  {
+   "id": "fmx8ynbyw-40",
+   "prompt": "",
+   "text": "Ué. A internet voltou.",
+   "narration": "",
+   "quem": "pai"
+  },
+  {
+   "id": "fmx8ynbyw-41",
+   "prompt": "",
+   "text": "Deixa. Amanhã eu vejo.",
+   "narration": "",
+   "quem": "davi",
+   "pausa": 1.0,
+   "nota": "Davi vira o celular pra baixo; todo mundo sorri"
+  },
+  {
+   "id": "fmx8ynbyw-42",
+   "prompt": "",
+   "text": "Rosa, que cabo é esse no seu bolso?",
+   "narration": "",
+   "quem": "tio",
+   "nota": "zoom no bolso do avental da mãe: o cabo do roteador"
+  },
+  {
+   "id": "fmx8ynbyw-43",
+   "prompt": "",
+   "text": "Que cabo?",
+   "narration": "",
+   "quem": "mae",
+   "pausa": 0.8,
+   "nota": "mãe esconde o cabo, sorriso desconfiada"
+  },
+  {
+   "id": "fmx8ynbyw-44",
+   "prompt": "",
+   "text": "Então não fui eu que queimei o roteador?",
+   "narration": "",
+   "quem": "pai"
+  },
+  {
+   "id": "fmx8ynbyw-45",
+   "prompt": "",
+   "text": "Queimou sim, Jorge. Mas antes eu já tinha tirado o cabo.",
+   "narration": "",
+   "quem": "mae",
+   "pausa": 0.8
+  },
+  {
+   "id": "fmx8ynbyw-46",
+   "prompt": "",
+   "text": "Amanhã tem mais. Dia de família.",
+   "narration": "",
+   "quem": "mae",
+   "pausa": 0.6,
+   "nota": "mãe pisca pra câmera e puxa o cabo do roteador de novo"
+  },
+  {
+   "id": "fmx8ynbyw-47",
+   "prompt": "",
+   "text": "Não, não, não! A internet caiu!",
+   "narration": "",
+   "quem": "davi",
+   "pausa": 0.6,
+   "nota": "LOOP: o mesmo close da abertura, relógio volta para 08:00"
+  }
+ ],
+ "salvoEm": "2026-12-04T12:29:12.000Z"
+}

@@ -14,6 +14,7 @@ export type Ator = {
   bracoE?: [number, number]; bracoD?: [number, number]; pernaE?: number; pernaD?: number; cabeca?: [number, number];
   segura?: React.ReactNode; seguraE?: React.ReactNode; coroa?: boolean; olhosBrilho?: number; gelo?: boolean;
   casaco?: boolean; avental?: boolean; boca?: number; pele?: string; rot?: V3;
+  suor?: number; lagrimas?: number; bochecha?: number; // 0..1 (expressões novas do padrão Skylox)
   extra?: Record<string, unknown>; // props extras do Boneco3D (noel, gorro, disfarce, oculos...)
 };
 
@@ -45,7 +46,7 @@ export const Atores: React.FC<{ atores: Ator[]; t: number; falando: (q: string) 
         <group key={a.quem} position={a.pos} rotation={a.rot ?? [0, 0, 0]}>
           <Boneco3D tipo={base.tipo} {...base.extra} rotY={a.rotY ?? 0} esc={a.esc ?? (fig ? 0.72 : 1)} expr={a.expr ?? "feliz"}
             bracoE={a.bracoE} bracoD={a.bracoD} pernaE={a.pernaE} pernaD={a.pernaD} cabeca={a.cabeca} segura={a.segura} seguraE={a.seguraE}
-            coroa={a.coroa} olhosBrilho={a.olhosBrilho} gelo={a.gelo} pele={a.pele} boca={boca} {...(a.extra ?? {})}
+            coroa={a.coroa} suor={a.suor} lagrimas={a.lagrimas} bochecha={a.bochecha} olhosBrilho={a.olhosBrilho} gelo={a.gelo} pele={a.pele} boca={boca} {...(a.extra ?? {})}
             {...(a.casaco !== undefined ? { casaco: a.casaco } : {})} {...(a.avental !== undefined ? { avental: a.avental } : {})} />
         </group>
       );

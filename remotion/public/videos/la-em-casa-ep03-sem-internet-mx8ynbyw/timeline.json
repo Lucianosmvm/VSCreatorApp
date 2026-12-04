@@ -1,0 +1,2027 @@
+{
+ "fps": 24,
+ "largura": 1920,
+ "altura": 1080,
+ "duracao": 192.4,
+ "projeto": {
+  "id": "la-em-casa-ep03-sem-internet-mx8ynbyw",
+  "nome": "Lá em Casa EP03 - Sem internet"
+ },
+ "legenda": {
+  "pos": 80,
+  "estilo": "outline"
+ },
+ "cenas": [
+  {
+   "inicio": 0.0,
+   "dur": 3.54,
+   "fala": 2.96,
+   "janela": 0,
+   "texto": "Não, não, não! A internet caiu!",
+   "quem": "davi",
+   "pausa": 0.4,
+   "palavras": [
+    {
+     "w": "Não,",
+     "t": 0.0
+    },
+    {
+     "w": "não,",
+     "t": 0.56
+    },
+    {
+     "w": "não!",
+     "t": 0.8
+    },
+    {
+     "w": "A",
+     "t": 1.52
+    },
+    {
+     "w": "internet",
+     "t": 1.88
+    },
+    {
+     "w": "caiu!",
+     "t": 2.24
+    }
+   ],
+   "audio": "cena_000.wav",
+   "nota": "QUADRO 0: close no rosto do Davi no quarto, ícone de Wi-Fi do celular apagando; relógio do dia na tela: 08:00; expressão choque→chorando→furiosa"
+  },
+  {
+   "inicio": 3.54,
+   "dur": 2.74,
+   "fala": 2.56,
+   "janela": 0,
+   "texto": "Ótimo. Hoje é dia de família.",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Ótimo.",
+     "t": 0.0
+    },
+    {
+     "w": "Hoje",
+     "t": 0.96
+    },
+    {
+     "w": "é",
+     "t": 1.2
+    },
+    {
+     "w": "dia",
+     "t": 1.36
+    },
+    {
+     "w": "de",
+     "t": 1.52
+    },
+    {
+     "w": "família.",
+     "t": 1.64
+    }
+   ],
+   "audio": "cena_001.wav",
+   "nota": "cozinha, mãe tomando café com coroa, sorriso orgulhosa"
+  },
+  {
+   "inicio": 6.28,
+   "dur": 5.38,
+   "fala": 5.2,
+   "janela": 0,
+   "texto": "Um dia inteiro? Sem internet? Eu não sobrevivo até o almoço!",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Um",
+     "t": 0.0
+    },
+    {
+     "w": "dia",
+     "t": 0.24
+    },
+    {
+     "w": "inteiro?",
+     "t": 0.48
+    },
+    {
+     "w": "Sem",
+     "t": 1.6
+    },
+    {
+     "w": "internet?",
+     "t": 1.76
+    },
+    {
+     "w": "Eu",
+     "t": 2.92
+    },
+    {
+     "w": "não",
+     "t": 3.04
+    },
+    {
+     "w": "sobrevivo",
+     "t": 3.2
+    },
+    {
+     "w": "até",
+     "t": 3.92
+    },
+    {
+     "w": "o",
+     "t": 4.107
+    },
+    {
+     "w": "almoço!",
+     "t": 4.16
+    }
+   ],
+   "audio": "cena_002.wav",
+   "nota": "close Davi, tonta, joelhos no chão"
+  },
+  {
+   "inicio": 11.66,
+   "dur": 2.78,
+   "fala": 1.6,
+   "janela": 0,
+   "texto": "Calma que eu resolvo.",
+   "quem": "pai",
+   "pausa": 1.0,
+   "palavras": [
+    {
+     "w": "Calma",
+     "t": 0.0
+    },
+    {
+     "w": "que",
+     "t": 0.4
+    },
+    {
+     "w": "eu",
+     "t": 0.48
+    },
+    {
+     "w": "resolvo.",
+     "t": 0.56
+    }
+   ],
+   "audio": "cena_003.wav",
+   "nota": "pai na frente do roteador, estala os dedos"
+  },
+  {
+   "inicio": 14.44,
+   "dur": 5.18,
+   "fala": 3.6,
+   "janela": 0,
+   "texto": "Lá em casa! Episódio três: sem internet!",
+   "quem": "narrador",
+   "pausa": 1.4,
+   "palavras": [
+    {
+     "w": "Lá",
+     "t": 0.0
+    },
+    {
+     "w": "em",
+     "t": 0.16
+    },
+    {
+     "w": "casa!",
+     "t": 0.32
+    },
+    {
+     "w": "Episódio",
+     "t": 1.12
+    },
+    {
+     "w": "três:",
+     "t": 1.68
+    },
+    {
+     "w": "sem",
+     "t": 2.32
+    },
+    {
+     "w": "internet!",
+     "t": 3.04
+    }
+   ],
+   "audio": "cena_004.wav",
+   "nota": "vinheta"
+  },
+  {
+   "inicio": 19.62,
+   "dur": 6.42,
+   "fala": 5.04,
+   "janela": 0,
+   "texto": "Desliga, espera dez segundos, liga de novo. Sempre funciona.",
+   "quem": "pai",
+   "pausa": 1.2,
+   "palavras": [
+    {
+     "w": "Desliga,",
+     "t": 0.0
+    },
+    {
+     "w": "espera",
+     "t": 1.08
+    },
+    {
+     "w": "dez",
+     "t": 1.56
+    },
+    {
+     "w": "segundos,",
+     "t": 1.8
+    },
+    {
+     "w": "liga",
+     "t": 2.72
+    },
+    {
+     "w": "de",
+     "t": 2.96
+    },
+    {
+     "w": "novo.",
+     "t": 3.04
+    },
+    {
+     "w": "Sempre",
+     "t": 3.76
+    },
+    {
+     "w": "funciona.",
+     "t": 4.16
+    }
+   ],
+   "audio": "cena_005.wav",
+   "nota": "08:30; contador TENTATIVA 1, 2, 3 subindo rápido"
+  },
+  {
+   "inicio": 26.04,
+   "dur": 3.78,
+   "fala": 2.8,
+   "janela": 0,
+   "texto": "Tentativa quarenta e sete. Agora vai.",
+   "quem": "pai",
+   "pausa": 0.8,
+   "palavras": [
+    {
+     "w": "Tentativa",
+     "t": 0.0
+    },
+    {
+     "w": "quarenta",
+     "t": 0.64
+    },
+    {
+     "w": "e",
+     "t": 1.04
+    },
+    {
+     "w": "sete.",
+     "t": 1.2
+    },
+    {
+     "w": "Agora",
+     "t": 1.92
+    },
+    {
+     "w": "vai.",
+     "t": 2.427
+    }
+   ],
+   "audio": "cena_006.wav",
+   "nota": "contador 47; roteador soltando fumaça"
+  },
+  {
+   "inicio": 29.82,
+   "dur": 2.98,
+   "fala": 2.8,
+   "janela": 0,
+   "texto": "Jorge, você queimou o roteador.",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Jorge,",
+     "t": 0.0
+    },
+    {
+     "w": "você",
+     "t": 0.8
+    },
+    {
+     "w": "queimou",
+     "t": 1.12
+    },
+    {
+     "w": "o",
+     "t": 1.6
+    },
+    {
+     "w": "roteador.",
+     "t": 1.68
+    }
+   ],
+   "audio": "cena_007.wav"
+  },
+  {
+   "inicio": 32.8,
+   "dur": 3.9,
+   "fala": 3.12,
+   "janela": 0,
+   "texto": "Eu não queimei. Eu aposentei ele.",
+   "quem": "pai",
+   "pausa": 0.6,
+   "palavras": [
+    {
+     "w": "Eu",
+     "t": 0.0
+    },
+    {
+     "w": "não",
+     "t": 0.187
+    },
+    {
+     "w": "queimei.",
+     "t": 0.32
+    },
+    {
+     "w": "Eu",
+     "t": 1.28
+    },
+    {
+     "w": "aposentei",
+     "t": 1.56
+    },
+    {
+     "w": "ele.",
+     "t": 2.32
+    }
+   ],
+   "audio": "cena_008.wav",
+   "nota": "pai cobre o roteador com um paninho, cara de orgulhosa"
+  },
+  {
+   "inicio": 36.7,
+   "dur": 4.66,
+   "fala": 4.48,
+   "janela": 0,
+   "texto": "Tudo bem. Eu tenho um plano. Isso não tem como dar errado.",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Tudo",
+     "t": 0.0
+    },
+    {
+     "w": "bem.",
+     "t": 0.28
+    },
+    {
+     "w": "Eu",
+     "t": 0.96
+    },
+    {
+     "w": "tenho",
+     "t": 1.2
+    },
+    {
+     "w": "um",
+     "t": 1.36
+    },
+    {
+     "w": "plano.",
+     "t": 1.6
+    },
+    {
+     "w": "Isso",
+     "t": 2.32
+    },
+    {
+     "w": "não",
+     "t": 2.64
+    },
+    {
+     "w": "tem",
+     "t": 2.96
+    },
+    {
+     "w": "como",
+     "t": 3.2
+    },
+    {
+     "w": "dar",
+     "t": 3.44
+    },
+    {
+     "w": "errado.",
+     "t": 3.6
+    }
+   ],
+   "audio": "cena_009.wav",
+   "nota": "Davi com panela na cabeça e antena de cabide"
+  },
+  {
+   "inicio": 41.36,
+   "dur": 5.3,
+   "fala": 3.52,
+   "janela": 0,
+   "texto": "Se eu subir no telhado, eu pego o Wi-Fi do vizinho.",
+   "quem": "davi",
+   "pausa": 1.6,
+   "palavras": [
+    {
+     "w": "Se",
+     "t": 0.0
+    },
+    {
+     "w": "eu",
+     "t": 0.16
+    },
+    {
+     "w": "subir",
+     "t": 0.44
+    },
+    {
+     "w": "no",
+     "t": 0.72
+    },
+    {
+     "w": "telhado,",
+     "t": 0.88
+    },
+    {
+     "w": "eu",
+     "t": 1.68
+    },
+    {
+     "w": "pego",
+     "t": 1.84
+    },
+    {
+     "w": "o",
+     "t": 2.04
+    },
+    {
+     "w": "Wi-Fi",
+     "t": 2.16
+    },
+    {
+     "w": "do",
+     "t": 2.6
+    },
+    {
+     "w": "vizinho.",
+     "t": 2.72
+    }
+   ],
+   "audio": "cena_010.wav",
+   "nota": "Davi no telhado se equilibrando; uma barrinha de sinal aparece"
+  },
+  {
+   "inicio": 46.66,
+   "dur": 3.66,
+   "fala": 2.48,
+   "janela": 0,
+   "texto": "Uma barrinha! Uma barrinha!",
+   "quem": "davi",
+   "pausa": 1.0,
+   "palavras": [
+    {
+     "w": "Uma",
+     "t": 0.0
+    },
+    {
+     "w": "barrinha!",
+     "t": 0.28
+    },
+    {
+     "w": "Uma",
+     "t": 1.12
+    },
+    {
+     "w": "barrinha!",
+     "t": 1.32
+    }
+   ],
+   "audio": "cena_011.wav",
+   "nota": "pombo pousa na antena e a barrinha some"
+  },
+  {
+   "inicio": 50.32,
+   "dur": 4.34,
+   "fala": 3.36,
+   "janela": 0,
+   "texto": "Sai daí, pombo! Você tá roubando o meu sinal!",
+   "quem": "davi",
+   "pausa": 0.8,
+   "palavras": [
+    {
+     "w": "Sai",
+     "t": 0.0
+    },
+    {
+     "w": "daí,",
+     "t": 0.36
+    },
+    {
+     "w": "pombo!",
+     "t": 0.68
+    },
+    {
+     "w": "Você",
+     "t": 1.4
+    },
+    {
+     "w": "tá",
+     "t": 1.6
+    },
+    {
+     "w": "roubando",
+     "t": 1.8
+    },
+    {
+     "w": "o",
+     "t": 2.18
+    },
+    {
+     "w": "meu",
+     "t": 2.22
+    },
+    {
+     "w": "sinal!",
+     "t": 2.4
+    }
+   ],
+   "audio": "cena_012.wav",
+   "nota": "pombo encara o Davi, desconfiada"
+  },
+  {
+   "inicio": 54.66,
+   "dur": 4.74,
+   "fala": 4.56,
+   "janela": 0,
+   "texto": "Meu Deus! Como é que eu vou mandar bom dia pro grupo da família?",
+   "quem": "avo",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Meu",
+     "t": 0.0
+    },
+    {
+     "w": "Deus!",
+     "t": 0.48
+    },
+    {
+     "w": "Como",
+     "t": 1.56
+    },
+    {
+     "w": "é",
+     "t": 1.72
+    },
+    {
+     "w": "que",
+     "t": 1.8
+    },
+    {
+     "w": "eu",
+     "t": 1.88
+    },
+    {
+     "w": "vou",
+     "t": 2.0
+    },
+    {
+     "w": "mandar",
+     "t": 2.2
+    },
+    {
+     "w": "bom",
+     "t": 2.48
+    },
+    {
+     "w": "dia",
+     "t": 2.72
+    },
+    {
+     "w": "pro",
+     "t": 3.04
+    },
+    {
+     "w": "grupo",
+     "t": 3.2
+    },
+    {
+     "w": "da",
+     "t": 3.52
+    },
+    {
+     "w": "família?",
+     "t": 3.64
+    }
+   ],
+   "audio": "cena_013.wav",
+   "nota": "10:00; vó na cadeira de balanço com o celular apagado"
+  },
+  {
+   "inicio": 59.4,
+   "dur": 4.1,
+   "fala": 2.32,
+   "janela": 0,
+   "texto": "Vou entregar pessoalmente.",
+   "quem": "avo",
+   "pausa": 1.6,
+   "palavras": [
+    {
+     "w": "Vou",
+     "t": 0.0
+    },
+    {
+     "w": "entregar",
+     "t": 0.24
+    },
+    {
+     "w": "pessoalmente.",
+     "t": 0.88
+    }
+   ],
+   "audio": "cena_014.wav",
+   "nota": "vó sai pela rua com uma cesta de girassóis"
+  },
+  {
+   "inicio": 63.5,
+   "dur": 5.98,
+   "fala": 4.8,
+   "janela": 0,
+   "texto": "Bom dia! Bom dia! Deus abençoe! Bom dia!",
+   "quem": "avo",
+   "pausa": 1.0,
+   "palavras": [
+    {
+     "w": "Bom",
+     "t": 0.0
+    },
+    {
+     "w": "dia!",
+     "t": 0.32
+    },
+    {
+     "w": "Bom",
+     "t": 1.24
+    },
+    {
+     "w": "dia!",
+     "t": 1.52
+    },
+    {
+     "w": "Deus",
+     "t": 2.4
+    },
+    {
+     "w": "abençoe!",
+     "t": 2.64
+    },
+    {
+     "w": "Bom",
+     "t": 3.84
+    },
+    {
+     "w": "dia!",
+     "t": 4.08
+    }
+   ],
+   "audio": "cena_015.wav",
+   "nota": "vó entrega girassol de porta em porta; o cachorro do vizinho também ganha um"
+  },
+  {
+   "inicio": 69.48,
+   "dur": 3.06,
+   "fala": 2.88,
+   "janela": 0,
+   "texto": "Cheguei! Vim usar a internet de vocês.",
+   "quem": "tio",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Cheguei!",
+     "t": 0.0
+    },
+    {
+     "w": "Vim",
+     "t": 0.8
+    },
+    {
+     "w": "usar",
+     "t": 1.04
+    },
+    {
+     "w": "a",
+     "t": 1.227
+    },
+    {
+     "w": "internet",
+     "t": 1.28
+    },
+    {
+     "w": "de",
+     "t": 1.84
+    },
+    {
+     "w": "vocês.",
+     "t": 1.92
+    }
+   ],
+   "audio": "cena_016.wav",
+   "nota": "11:00; tio entra pela porta com um notebook"
+  },
+  {
+   "inicio": 72.54,
+   "dur": 2.18,
+   "fala": 2.0,
+   "janela": 0,
+   "texto": "A internet caiu, Nando.",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "A",
+     "t": 0.0
+    },
+    {
+     "w": "internet",
+     "t": 0.36
+    },
+    {
+     "w": "caiu,",
+     "t": 0.8
+    },
+    {
+     "w": "Nando.",
+     "t": 1.2
+    }
+   ],
+   "audio": "cena_017.wav"
+  },
+  {
+   "inicio": 74.72,
+   "dur": 4.22,
+   "fala": 3.04,
+   "janela": 0,
+   "texto": "Então eu vim almoçar. É pavê ou pacumê?",
+   "quem": "tio",
+   "pausa": 1.0,
+   "palavras": [
+    {
+     "w": "Então",
+     "t": 0.0
+    },
+    {
+     "w": "eu",
+     "t": 0.4
+    },
+    {
+     "w": "vim",
+     "t": 0.56
+    },
+    {
+     "w": "almoçar.",
+     "t": 0.68
+    },
+    {
+     "w": "É",
+     "t": 1.44
+    },
+    {
+     "w": "pavê",
+     "t": 1.64
+    },
+    {
+     "w": "ou",
+     "t": 2.16
+    },
+    {
+     "w": "pacumê?",
+     "t": 2.4
+    }
+   ],
+   "audio": "cena_018.wav",
+   "nota": "ninguém ri; grilo"
+  },
+  {
+   "inicio": 78.94,
+   "dur": 6.7,
+   "fala": 5.12,
+   "janela": 0,
+   "texto": "Tenho uma nova. Por que o Wi-Fi não foi na festa? Porque não tinha conexão.",
+   "quem": "tio",
+   "pausa": 1.4,
+   "palavras": [
+    {
+     "w": "Tenho",
+     "t": 0.0
+    },
+    {
+     "w": "uma",
+     "t": 0.24
+    },
+    {
+     "w": "nova.",
+     "t": 0.56
+    },
+    {
+     "w": "Por",
+     "t": 1.04
+    },
+    {
+     "w": "que",
+     "t": 1.2
+    },
+    {
+     "w": "o",
+     "t": 1.307
+    },
+    {
+     "w": "Wi-Fi",
+     "t": 1.36
+    },
+    {
+     "w": "não",
+     "t": 1.88
+    },
+    {
+     "w": "foi",
+     "t": 2.12
+    },
+    {
+     "w": "na",
+     "t": 2.32
+    },
+    {
+     "w": "festa?",
+     "t": 2.44
+    },
+    {
+     "w": "Porque",
+     "t": 3.12
+    },
+    {
+     "w": "não",
+     "t": 3.36
+    },
+    {
+     "w": "tinha",
+     "t": 3.6
+    },
+    {
+     "w": "conexão.",
+     "t": 3.92
+    }
+   ],
+   "audio": "cena_019.wav",
+   "nota": "silêncio total, só o grilo; a vó ri sozinha"
+  },
+  {
+   "inicio": 85.64,
+   "dur": 4.42,
+   "fala": 4.24,
+   "janela": 0,
+   "texto": "Mãe, eu tô entediado. Eu vou morrer de tédio.",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Mãe,",
+     "t": 0.0
+    },
+    {
+     "w": "eu",
+     "t": 0.72
+    },
+    {
+     "w": "tô",
+     "t": 0.84
+    },
+    {
+     "w": "entediado.",
+     "t": 1.16
+    },
+    {
+     "w": "Eu",
+     "t": 2.24
+    },
+    {
+     "w": "vou",
+     "t": 2.373
+    },
+    {
+     "w": "morrer",
+     "t": 2.52
+    },
+    {
+     "w": "de",
+     "t": 3.16
+    },
+    {
+     "w": "tédio.",
+     "t": 3.32
+    }
+   ],
+   "audio": "cena_020.wav",
+   "nota": "13:00; Davi deitado no chão da sala, olhos de estrábico"
+  },
+  {
+   "inicio": 90.06,
+   "dur": 2.66,
+   "fala": 2.48,
+   "janela": 0,
+   "texto": "Ótimo. Vai arrumar o seu quarto.",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Ótimo.",
+     "t": 0.0
+    },
+    {
+     "w": "Vai",
+     "t": 0.84
+    },
+    {
+     "w": "arrumar",
+     "t": 1.04
+    },
+    {
+     "w": "o",
+     "t": 1.32
+    },
+    {
+     "w": "seu",
+     "t": 1.4
+    },
+    {
+     "w": "quarto.",
+     "t": 1.6
+    }
+   ],
+   "audio": "cena_021.wav"
+  },
+  {
+   "inicio": 92.72,
+   "dur": 4.5,
+   "fala": 3.12,
+   "janela": 0,
+   "texto": "Peraí! Eu tô sentindo a internet voltar!",
+   "quem": "davi",
+   "pausa": 1.2,
+   "palavras": [
+    {
+     "w": "Peraí!",
+     "t": 0.0
+    },
+    {
+     "w": "Eu",
+     "t": 0.84
+    },
+    {
+     "w": "tô",
+     "t": 0.96
+    },
+    {
+     "w": "sentindo",
+     "t": 1.12
+    },
+    {
+     "w": "a",
+     "t": 1.547
+    },
+    {
+     "w": "internet",
+     "t": 1.6
+    },
+    {
+     "w": "voltar!",
+     "t": 2.16
+    }
+   ],
+   "audio": "cena_022.wav",
+   "nota": "Davi foge correndo pela casa com o celular pro alto"
+  },
+  {
+   "inicio": 97.22,
+   "dur": 5.46,
+   "fala": 3.68,
+   "janela": 0,
+   "texto": "Já sei! Sinal de fumaça, igual os antigos!",
+   "quem": "pai",
+   "pausa": 1.6,
+   "palavras": [
+    {
+     "w": "Já",
+     "t": 0.0
+    },
+    {
+     "w": "sei!",
+     "t": 0.32
+    },
+    {
+     "w": "Sinal",
+     "t": 1.0
+    },
+    {
+     "w": "de",
+     "t": 1.32
+    },
+    {
+     "w": "fumaça,",
+     "t": 1.44
+    },
+    {
+     "w": "igual",
+     "t": 2.24
+    },
+    {
+     "w": "os",
+     "t": 2.48
+    },
+    {
+     "w": "antigos!",
+     "t": 2.72
+    }
+   ],
+   "audio": "cena_023.wav",
+   "nota": "quintal; a fumaça da churrasqueira sai em formato de Wi-Fi"
+  },
+  {
+   "inicio": 102.68,
+   "dur": 3.38,
+   "fala": 3.2,
+   "janela": 0,
+   "texto": "Jorge, isso é desculpa pra fazer churrasco.",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Jorge,",
+     "t": 0.0
+    },
+    {
+     "w": "isso",
+     "t": 0.88
+    },
+    {
+     "w": "é",
+     "t": 1.04
+    },
+    {
+     "w": "desculpa",
+     "t": 1.12
+    },
+    {
+     "w": "pra",
+     "t": 1.76
+    },
+    {
+     "w": "fazer",
+     "t": 1.88
+    },
+    {
+     "w": "churrasco.",
+     "t": 2.2
+    }
+   ],
+   "audio": "cena_024.wav"
+  },
+  {
+   "inicio": 106.06,
+   "dur": 2.5,
+   "fala": 1.52,
+   "janela": 0,
+   "texto": "E tá funcionando.",
+   "quem": "pai",
+   "pausa": 0.8,
+   "palavras": [
+    {
+     "w": "E",
+     "t": 0.0
+    },
+    {
+     "w": "tá",
+     "t": 0.16
+    },
+    {
+     "w": "funcionando.",
+     "t": 0.44
+    }
+   ],
+   "audio": "cena_025.wav",
+   "nota": "picanha na grelha; o tio já está do lado com o garfo"
+  },
+  {
+   "inicio": 108.56,
+   "dur": 3.86,
+   "fala": 3.68,
+   "janela": 0,
+   "texto": "Vó, o que você fazia quando não tinha internet?",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Vó,",
+     "t": 0.0
+    },
+    {
+     "w": "o",
+     "t": 0.72
+    },
+    {
+     "w": "que",
+     "t": 0.84
+    },
+    {
+     "w": "você",
+     "t": 0.96
+    },
+    {
+     "w": "fazia",
+     "t": 1.28
+    },
+    {
+     "w": "quando",
+     "t": 1.84
+    },
+    {
+     "w": "não",
+     "t": 2.16
+    },
+    {
+     "w": "tinha",
+     "t": 2.4
+    },
+    {
+     "w": "internet?",
+     "t": 2.88
+    }
+   ],
+   "audio": "cena_026.wav",
+   "nota": "15:00; sala"
+  },
+  {
+   "inicio": 112.42,
+   "dur": 3.54,
+   "fala": 3.36,
+   "janela": 0,
+   "texto": "A gente brincava, menino. De verdade.",
+   "quem": "avo",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "A",
+     "t": 0.0
+    },
+    {
+     "w": "gente",
+     "t": 0.2
+    },
+    {
+     "w": "brincava,",
+     "t": 0.52
+    },
+    {
+     "w": "menino.",
+     "t": 1.32
+    },
+    {
+     "w": "De",
+     "t": 2.04
+    },
+    {
+     "w": "verdade.",
+     "t": 2.16
+    }
+   ],
+   "audio": "cena_027.wav",
+   "nota": "vó tira uma caixa de jogos do armário, brilhos"
+  },
+  {
+   "inicio": 115.96,
+   "dur": 7.34,
+   "fala": 6.16,
+   "janela": 0,
+   "texto": "Dominó, baralho, e o mais perigoso de todos: o jogo do banco.",
+   "quem": "avo",
+   "pausa": 1.0,
+   "palavras": [
+    {
+     "w": "Dominó,",
+     "t": 0.0
+    },
+    {
+     "w": "baralho,",
+     "t": 1.12
+    },
+    {
+     "w": "e",
+     "t": 2.08
+    },
+    {
+     "w": "o",
+     "t": 2.2
+    },
+    {
+     "w": "mais",
+     "t": 2.4
+    },
+    {
+     "w": "perigoso",
+     "t": 2.8
+    },
+    {
+     "w": "de",
+     "t": 3.48
+    },
+    {
+     "w": "todos:",
+     "t": 3.84
+    },
+    {
+     "w": "o",
+     "t": 4.48
+    },
+    {
+     "w": "jogo",
+     "t": 4.72
+    },
+    {
+     "w": "do",
+     "t": 5.12
+    },
+    {
+     "w": "banco.",
+     "t": 5.36
+    }
+   ],
+   "audio": "cena_028.wav",
+   "nota": "trovão dramático em cima do tabuleiro"
+  },
+  {
+   "inicio": 123.3,
+   "dur": 1.3,
+   "fala": 1.12,
+   "janela": 0,
+   "texto": "Eu sou o banco!",
+   "quem": "tio",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Eu",
+     "t": 0.0
+    },
+    {
+     "w": "sou",
+     "t": 0.28
+    },
+    {
+     "w": "o",
+     "t": 0.48
+    },
+    {
+     "w": "banco!",
+     "t": 0.68
+    }
+   ],
+   "audio": "cena_029.wav"
+  },
+  {
+   "inicio": 124.6,
+   "dur": 5.14,
+   "fala": 4.16,
+   "janela": 0,
+   "texto": "Você não é o banco, Nando. Da última vez sumiu dinheiro.",
+   "quem": "mae",
+   "pausa": 0.8,
+   "palavras": [
+    {
+     "w": "Você",
+     "t": 0.0
+    },
+    {
+     "w": "não",
+     "t": 0.32
+    },
+    {
+     "w": "é",
+     "t": 0.56
+    },
+    {
+     "w": "o",
+     "t": 0.68
+    },
+    {
+     "w": "banco,",
+     "t": 0.8
+    },
+    {
+     "w": "Nando.",
+     "t": 1.28
+    },
+    {
+     "w": "Da",
+     "t": 2.0
+    },
+    {
+     "w": "última",
+     "t": 2.12
+    },
+    {
+     "w": "vez",
+     "t": 2.56
+    },
+    {
+     "w": "sumiu",
+     "t": 2.8
+    },
+    {
+     "w": "dinheiro.",
+     "t": 3.24
+    }
+   ],
+   "audio": "cena_030.wav",
+   "nota": "tio esconde notas de papel na manga"
+  },
+  {
+   "inicio": 129.74,
+   "dur": 5.74,
+   "fala": 4.96,
+   "janela": 0,
+   "texto": "Comprei a rua mais cara do tabuleiro! Isso não tem como dar errado.",
+   "quem": "davi",
+   "pausa": 0.6,
+   "palavras": [
+    {
+     "w": "Comprei",
+     "t": 0.0
+    },
+    {
+     "w": "a",
+     "t": 0.48
+    },
+    {
+     "w": "rua",
+     "t": 0.64
+    },
+    {
+     "w": "mais",
+     "t": 1.04
+    },
+    {
+     "w": "cara",
+     "t": 1.52
+    },
+    {
+     "w": "do",
+     "t": 1.84
+    },
+    {
+     "w": "tabuleiro!",
+     "t": 2.0
+    },
+    {
+     "w": "Isso",
+     "t": 3.04
+    },
+    {
+     "w": "não",
+     "t": 3.28
+    },
+    {
+     "w": "tem",
+     "t": 3.6
+    },
+    {
+     "w": "como",
+     "t": 3.88
+    },
+    {
+     "w": "dar",
+     "t": 4.08
+    },
+    {
+     "w": "errado.",
+     "t": 4.28
+    }
+   ],
+   "audio": "cena_031.wav",
+   "nota": "17:00; todos no chão da sala em volta do tabuleiro"
+  },
+  {
+   "inicio": 135.48,
+   "dur": 1.94,
+   "fala": 1.76,
+   "janela": 0,
+   "texto": "Caiu na prisão, filho.",
+   "quem": "pai",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Caiu",
+     "t": 0.0
+    },
+    {
+     "w": "na",
+     "t": 0.32
+    },
+    {
+     "w": "prisão,",
+     "t": 0.48
+    },
+    {
+     "w": "filho.",
+     "t": 1.16
+    }
+   ],
+   "audio": "cena_032.wav",
+   "nota": "dado gigante rolando"
+  },
+  {
+   "inicio": 137.42,
+   "dur": 3.9,
+   "fala": 2.72,
+   "janela": 0,
+   "texto": "Como assim? Eu nem joguei ainda!",
+   "quem": "davi",
+   "pausa": 1.0,
+   "palavras": [
+    {
+     "w": "Como",
+     "t": 0.0
+    },
+    {
+     "w": "assim?",
+     "t": 0.32
+    },
+    {
+     "w": "Eu",
+     "t": 1.12
+    },
+    {
+     "w": "nem",
+     "t": 1.24
+    },
+    {
+     "w": "joguei",
+     "t": 1.44
+    },
+    {
+     "w": "ainda!",
+     "t": 1.92
+    }
+   ],
+   "audio": "cena_033.wav",
+   "nota": "Davi atrás de grades de papelão"
+  },
+  {
+   "inicio": 141.32,
+   "dur": 2.34,
+   "fala": 1.36,
+   "janela": 0,
+   "texto": "Deixa o menino!",
+   "quem": "avo",
+   "pausa": 0.8,
+   "palavras": [
+    {
+     "w": "Deixa",
+     "t": 0.0
+    },
+    {
+     "w": "o",
+     "t": 0.36
+    },
+    {
+     "w": "menino!",
+     "t": 0.52
+    }
+   ],
+   "audio": "cena_034.wav",
+   "nota": "vó arranca as grades; a mãe cruza os braços"
+  },
+  {
+   "inicio": 143.66,
+   "dur": 2.42,
+   "fala": 2.24,
+   "janela": 0,
+   "texto": "Mãe, regra é regra.",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Mãe,",
+     "t": 0.0
+    },
+    {
+     "w": "regra",
+     "t": 0.72
+    },
+    {
+     "w": "é",
+     "t": 1.36
+    },
+    {
+     "w": "regra.",
+     "t": 1.52
+    }
+   ],
+   "audio": "cena_035.wav"
+  },
+  {
+   "inicio": 146.08,
+   "dur": 5.1,
+   "fala": 3.92,
+   "janela": 0,
+   "texto": "Eu sou a vó. A vó não segue regra.",
+   "quem": "avo",
+   "pausa": 1.0,
+   "palavras": [
+    {
+     "w": "Eu",
+     "t": 0.0
+    },
+    {
+     "w": "sou",
+     "t": 0.32
+    },
+    {
+     "w": "a",
+     "t": 0.56
+    },
+    {
+     "w": "vó.",
+     "t": 0.72
+    },
+    {
+     "w": "A",
+     "t": 1.44
+    },
+    {
+     "w": "vó",
+     "t": 1.68
+    },
+    {
+     "w": "não",
+     "t": 2.16
+    },
+    {
+     "w": "segue",
+     "t": 2.48
+    },
+    {
+     "w": "regra.",
+     "t": 2.88
+    }
+   ],
+   "audio": "cena_036.wav",
+   "nota": "vó põe óculos escuros; o tio aplaude"
+  },
+  {
+   "inicio": 151.18,
+   "dur": 7.54,
+   "fala": 4.96,
+   "janela": 0,
+   "texto": "E aí, passou a tarde. Passou a noite. E ninguém olhou o relógio.",
+   "quem": "narrador",
+   "pausa": 2.4,
+   "palavras": [
+    {
+     "w": "E",
+     "t": 0.0
+    },
+    {
+     "w": "aí,",
+     "t": 0.16
+    },
+    {
+     "w": "passou",
+     "t": 0.72
+    },
+    {
+     "w": "a",
+     "t": 1.04
+    },
+    {
+     "w": "tarde.",
+     "t": 1.2
+    },
+    {
+     "w": "Passou",
+     "t": 1.92
+    },
+    {
+     "w": "a",
+     "t": 2.24
+    },
+    {
+     "w": "noite.",
+     "t": 2.4
+    },
+    {
+     "w": "E",
+     "t": 3.173
+    },
+    {
+     "w": "ninguém",
+     "t": 3.28
+    },
+    {
+     "w": "olhou",
+     "t": 3.76
+    },
+    {
+     "w": "o",
+     "t": 3.96
+    },
+    {
+     "w": "relógio.",
+     "t": 4.12
+    }
+   ],
+   "audio": "cena_037.wav",
+   "nota": "VIRADA: montagem — família rindo, Davi e o pai jogando bola, vó ensinando baralho, tio perdendo; relógio pula 18:00, 20:00, 22:00"
+  },
+  {
+   "inicio": 158.72,
+   "dur": 2.98,
+   "fala": 2.8,
+   "janela": 0,
+   "texto": "Mãe, hoje foi o melhor dia.",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Mãe,",
+     "t": 0.0
+    },
+    {
+     "w": "hoje",
+     "t": 0.72
+    },
+    {
+     "w": "foi",
+     "t": 1.12
+    },
+    {
+     "w": "o",
+     "t": 1.28
+    },
+    {
+     "w": "melhor",
+     "t": 1.52
+    },
+    {
+     "w": "dia.",
+     "t": 2.08
+    }
+   ],
+   "audio": "cena_038.wav",
+   "nota": "quintal à noite, todos deitados olhando as estrelas"
+  },
+  {
+   "inicio": 161.7,
+   "dur": 4.98,
+   "fala": 2.8,
+   "janela": 0,
+   "texto": "Viu? Nem precisou de internet.",
+   "quem": "mae",
+   "pausa": 2.0,
+   "palavras": [
+    {
+     "w": "Viu?",
+     "t": 0.0
+    },
+    {
+     "w": "Nem",
+     "t": 0.76
+    },
+    {
+     "w": "precisou",
+     "t": 1.08
+    },
+    {
+     "w": "de",
+     "t": 1.52
+    },
+    {
+     "w": "internet.",
+     "t": 1.6
+    }
+   ],
+   "audio": "cena_039.wav",
+   "nota": "PLIM: o Wi-Fi volta, todos os celulares acendem… e ninguém olha"
+  },
+  {
+   "inicio": 166.68,
+   "dur": 2.34,
+   "fala": 2.16,
+   "janela": 0,
+   "texto": "Ué. A internet voltou.",
+   "quem": "pai",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Ué.",
+     "t": 0.0
+    },
+    {
+     "w": "A",
+     "t": 0.68
+    },
+    {
+     "w": "internet",
+     "t": 0.96
+    },
+    {
+     "w": "voltou.",
+     "t": 1.36
+    }
+   ],
+   "audio": "cena_040.wav"
+  },
+  {
+   "inicio": 169.02,
+   "dur": 3.5,
+   "fala": 2.32,
+   "janela": 0,
+   "texto": "Deixa. Amanhã eu vejo.",
+   "quem": "davi",
+   "pausa": 1.0,
+   "palavras": [
+    {
+     "w": "Deixa.",
+     "t": 0.0
+    },
+    {
+     "w": "Amanhã",
+     "t": 0.88
+    },
+    {
+     "w": "eu",
+     "t": 1.28
+    },
+    {
+     "w": "vejo.",
+     "t": 1.44
+    }
+   ],
+   "audio": "cena_041.wav",
+   "nota": "Davi vira o celular pra baixo; todo mundo sorri"
+  },
+  {
+   "inicio": 172.52,
+   "dur": 2.42,
+   "fala": 2.24,
+   "janela": 0,
+   "texto": "Rosa, que cabo é esse no seu bolso?",
+   "quem": "tio",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Rosa,",
+     "t": 0.0
+    },
+    {
+     "w": "que",
+     "t": 0.64
+    },
+    {
+     "w": "cabo",
+     "t": 0.76
+    },
+    {
+     "w": "é",
+     "t": 1.04
+    },
+    {
+     "w": "esse",
+     "t": 1.12
+    },
+    {
+     "w": "no",
+     "t": 1.36
+    },
+    {
+     "w": "seu",
+     "t": 1.48
+    },
+    {
+     "w": "bolso?",
+     "t": 1.72
+    }
+   ],
+   "audio": "cena_042.wav",
+   "nota": "zoom no bolso do avental da mãe: o cabo do roteador"
+  },
+  {
+   "inicio": 174.94,
+   "dur": 2.1,
+   "fala": 1.12,
+   "janela": 0,
+   "texto": "Que cabo?",
+   "quem": "mae",
+   "pausa": 0.8,
+   "palavras": [
+    {
+     "w": "Que",
+     "t": 0.0
+    },
+    {
+     "w": "cabo?",
+     "t": 0.24
+    }
+   ],
+   "audio": "cena_043.wav",
+   "nota": "mãe esconde o cabo, sorriso desconfiada"
+  },
+  {
+   "inicio": 177.04,
+   "dur": 3.06,
+   "fala": 2.88,
+   "janela": 0,
+   "texto": "Então não fui eu que queimei o roteador?",
+   "quem": "pai",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Então",
+     "t": 0.0
+    },
+    {
+     "w": "não",
+     "t": 0.64
+    },
+    {
+     "w": "fui",
+     "t": 0.84
+    },
+    {
+     "w": "eu",
+     "t": 1.12
+    },
+    {
+     "w": "que",
+     "t": 1.28
+    },
+    {
+     "w": "queimei",
+     "t": 1.4
+    },
+    {
+     "w": "o",
+     "t": 1.72
+    },
+    {
+     "w": "roteador?",
+     "t": 1.88
+    }
+   ],
+   "audio": "cena_044.wav"
+  },
+  {
+   "inicio": 180.1,
+   "dur": 5.14,
+   "fala": 4.16,
+   "janela": 0,
+   "texto": "Queimou sim, Jorge. Mas antes eu já tinha tirado o cabo.",
+   "quem": "mae",
+   "pausa": 0.8,
+   "palavras": [
+    {
+     "w": "Queimou",
+     "t": 0.0
+    },
+    {
+     "w": "sim,",
+     "t": 0.56
+    },
+    {
+     "w": "Jorge.",
+     "t": 0.88
+    },
+    {
+     "w": "Mas",
+     "t": 1.76
+    },
+    {
+     "w": "antes",
+     "t": 2.16
+    },
+    {
+     "w": "eu",
+     "t": 2.48
+    },
+    {
+     "w": "já",
+     "t": 2.64
+    },
+    {
+     "w": "tinha",
+     "t": 2.8
+    },
+    {
+     "w": "tirado",
+     "t": 3.12
+    },
+    {
+     "w": "o",
+     "t": 3.48
+    },
+    {
+     "w": "cabo.",
+     "t": 3.6
+    }
+   ],
+   "audio": "cena_045.wav"
+  },
+  {
+   "inicio": 185.24,
+   "dur": 3.66,
+   "fala": 2.88,
+   "janela": 0,
+   "texto": "Amanhã tem mais. Dia de família.",
+   "quem": "mae",
+   "pausa": 0.6,
+   "palavras": [
+    {
+     "w": "Amanhã",
+     "t": 0.0
+    },
+    {
+     "w": "tem",
+     "t": 0.52
+    },
+    {
+     "w": "mais.",
+     "t": 0.76
+    },
+    {
+     "w": "Dia",
+     "t": 1.547
+    },
+    {
+     "w": "de",
+     "t": 1.68
+    },
+    {
+     "w": "família.",
+     "t": 1.84
+    }
+   ],
+   "audio": "cena_046.wav",
+   "nota": "mãe pisca pra câmera e puxa o cabo do roteador de novo"
+  },
+  {
+   "inicio": 188.9,
+   "dur": 3.5,
+   "fala": 2.72,
+   "janela": 0,
+   "texto": "Não, não, não! A internet caiu!",
+   "quem": "davi",
+   "pausa": 0.6,
+   "palavras": [
+    {
+     "w": "Não,",
+     "t": 0.0
+    },
+    {
+     "w": "não,",
+     "t": 0.44
+    },
+    {
+     "w": "não!",
+     "t": 0.72
+    },
+    {
+     "w": "A",
+     "t": 1.32
+    },
+    {
+     "w": "internet",
+     "t": 1.64
+    },
+    {
+     "w": "caiu!",
+     "t": 2.08
+    }
+   ],
+   "audio": "cena_047.wav",
+   "nota": "LOOP: o mesmo close da abertura, relógio volta para 08:00"
+  }
+ ]
+}

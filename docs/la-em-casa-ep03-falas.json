@@ -1,0 +1,62 @@
+{
+  "nome": "Lá em Casa EP03 - Sem internet",
+  "resolucao": "1920x1080",
+  "cenas": [
+    {"quem": "davi", "texto": "Não, não, não! A internet caiu!", "pausa": 0.4, "nota": "QUADRO 0: close no rosto do Davi no quarto, ícone de Wi-Fi do celular apagando; relógio do dia na tela: 08:00; expressão choque→chorando→furiosa"},
+    {"quem": "mae", "texto": "Ótimo. Hoje é dia de família.", "nota": "cozinha, mãe tomando café com coroa, sorriso orgulhosa"},
+    {"quem": "davi", "texto": "Um dia inteiro? Sem internet? Eu não sobrevivo até o almoço!", "nota": "close Davi, tonta, joelhos no chão"},
+    {"quem": "pai", "texto": "Calma que eu resolvo.", "pausa": 1.0, "nota": "pai na frente do roteador, estala os dedos"},
+    {"quem": "narrador", "texto": "Lá em casa! Episódio três: sem internet!", "pausa": 1.4, "nota": "vinheta"},
+
+    {"quem": "pai", "texto": "Desliga, espera dez segundos, liga de novo. Sempre funciona.", "pausa": 1.2, "nota": "08:30; contador TENTATIVA 1, 2, 3 subindo rápido"},
+    {"quem": "pai", "texto": "Tentativa quarenta e sete. Agora vai.", "pausa": 0.8, "nota": "contador 47; roteador soltando fumaça"},
+    {"quem": "mae", "texto": "Jorge, você queimou o roteador."},
+    {"quem": "pai", "texto": "Eu não queimei. Eu aposentei ele.", "pausa": 0.6, "nota": "pai cobre o roteador com um paninho, cara de orgulhosa"},
+    {"quem": "davi", "texto": "Tudo bem. Eu tenho um plano. Isso não tem como dar errado.", "nota": "Davi com panela na cabeça e antena de cabide"},
+    {"quem": "davi", "texto": "Se eu subir no telhado, eu pego o Wi-Fi do vizinho.", "pausa": 1.6, "nota": "Davi no telhado se equilibrando; uma barrinha de sinal aparece"},
+    {"quem": "davi", "texto": "Uma barrinha! Uma barrinha!", "pausa": 1.0, "nota": "pombo pousa na antena e a barrinha some"},
+    {"quem": "davi", "texto": "Sai daí, pombo! Você tá roubando o meu sinal!", "pausa": 0.8, "nota": "pombo encara o Davi, desconfiada"},
+
+    {"quem": "avo", "texto": "Meu Deus! Como é que eu vou mandar bom dia pro grupo da família?", "nota": "10:00; vó na cadeira de balanço com o celular apagado"},
+    {"quem": "avo", "texto": "Vou entregar pessoalmente.", "pausa": 1.6, "nota": "vó sai pela rua com uma cesta de girassóis"},
+    {"quem": "avo", "texto": "Bom dia! Bom dia! Deus abençoe! Bom dia!", "pausa": 1.0, "nota": "vó entrega girassol de porta em porta; o cachorro do vizinho também ganha um"},
+
+    {"quem": "tio", "texto": "Cheguei! Vim usar a internet de vocês.", "nota": "11:00; tio entra pela porta com um notebook"},
+    {"quem": "mae", "texto": "A internet caiu, Nando."},
+    {"quem": "tio", "texto": "Então eu vim almoçar. É pavê ou pacumê?", "pausa": 1.0, "nota": "ninguém ri; grilo"},
+    {"quem": "tio", "texto": "Tenho uma nova. Por que o Wi-Fi não foi na festa? Porque não tinha conexão.", "pausa": 1.4, "nota": "silêncio total, só o grilo; a vó ri sozinha"},
+
+    {"quem": "davi", "texto": "Mãe, eu tô entediado. Eu vou morrer de tédio.", "nota": "13:00; Davi deitado no chão da sala, olhos de estrábico"},
+    {"quem": "mae", "texto": "Ótimo. Vai arrumar o seu quarto."},
+    {"quem": "davi", "texto": "Peraí! Eu tô sentindo a internet voltar!", "pausa": 1.2, "nota": "Davi foge correndo pela casa com o celular pro alto"},
+    {"quem": "pai", "texto": "Já sei! Sinal de fumaça, igual os antigos!", "pausa": 1.6, "nota": "quintal; a fumaça da churrasqueira sai em formato de Wi-Fi"},
+    {"quem": "mae", "texto": "Jorge, isso é desculpa pra fazer churrasco."},
+    {"quem": "pai", "texto": "E tá funcionando.", "pausa": 0.8, "nota": "picanha na grelha; o tio já está do lado com o garfo"},
+
+    {"quem": "davi", "texto": "Vó, o que você fazia quando não tinha internet?", "nota": "15:00; sala"},
+    {"quem": "avo", "texto": "A gente brincava, menino. De verdade.", "nota": "vó tira uma caixa de jogos do armário, brilhos"},
+    {"quem": "avo", "texto": "Dominó, baralho, e o mais perigoso de todos: o jogo do banco.", "pausa": 1.0, "nota": "trovão dramático em cima do tabuleiro"},
+    {"quem": "tio", "texto": "Eu sou o banco!"},
+    {"quem": "mae", "texto": "Você não é o banco, Nando. Da última vez sumiu dinheiro.", "pausa": 0.8, "nota": "tio esconde notas de papel na manga"},
+
+    {"quem": "davi", "texto": "Comprei a rua mais cara do tabuleiro! Isso não tem como dar errado.", "pausa": 0.6, "nota": "17:00; todos no chão da sala em volta do tabuleiro"},
+    {"quem": "pai", "texto": "Caiu na prisão, filho.", "nota": "dado gigante rolando"},
+    {"quem": "davi", "texto": "Como assim? Eu nem joguei ainda!", "pausa": 1.0, "nota": "Davi atrás de grades de papelão"},
+    {"quem": "avo", "texto": "Deixa o menino!", "pausa": 0.8, "nota": "vó arranca as grades; a mãe cruza os braços"},
+    {"quem": "mae", "texto": "Mãe, regra é regra."},
+    {"quem": "avo", "texto": "Eu sou a vó. A vó não segue regra.", "pausa": 1.0, "nota": "vó põe óculos escuros; o tio aplaude"},
+
+    {"quem": "narrador", "texto": "E aí, passou a tarde. Passou a noite. E ninguém olhou o relógio.", "pausa": 2.4, "nota": "VIRADA: montagem — família rindo, Davi e o pai jogando bola, vó ensinando baralho, tio perdendo; relógio pula 18:00, 20:00, 22:00"},
+    {"quem": "davi", "texto": "Mãe, hoje foi o melhor dia.", "nota": "quintal à noite, todos deitados olhando as estrelas"},
+    {"quem": "mae", "texto": "Viu? Nem precisou de internet.", "pausa": 2.0, "nota": "PLIM: o Wi-Fi volta, todos os celulares acendem… e ninguém olha"},
+    {"quem": "pai", "texto": "Ué. A internet voltou."},
+    {"quem": "davi", "texto": "Deixa. Amanhã eu vejo.", "pausa": 1.0, "nota": "Davi vira o celular pra baixo; todo mundo sorri"},
+
+    {"quem": "tio", "texto": "Rosa, que cabo é esse no seu bolso?", "nota": "zoom no bolso do avental da mãe: o cabo do roteador"},
+    {"quem": "mae", "texto": "Que cabo?", "pausa": 0.8, "nota": "mãe esconde o cabo, sorriso desconfiada"},
+    {"quem": "pai", "texto": "Então não fui eu que queimei o roteador?"},
+    {"quem": "mae", "texto": "Queimou sim, Jorge. Mas antes eu já tinha tirado o cabo.", "pausa": 0.8},
+    {"quem": "mae", "texto": "Amanhã tem mais. Dia de família.", "pausa": 0.6, "nota": "mãe pisca pra câmera e puxa o cabo do roteador de novo"},
+    {"quem": "davi", "texto": "Não, não, não! A internet caiu!", "pausa": 0.6, "nota": "LOOP: o mesmo close da abertura, relógio volta para 08:00"}
+  ]
+}

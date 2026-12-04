@@ -147,6 +147,12 @@ Tamanho: ~620 palavras de fala, ~3.400 caracteres (cabe na cota da ElevenLabs), 
 
 ## Próximos episódios (ideias)
 - **EP02 "Natal na casa da Vó"** — PRODUZIDO (01/12/2026): `docs/la-em-casa-ep02-falas.json` (45 falas, 3:08), `remotion/src/laemcasa/Ep02NatalVo.tsx`, comps `la-em-casa-ep02` + `la-em-casa-ep02-short-1..4`. Lições: na mesa da ceia os closes precisam ser ALTOS (câmera ~5,9, fov 34) para passar por cima dos gorros; o kit ganhou `Geladeira3D`, `CorteVertical`/`duracaoCorte` (Shorts genéricos) e `extra` nos atores (noel, gorro, disfarce).
-- **EP03 "Sem internet"** — a internet cai por um dia inteiro e cada um enlouquece de um jeito.
+- **EP03 "Sem internet"** — PRODUZIDO (04/12/2026), **1º episódio no padrão novo (modelo Skylox)**: `docs/la-em-casa-ep03-falas.json` (48 falas, 3:12),
+  `remotion/src/laemcasa/Ep03SemInternet.tsx`, comps `la-em-casa-ep03` + `la-em-casa-ep03-short-1..4`, entrega em `exportacoes/la-em-casa/`.
+  Padrão novo no 16:9: close no rosto no quadro 0 com `exprSeq` (cara nova a cada ~0,7 s), `VIVO` nas luzes, `Chave3D` em y 690 / tam 120
+  (vertical: 1060 / 140) filtrada onde há faixa e com `dur: 1.6`, recurso fixo de tela (relógio do dia + barrinhas de Wi-Fi no canto direito),
+  virada "E aí…" (narrador, montagem da tarde) aos ~80%, final carinhoso (ninguém olha a internet voltar) e loop (a última fala repete a primeira, mesmo close).
+  O kit ganhou `suor`/`lagrimas`/`bochecha` no `Ator`. Lições: quem mexe num objeto na parede fica ATRÁS dele, de frente para a câmera
+  (o pai de costas para o roteador não funcionava); em corrida lateral a câmera vai à FRENTE de quem corre; closes em grupo precisam de 1,5+ de folga lateral.
 - **EP04 "O dia que o pai foi o chefe"** — Dona Rosa viaja e Seu Jorge "resolve" a casa sozinho.
 - **EP05 "O chinelo sumiu"** — mistério: quem pegou o chinelo dourado? A casa entra em caos sem ele.

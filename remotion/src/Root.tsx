@@ -21,6 +21,7 @@ import { ImaginaSoAmigoSecreto3D, AMIGO_DUR } from "./imaginaso/AmigoSecreto3D";
 import { ImaginaSoPresente3D, PRESENTE_DUR } from "./imaginaso/PresenteMagico3D";
 import { LaEmCasaEp01, EP01_DUR, EP01_SHORTS, LaEmCasaEp01Short, curtoDur } from "./laemcasa/Ep01MaeAdmin";
 import { LaEmCasaEp02, EP02_DUR, EP02_SHORTS, LaEmCasaEp02Short } from "./laemcasa/Ep02NatalVo";
+import { LaEmCasaEp03, EP03_DUR, EP03_SHORTS, LaEmCasaEp03Short } from "./laemcasa/Ep03SemInternet";
 import { duracaoCorte } from "./laemcasa/Kit";
 import { ImaginaSoVoTikTok3D, VO_TIKTOK_DUR } from "./imaginaso/VoTikTok3D";
 import { ImaginaSoNatal3D, NATAL_3D_DUR } from "./imaginaso/Natal3D";
@@ -95,6 +96,12 @@ export const Root: React.FC = () => (
     durationInFrames={Math.round(VO_TIKTOK_DUR * 30)} />
   <Composition id="la-em-casa-ep01" component={LaEmCasaEp01} width={1920} height={1080} fps={30}
     durationInFrames={Math.round(EP01_DUR * 30)} />
+  <Composition id="la-em-casa-ep03" component={LaEmCasaEp03} width={1920} height={1080} fps={30}
+    durationInFrames={Math.round(EP03_DUR * 30)} />
+  {EP03_SHORTS.map((c) => (
+    <Composition key={c.id} id={c.id} component={LaEmCasaEp03Short} width={1080} height={1920} fps={30}
+      durationInFrames={duracaoCorte(c.trechos)} defaultProps={{ trechos: c.trechos }} />
+  ))}
   <Composition id="la-em-casa-ep02" component={LaEmCasaEp02} width={1920} height={1080} fps={30}
     durationInFrames={Math.round(EP02_DUR * 30)} />
   {EP02_SHORTS.map((c) => (
