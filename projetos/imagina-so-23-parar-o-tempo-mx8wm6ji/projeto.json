@@ -1,0 +1,124 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1080x1920",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "13",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Imagina So 23 - Parar o tempo",
+ "frames": [
+  {
+   "id": "fmx8wm6ji-0",
+   "prompt": "",
+   "text": "Você parou o tempo. E a sua mãe continuou andando.",
+   "narration": "",
+   "titulo": "PAREI O TEMPO"
+  },
+  {
+   "id": "fmx8wm6ji-1",
+   "prompt": "",
+   "text": "O mundo inteiro congelado. Só o chinelo dela vindo.",
+   "narration": ""
+  },
+  {
+   "id": "fmx8wm6ji-2",
+   "prompt": "",
+   "text": "Você correu. Ela andou devagar, e chegou primeiro.",
+   "narration": ""
+  },
+  {
+   "id": "fmx8wm6ji-3",
+   "prompt": "",
+   "text": "Tentou se esconder atrás do seu pai. Ele virou estátua no churrasco.",
+   "narration": ""
+  },
+  {
+   "id": "fmx8wm6ji-4",
+   "prompt": "",
+   "text": "Você pegou a picanha que estava voando. Ela viu.",
+   "narration": ""
+  },
+  {
+   "id": "fmx8wm6ji-5",
+   "prompt": "",
+   "text": "Agora era um mundo parado. Só você e ela.",
+   "narration": ""
+  },
+  {
+   "id": "fmx8wm6ji-6",
+   "prompt": "",
+   "text": "E aí, ela sentou no sofá e disse: finalmente, silêncio.",
+   "narration": ""
+  },
+  {
+   "id": "fmx8wm6ji-7",
+   "prompt": "",
+   "text": "Ela parava o tempo todo dia. Era assim que dava conta de tudo.",
+   "narration": ""
+  },
+  {
+   "id": "fmx8wm6ji-8",
+   "prompt": "",
+   "text": "Lavava a louça, passava a roupa, e ainda tirava um cochilo.",
+   "narration": ""
+  },
+  {
+   "id": "fmx8wm6ji-9",
+   "prompt": "",
+   "text": "Por isso ela sempre sabe tudo que você faz.",
+   "narration": ""
+  },
+  {
+   "id": "fmx8wm6ji-10",
+   "prompt": "",
+   "text": "Ela te ensinou o truque. Agora vocês dois param o tempo juntos.",
+   "narration": ""
+  },
+  {
+   "id": "fmx8wm6ji-11",
+   "prompt": "",
+   "text": "Só tem uma regra: nunca contar pro seu pai.",
+   "narration": ""
+  },
+  {
+   "id": "fmx8wm6ji-12",
+   "prompt": "",
+   "text": "Aí o seu pai piscou. E continuou andando.",
+   "narration": ""
+  }
+ ],
+ "salvoEm": "2026-12-04T11:32:19.000Z"
+}

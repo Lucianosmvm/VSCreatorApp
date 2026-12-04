@@ -37,6 +37,7 @@ Nunca recrie peça que já existe: confira a lista do kit abaixo antes de desenh
 | 20 | Amigo secreto da família | `AmigoSecreto3D.tsx` | `imagina-so-20-3d` | família na ceia, 1.0x, ~35 s, **sem CTA, loop** | tirou o próprio nome, tio do pavê, avó entrega, meia repetida, primo, papel de 50, vale-abraço |
 | 21 | Presente que realiza tudo que você fala | `PresenteMagico3D.tsx` | `imagina-so-21-3d` | formato A, 1.1x, ~36 s, **sem CTA, loop** | chuva de panetone, casa vira iglu, tio vira pavê, família some e volta |
 | 22 | E se a sua VÓ fosse dona do TikTok | `VoTikTok3D.tsx` | `imagina-so-22-3d` | formato B com a **vó** no controle, 1.0x, ~35 s, **sem CTA, loop** | sala do kit `laemcasa/Kit.tsx` (`Sala3D`, `Atores`), trono + celular gigante na parede, BOM DIA com girassóis (abre e fecha o loop), bolos caindo, piscina na sala, live às 5h, chuva de "Amém", marmita na cara, áudio de 4:00, tudo congela |
+| 23 | E se você pudesse PARAR O TEMPO | `PararTempo3D.tsx` | `imagina-so-23-3d` | padrão novo (Skylox), 1.05x, ~47 s, arco com virada, **sem CTA, loop** | selo fixo "⏸ TEMPO PARADO" (azul/verde/vermelho), filtro frio + onda de choque no estalo, `Congelados` (pai estátua `pedra` na churrasqueira, vizinhos no ar, pássaro e bola parados), chinelo dourado vindo na câmera, `Sala3D`+`Sofa3D` com xícara, calendário 2D de ⏸, montagem louça/roupa/cochilo (Zzz), lupa, "REGRA Nº 1", pai pisca e anda = loop |
 | 24 | E se a sua MÃE te desse só 10 SEGUNDOS de CELULAR | `CelularDez3D.tsx` | `imagina-so-24-3d` | **1º no padrão novo (Skylox)**, 1.05x, ~45 s, **sem CTA, loop** | contador na tela o vídeo todo (`Contador`, vermelho no 4, verde no +10), cartão "SEGUNDO N", close no rosto com `exprSeq`, `Chave3D`, `VIVO`, quarto do `laemcasa/Kit.tsx` (`Quarto3D`), chefão de jogo (figurante `esc 2.4`), `Pizza3D` voando pela janela, multidão de figurantes, tela 2D do celular com botão "+10 SEGUNDOS", mãe voando em câmera lenta, pilhas de pratos |
 
 MP4 e texto do YouTube de cada um em `exportacoes/imagina-so/` (`imagina-so-NN-*.mp4`, `imagina-so-NN-youtube.txt`).
@@ -107,14 +108,15 @@ Comparação com o canal @SkyloxStory (3,6 mi no top; curtida/view 2–3× a nos
 **#23 "E se você pudesse PARAR O TEMPO? ⏸️"** — 1º no padrão novo, teste de ~45 s com arco. Roteiro em
 `docs/imagina-so-roteiro-23-parar-o-tempo.json` (13 cenas: mãe imune ao tempo parado → virada "ela parava o tempo todo dia"
 → ensina o truque → regra "nunca contar pro seu pai" → o pai pisca e continua andando = loop com a cena 1).
-Aguarda `.env` com `ELEVENLABS_API_KEY` para narrar. Abertura: close na mãe `furiosa→choque→maniaca`, mundo congelado atrás.
+**Feito e exportado (04/12/2026)**: projeto `projetos/imagina-so-23-parar-o-tempo-mx8wm6ji` (voz clonada + `eleven_v4`, 48 s → 47 s a 1.05x),
+`exportacoes/imagina-so/imagina-so-23-parar-o-tempo-3d.mp4` + `imagina-so-23-youtube.txt`. Abertura: close no filho `desconfiada→maniaca→orgulhosa→choque` estalando os dedos.
 
 **#24 "E se a sua MÃE te desse só 10 SEGUNDOS de CELULAR? ⏰"** — versão nossa da estrutura do vídeo mais visto do Skylox
 (3,6 mi): contador na tela o vídeo todo, cada "segundo" uma conquista mais absurda, mãe volta no "Quatro…", botão "+10 segundos",
 preço = lavar a louça por 10 anos, "de novo não!" → contador volta a 0:10 (loop). Roteiro `docs/imagina-so-roteiro-24-10-segundos-celular.json`;
 plano visual cena a cena e o vídeo de referência destrinchado em `docs/imagina-so-modelo-skylox.md`.
 **Feito e exportado (04/12/2026)**: projeto `projetos/imagina-so-24-10-segundos-de-celular-mx8vo62t`, voz clonada "Luciano Original" + `eleven_v4`,
-`exportacoes/imagina-so/imagina-so-24-10-segundos-celular-3d.mp4` + `imagina-so-24-youtube.txt`. Próximo número livre: **25** (#23 parar o tempo ainda sem narração).
+`exportacoes/imagina-so/imagina-so-24-10-segundos-celular-3d.mp4` + `imagina-so-24-youtube.txt`. Próximo número livre: **25** (#23 e #24 prontos).
 Rede da empresa derruba resposta grande da ElevenLabs (`RemoteDisconnected`): narre com `VSC_EL_BLOCO=220 python ferramentas/narrar.py <id>`.
 
 ## Diretrizes de retenção (análise do canal, 26/11/2026)
