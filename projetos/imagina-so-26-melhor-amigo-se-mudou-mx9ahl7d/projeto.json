@@ -1,0 +1,112 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1080x1920",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "11",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Imagina So 26 - melhor amigo se mudou",
+ "frames": [
+  {
+   "id": "fmx9ahl7d-0",
+   "prompt": "",
+   "text": "O seu melhor amigo se mudou pra 500 quilômetros daqui.",
+   "narration": "",
+   "titulo": "MELHOR AMIGO 💔"
+  },
+  {
+   "id": "fmx9ahl7d-1",
+   "prompt": "",
+   "text": "No primeiro dia, você ficou na janela esperando o Léo aparecer.",
+   "narration": ""
+  },
+  {
+   "id": "fmx9ahl7d-2",
+   "prompt": "",
+   "text": "No segundo, mandou um aviãozinho de papel. Caiu no quintal do vizinho.",
+   "narration": ""
+  },
+  {
+   "id": "fmx9ahl7d-3",
+   "prompt": "",
+   "text": "Aí você fez um telefone de lata, com 500 quilômetros de barbante.",
+   "narration": ""
+  },
+  {
+   "id": "fmx9ahl7d-4",
+   "prompt": "",
+   "text": "O seu pai ajudou a esticar. Chegou até a esquina.",
+   "narration": ""
+  },
+  {
+   "id": "fmx9ahl7d-5",
+   "prompt": "",
+   "text": "A vó mandou uma carta por pombo. O pombo voltou com fome.",
+   "narration": ""
+  },
+  {
+   "id": "fmx9ahl7d-6",
+   "prompt": "",
+   "text": "No décimo dia, você nem quis mais jogar. O controle ficou parado.",
+   "narration": ""
+  },
+  {
+   "id": "fmx9ahl7d-7",
+   "prompt": "",
+   "text": "E aí, a sua mãe sentou do seu lado, com o tablet na mão.",
+   "narration": ""
+  },
+  {
+   "id": "fmx9ahl7d-8",
+   "prompt": "",
+   "text": "Do outro lado da tela, era o Léo. Com um telefone de lata na mão.",
+   "narration": ""
+  },
+  {
+   "id": "fmx9ahl7d-9",
+   "prompt": "",
+   "text": "Agora vocês jogam juntos todo dia. Cada um na sua casa.",
+   "narration": ""
+  },
+  {
+   "id": "fmx9ahl7d-10",
+   "prompt": "",
+   "text": "Até que um caminhão de mudança parou na casa do lado.",
+   "narration": ""
+  }
+ ],
+ "salvoEm": "2026-12-04T18:00:39.000Z"
+}

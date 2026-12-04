@@ -122,7 +122,15 @@ regra da mãe), "+R$ 1" a cada piscada, olho uva-passa, dias sem dormir, virada 
 céu rosa), dorme 12 h e acorda com meio milhão guardado; loop: abre o olho e pisca → R$ 0. Fonte `RealPiscada3D.tsx`, comp `imagina-so-25-3d`,
 roteiro `docs/imagina-so-roteiro-25-real-por-piscada.json`, projeto `projetos/imagina-so-25-1-real-por-piscada-mx98qo0q`.
 **Feito e exportado (04/12/2026)**: `exportacoes/imagina-so/imagina-so-25-real-por-piscada-3d.mp4` (46,1 s) + `imagina-so-25-youtube.txt`.
-Lição: popups "+R$" ficam abaixo do rosto (top ≥ 760); contador com `whiteSpace: nowrap`. Próximo número livre: **26** (#23, #24 e #25 prontos).
+Lição: popups "+R$" ficam abaixo do rosto (top ≥ 760); contador com `whiteSpace: nowrap`. Próximo número livre: **26** → ver #26.
+**#26 "E se o seu MELHOR AMIGO se mudasse pra longe? 💔"** — 1º episódio de coração (versão nossa do "Best friend quit", 1,7 mi).
+Contador fixo "📍 LÉO: 500 km" (499,99 km no aviãozinho, 499,8 km na esquina, 💔 vermelho no dia 10, ❤️ 0 km na chamada, 10 m no caminhão),
+cartões DIA 1/2/10, telefone de lata + rolo de barbante, pai estica até a esquina, pombo da vó volta com fome, virada "E aí…" com o
+tablet da mãe (Léo DENTRO da tela: boneco atrás de moldura vazada, `Tablet leo`), loop: caminhão de mudança na casa do lado.
+Léo = `filho` com camisa verde e boné laranja (`LEO_ROUPA`). Fonte `MelhorAmigo3D.tsx`, comp `imagina-so-26-3d`, projeto
+`projetos/imagina-so-26-melhor-amigo-se-mudou-mx9ahl7d`. **Feito e exportado (04/12/2026)**: `exportacoes/imagina-so/imagina-so-26-melhor-amigo-3d.mp4`
+(42,3 s) + `imagina-so-26-youtube.txt`. Lição: plano por cima do ombro para uma tela — câmera alta e de lado, ninguém entre a câmera e a tela.
+Próximo número livre: **27**.
 Rede da empresa derruba resposta grande da ElevenLabs (`RemoteDisconnected`): narre com `VSC_EL_BLOCO=220 python ferramentas/narrar.py <id>`.
 
 ## Diretrizes de retenção (análise do canal, 26/11/2026)
