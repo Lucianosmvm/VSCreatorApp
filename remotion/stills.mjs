@@ -8,13 +8,14 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 const [comp, tlPath, out, frac = "0.6", ...only] = process.argv.slice(2);
 const raiz = path.dirname(fileURLToPath(import.meta.url));
+const VEL = Number(process.env.VEL || 1.05);
 const tl = JSON.parse(fs.readFileSync(tlPath, "utf8"));
-const S = []; let acc = 0.3; for (const c of tl.cenas) { S.push(acc); acc += c.dur / 1.05; }
+const S = []; let acc = 0.3; for (const c of tl.cenas) { S.push(acc); acc += c.dur / VEL; }
 const serveUrl = await bundle({ entryPoint: path.join(raiz, "src", "index.ts") });
 const browser = await openBrowser("chrome", { chromiumOptions: { gl: "angle" } });
 const composition = await selectComposition({ serveUrl, id: comp, puppeteerInstance: browser });
-const frames = only.length ? only.map((x) => x.includes(":") ? [x, Math.round(Number(x.split(":")[1]) * 30)] : [x, Math.round((S[+x] + (tl.cenas[+x].dur / 1.05) * Number(frac)) * 30)])
-  : S.map((s, i) => [String(i), Math.round((s + (tl.cenas[i].dur / 1.05) * Number(frac)) * 30)]);
+const frames = only.length ? only.map((x) => x.includes(":") ? [x, Math.round(Number(x.split(":")[1]) * 30)] : [x, Math.round((S[+x] + (tl.cenas[+x].dur / VEL) * Number(frac)) * 30)])
+  : S.map((s, i) => [String(i), Math.round((s + (tl.cenas[i].dur / VEL) * Number(frac)) * 30)]);
 for (const [nome, frame] of frames) {
   try { await renderStill({ composition, serveUrl, puppeteerInstance: browser, scale: 0.3, frame, output: path.join(out, `s_${nome.replace(":", "_")}.png`), chromiumOptions: { gl: "angle" } });
   process.stdout.write(nome + " "); } catch (e) { console.log("ERRO " + nome + ": " + String(e.message).slice(0, 300)); }

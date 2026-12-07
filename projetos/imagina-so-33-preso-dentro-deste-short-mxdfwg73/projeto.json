@@ -1,0 +1,106 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1080x1920",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "10",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Imagina So 33 - preso dentro deste short",
+ "frames": [
+  {
+   "id": "fmxdfwg73-0",
+   "prompt": "",
+   "text": "Você está preso dentro deste Short. E ele só tem 35 segundos.",
+   "narration": "",
+   "titulo": "PRESO NO SHORT ⏳"
+  },
+  {
+   "id": "fmxdfwg73-1",
+   "prompt": "",
+   "text": "Lá embaixo, a barrinha vermelha anda. Quando ela chega no fim, tudo recomeça.",
+   "narration": ""
+  },
+  {
+   "id": "fmxdfwg73-2",
+   "prompt": "",
+   "text": "Você tentou fugir pela legenda. Ela caiu na sua cabeça.",
+   "narration": ""
+  },
+  {
+   "id": "fmxdfwg73-3",
+   "prompt": "",
+   "text": "Aí apareceu a sua mãe. Ela é a moderadora deste vídeo.",
+   "narration": ""
+  },
+  {
+   "id": "fmxdfwg73-4",
+   "prompt": "",
+   "text": "Ela apertou pause. Você congelou no meio do pulo.",
+   "narration": ""
+  },
+  {
+   "id": "fmxdfwg73-5",
+   "prompt": "",
+   "text": "Ela voltou dez segundos. Você andou de costas até o sofá.",
+   "narration": ""
+  },
+  {
+   "id": "fmxdfwg73-6",
+   "prompt": "",
+   "text": "Ela botou na velocidade 2x. Você comeu o almoço em um segundo.",
+   "narration": ""
+  },
+  {
+   "id": "fmxdfwg73-7",
+   "prompt": "",
+   "text": "E aí você descobriu a saída: se alguém curtir o vídeo, você sai.",
+   "narration": ""
+  },
+  {
+   "id": "fmxdfwg73-8",
+   "prompt": "",
+   "text": "Faltavam três segundos. Você pulou no botão. Dois. Um.",
+   "narration": ""
+  },
+  {
+   "id": "fmxdfwg73-9",
+   "prompt": "",
+   "text": "Ninguém curtiu a tempo. E o vídeo recomeçou.",
+   "narration": ""
+  }
+ ],
+ "salvoEm": "2026-12-07T15:43:15.000Z"
+}

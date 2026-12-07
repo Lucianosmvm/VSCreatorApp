@@ -181,6 +181,13 @@ contador para baixo enquanto aparece), `Raios2D` (vai ATRÁS do ThreeCanvas: nas
 `tela` = celular), `StatusCelular`, `FaseHUD`, `LuzVivo` (chave + contorno rosa/ciano), `Fantasma3D`/`Rastro3D` (cópias
 transparentes), `ChuvaObjetos3D`, `QuartoVivo3D` (quarto roxo cheio), `CEU_POR_DO_SOL`. 1º uso: **#32 v2** (`imagina-so-32-3d-v2`,
 `exportacoes/imagina-so/imagina-so-32-volta-no-tempo-3d-v2.mp4`, mesma narração). **Usar o kit em todo Short novo a partir do #33.**
+**#33 "E se você ficasse PRESO neste Short? ⏳"** (07/12/2026) — 1º Short no kit VIVO 2 desde o início e 1º metalinguagem: a
+interface do Short desenhada dentro do Short (barra de progresso no rodapé e deitada no chão do quarto, cronômetro "⏳ Ns" regressivo,
+botões 👍💬↗ à direita, @imaginasoh). Mãe = MODERADORA com o controle: pause (quadro congelado + ⏸), -10 s (rebobina com o filho andando
+de costas + rastro), 2x (come o almoço em 1 s). Saída = o 👍 pulsando; 3-2-1, "ninguém curtiu a tempo" e o vídeo recomeça (o loop É a piada).
+Projeto projetos/imagina-so-33-preso-dentro-deste-short-mxdfwg73, fala a 1,1x, `remotion/src/imaginaso/PresoNoShort3D.tsx` (comp
+`imagina-so-33-3d`), entrega `exportacoes/imagina-so/imagina-so-33-preso-no-short-3d.mp4` (37,4 s) + `imagina-so-33-youtube.txt`.
+`remotion/stills.mjs` aceita `VEL=1.1` (padrão 1,05). Próximo número livre: **34**.
 **LONGO 01 "E se você ficasse PRESO no dia em que seus pais se conheceram? ⏪"** (07/12/2026) — 1º vídeo longo do canal, 16:9,
 ~8:13 (60 cenas, 1.420 palavras, vel 1,05). Roteiro `docs/imagina-so-longo-01-preso-no-passado.json`, projeto
 projetos/imagina-so-longo-01-preso-no-dia-em-que--mxddtm7s, montagem `remotion/src/imaginaso/PresoNoPassado16x9.tsx` (comp
