@@ -1,0 +1,124 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1080x1920",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "13",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Imagina So 34 - 10 segundos pra arrumar o quarto",
+ "frames": [
+  {
+   "id": "fmxdn2yv8-0",
+   "prompt": "",
+   "text": "A visita chegou. Sua mãe gritou: você tem 10 segundos pra arrumar o quarto!",
+   "narration": "",
+   "titulo": "10 SEGUNDOS"
+  },
+  {
+   "id": "fmxdn2yv8-1",
+   "prompt": "",
+   "text": "10 segundos? Seu quarto tem roupa suja de 2019.",
+   "narration": ""
+  },
+  {
+   "id": "fmxdn2yv8-2",
+   "prompt": "",
+   "text": "No segundo 9, você enfiou 200 meias debaixo da cama.",
+   "narration": ""
+  },
+  {
+   "id": "fmxdn2yv8-3",
+   "prompt": "",
+   "text": "No 8, dobrou as roupas tão rápido que elas pegaram fogo.",
+   "narration": ""
+  },
+  {
+   "id": "fmxdn2yv8-4",
+   "prompt": "",
+   "text": "No 7, passou o aspirador. E sem querer, aspirou o gato.",
+   "narration": ""
+  },
+  {
+   "id": "fmxdn2yv8-5",
+   "prompt": "",
+   "text": "No 6, achou o controle que sumiu faz 3 anos.",
+   "narration": ""
+  },
+  {
+   "id": "fmxdn2yv8-6",
+   "prompt": "",
+   "text": "No 5, o quarto brilhou tanto que a vizinha botou óculos escuros.",
+   "narration": ""
+  },
+  {
+   "id": "fmxdn2yv8-7",
+   "prompt": "",
+   "text": "Aí, a maçaneta girou. Quatro...",
+   "narration": ""
+  },
+  {
+   "id": "fmxdn2yv8-8",
+   "prompt": "",
+   "text": "Três... Você teve a ideia: enfiar tudo no armário.",
+   "narration": ""
+  },
+  {
+   "id": "fmxdn2yv8-9",
+   "prompt": "",
+   "text": "Dois... O armário começou a tremer.",
+   "narration": ""
+  },
+  {
+   "id": "fmxdn2yv8-10",
+   "prompt": "",
+   "text": "Um... A sua mãe abriu a porta. E o armário explodiu.",
+   "narration": ""
+  },
+  {
+   "id": "fmxdn2yv8-11",
+   "prompt": "",
+   "text": "Uma avalanche de meias. A visita sumiu lá embaixo.",
+   "narration": ""
+  },
+  {
+   "id": "fmxdn2yv8-12",
+   "prompt": "",
+   "text": "E a sua mãe gritou: mais 10 segundos!",
+   "narration": ""
+  }
+ ],
+ "salvoEm": "2026-12-07T19:04:17.000Z"
+}

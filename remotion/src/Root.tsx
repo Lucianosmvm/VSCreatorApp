@@ -38,6 +38,7 @@ import { ImaginaSoQualPorta3D, PORTA_DUR } from "./imaginaso/QualPorta3D";
 import { ImaginaSoVoltaNoTempo3D, ImaginaSoVoltaNoTempo3Dv2, VOLTA_DUR } from "./imaginaso/VoltaNoTempo3D";
 import { ImaginaSoPresoNoPassado16x9, PRESO_DUR } from "./imaginaso/PresoNoPassado16x9";
 import { ImaginaSoPresoNoShort3D, SHORT_DUR } from "./imaginaso/PresoNoShort3D";
+import { ImaginaSoQuartoDez3D, QUARTO_DEZ_DUR } from "./imaginaso/QuartoDez3D";
 import { ImaginaSoDinos3D, DINOS_3D_DUR } from "./imaginaso/Dinos3D";
 import { ImaginaSoProfessora3D, PROFESSORA_DUR } from "./imaginaso/MaeProfessora3D";
 import { ImaginaSoProfessoraV2Previa, PROFESSORA_V2_PREVIA_DUR } from "./imaginaso/MaeProfessoraV2";
@@ -104,6 +105,7 @@ export const Root: React.FC = () => (
       <Composition id="imagina-so-31-3d" component={ImaginaSoQualPorta3D} durationInFrames={Math.round(PORTA_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-32-3d" component={ImaginaSoVoltaNoTempo3D} durationInFrames={Math.round(VOLTA_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-32-3d-v2" component={ImaginaSoVoltaNoTempo3Dv2} durationInFrames={Math.round(VOLTA_DUR * 30)} fps={30} width={1080} height={1920} />
+      <Composition id="imagina-so-34-3d" component={ImaginaSoQuartoDez3D} durationInFrames={Math.round(QUARTO_DEZ_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-33-3d" component={ImaginaSoPresoNoShort3D} durationInFrames={Math.round(SHORT_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-longo-01" component={ImaginaSoPresoNoPassado16x9} durationInFrames={Math.round(PRESO_DUR * 30)} fps={30} width={1920} height={1080} />
   <Composition id="imagina-so-23-3d" component={ImaginaSoPararTempo3D} width={1080} height={1920} fps={30}

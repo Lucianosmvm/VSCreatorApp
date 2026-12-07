@@ -187,7 +187,19 @@ botões 👍💬↗ à direita, @imaginasoh). Mãe = MODERADORA com o controle: 
 de costas + rastro), 2x (come o almoço em 1 s). Saída = o 👍 pulsando; 3-2-1, "ninguém curtiu a tempo" e o vídeo recomeça (o loop É a piada).
 Projeto projetos/imagina-so-33-preso-dentro-deste-short-mxdfwg73, fala a 1,1x, `remotion/src/imaginaso/PresoNoShort3D.tsx` (comp
 `imagina-so-33-3d`), entrega `exportacoes/imagina-so/imagina-so-33-preso-no-short-3d.mp4` (37,4 s) + `imagina-so-33-youtube.txt`.
-`remotion/stills.mjs` aceita `VEL=1.1` (padrão 1,05). Próximo número livre: **34**.
+`remotion/stills.mjs` aceita `VEL=1.1` (padrão 1,05).
+
+**#34 "E se a sua MÃE te desse só 10 SEGUNDOS pra arrumar o QUARTO? ⏰"** (07/12/2026) — continuação do formato do #24 (o mais visto do
+canal, 26 mil; "10 segundos" está em 2 dos 3 primeiros lugares): contador na tela o vídeo todo, cartão "SEGUNDO N", cada segundo
+uma faxina mais absurda (200 meias debaixo da cama, roupa pegando fogo, aspirou o gato, achou o controle, a vizinha bota óculos
+escuros), maçaneta gira no "Quatro…", tudo no armário, armário treme e explode no "Um…", avalanche de meias engole a visita,
+"mais 10 segundos!" → contador volta a 0:10 (loop). Projeto `projetos/imagina-so-34-10-segundos-pra-arrumar-o--mxdn2yv8`, 1.1x, ~45 s,
+`QuartoDez3D.tsx`, comp `imagina-so-34-3d`, `QuartoVivo3D` + objetos próprios no arquivo (`Porta3D` com maçaneta, `Armario3D`
+treme/estufa/explode, `Gato3D`, `Aspirador3D`, `Fogo3D`, `MonteMeias`, `OculosEscuros`, campo `extra` no ator para acessório na cabeça).
+Exportado em `exportacoes/imagina-so/imagina-so-34-10-segundos-quarto-3d.mp4` + `imagina-so-34-youtube.txt`.
+Lições: na cena com o boneco entre a câmera e o alvo ele tampa tudo; deixar o ator ≥ 1 unidade fora da linha câmera→alvo.
+Close da mãe com coroa e título por cima: `closeRosto(..., { dist: 4.0–4.4, alto: -0.2 })`. Objeto pequeno na mão some no close:
+desenhar solto na frente do peito. Estouro2D por cima do rosto esconde o acessório (tirei o 😎). Próximo número livre: **35**.
 **LONGO 01 "E se você ficasse PRESO no dia em que seus pais se conheceram? ⏪"** (07/12/2026) — 1º vídeo longo do canal, 16:9,
 ~8:13 (60 cenas, 1.420 palavras, vel 1,05). Roteiro `docs/imagina-so-longo-01-preso-no-passado.json`, projeto
 projetos/imagina-so-longo-01-preso-no-dia-em-que--mxddtm7s, montagem `remotion/src/imaginaso/PresoNoPassado16x9.tsx` (comp

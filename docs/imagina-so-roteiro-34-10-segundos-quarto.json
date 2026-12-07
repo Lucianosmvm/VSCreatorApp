@@ -1,0 +1,19 @@
+{
+  "nome": "Imagina So 34 - 10 segundos pra arrumar o quarto",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"texto": "A visita chegou. Sua mãe gritou: você tem 10 segundos pra arrumar o quarto!", "titulo": "10 SEGUNDOS"},
+    {"texto": "10 segundos? Seu quarto tem roupa suja de 2019."},
+    {"texto": "No segundo 9, você enfiou 200 meias debaixo da cama."},
+    {"texto": "No 8, dobrou as roupas tão rápido que elas pegaram fogo."},
+    {"texto": "No 7, passou o aspirador. E sem querer, aspirou o gato."},
+    {"texto": "No 6, achou o controle que sumiu faz 3 anos."},
+    {"texto": "No 5, o quarto brilhou tanto que a vizinha botou óculos escuros."},
+    {"texto": "Aí, a maçaneta girou. Quatro..."},
+    {"texto": "Três... Você teve a ideia: enfiar tudo no armário."},
+    {"texto": "Dois... O armário começou a tremer."},
+    {"texto": "Um... A sua mãe abriu a porta. E o armário explodiu."},
+    {"texto": "Uma avalanche de meias. A visita sumiu lá embaixo."},
+    {"texto": "E a sua mãe gritou: mais 10 segundos!"}
+  ]
+}
