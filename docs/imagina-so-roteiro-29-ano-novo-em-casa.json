@@ -1,0 +1,17 @@
+{
+  "nome": "Imagina So 29 - ano novo na sua casa",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"texto": "O Ano Novo vai ser na sua casa.", "titulo": "ANO NOVO 🎆"},
+    {"texto": "A sua mãe convidou 4 pessoas. O tio Nando disse: vou levar uns amigos."},
+    {"texto": "Chegou um ônibus. Lotado."},
+    {"texto": "O seu pai acendeu a churrasqueira pra 100 pessoas."},
+    {"texto": "A vó deu lentilha pra todo mundo. Pra dar sorte."},
+    {"texto": "O vizinho trouxe uma banda. Com bumbo."},
+    {"texto": "Já eram 400 pessoas dançando. O chão começou a tremer."},
+    {"texto": "E aí, faltando 1 minuto, a luz acabou."},
+    {"texto": "A sua mãe subiu no sofá e acendeu a lanterna do celular."},
+    {"texto": "400 lanternas acenderam junto. Dez, nove, oito…"},
+    {"texto": "Feliz Ano Novo! E o tio Nando: ano que vem é aqui de novo?"}
+  ]
+}

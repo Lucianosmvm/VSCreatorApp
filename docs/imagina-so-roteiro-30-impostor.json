@@ -1,0 +1,17 @@
+{
+  "nome": "Imagina So 30 - impostor na familia",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"texto": "Um da sua família é um impostor. Você descobre quem?", "titulo": "IMPOSTOR 🤖"},
+    {"texto": "Sete da manhã. Todo mundo no café."},
+    {"texto": "A sua mãe sorriu. Numa segunda-feira."},
+    {"texto": "O seu pai comeu brócolis. E pediu mais."},
+    {"texto": "A vó tomou 3 cafés e não piscou nenhuma vez."},
+    {"texto": "E você acordou antes do despertador."},
+    {"texto": "De noite, alguém desceu a escada sem fazer barulho."},
+    {"texto": "Foi até a tomada. E se ligou nela."},
+    {"texto": "E aí, de manhã, você achou um parafuso na cadeira."},
+    {"texto": "Todo mundo olhou pra todo mundo."},
+    {"texto": "Quem é o impostor?"}
+  ]
+}

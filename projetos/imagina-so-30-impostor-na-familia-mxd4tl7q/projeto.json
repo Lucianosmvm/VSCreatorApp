@@ -1,0 +1,112 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1080x1920",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "11",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Imagina So 30 - impostor na familia",
+ "frames": [
+  {
+   "id": "fmxd4tl7q-0",
+   "prompt": "",
+   "text": "Um da sua família é um impostor. Você descobre quem?",
+   "narration": "",
+   "titulo": "IMPOSTOR 🤖"
+  },
+  {
+   "id": "fmxd4tl7q-1",
+   "prompt": "",
+   "text": "Sete da manhã. Todo mundo no café.",
+   "narration": ""
+  },
+  {
+   "id": "fmxd4tl7q-2",
+   "prompt": "",
+   "text": "A sua mãe sorriu. Numa segunda-feira.",
+   "narration": ""
+  },
+  {
+   "id": "fmxd4tl7q-3",
+   "prompt": "",
+   "text": "O seu pai comeu brócolis. E pediu mais.",
+   "narration": ""
+  },
+  {
+   "id": "fmxd4tl7q-4",
+   "prompt": "",
+   "text": "A vó tomou 3 cafés e não piscou nenhuma vez.",
+   "narration": ""
+  },
+  {
+   "id": "fmxd4tl7q-5",
+   "prompt": "",
+   "text": "E você acordou antes do despertador.",
+   "narration": ""
+  },
+  {
+   "id": "fmxd4tl7q-6",
+   "prompt": "",
+   "text": "De noite, alguém desceu a escada sem fazer barulho.",
+   "narration": ""
+  },
+  {
+   "id": "fmxd4tl7q-7",
+   "prompt": "",
+   "text": "Foi até a tomada. E se ligou nela.",
+   "narration": ""
+  },
+  {
+   "id": "fmxd4tl7q-8",
+   "prompt": "",
+   "text": "E aí, de manhã, você achou um parafuso na cadeira.",
+   "narration": ""
+  },
+  {
+   "id": "fmxd4tl7q-9",
+   "prompt": "",
+   "text": "Todo mundo olhou pra todo mundo.",
+   "narration": ""
+  },
+  {
+   "id": "fmxd4tl7q-10",
+   "prompt": "",
+   "text": "Quem é o impostor?",
+   "narration": ""
+  }
+ ],
+ "salvoEm": "2026-12-07T10:33:06.000Z"
+}

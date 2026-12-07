@@ -145,7 +145,18 @@ gato quadrado da vó, dragão de giz sem coleira (voa, come o bolo, queima a cor
 pegando o lápis (borracha gigante passa e apaga), família inteira no sofá (`Sofa3D` esc 1.3) e loop: você pega o lápis de novo.
 Fonte `DesenhoReal3D.tsx`, comp `imagina-so-28-3d`, projeto `projetos/imagina-so-28-desenho-vira-real-mxd46c39`.
 **Feito e exportado (07/12/2026)**: `exportacoes/imagina-so/imagina-so-28-desenho-real-3d.mp4` (39,8 s) + `imagina-so-28-youtube.txt`.
-Lição: close da mãe com coroa precisa de câmera própria (alvo y 2.5, dist ≥ 5), o `closeRosto` corta a coroa. Próximo número livre: **29**.
+Lição: close da mãe com coroa precisa de câmera própria (alvo y 2.5, dist ≥ 5), o `closeRosto` corta a coroa. Próximo número livre: **29** → ver #29/#30.
+**#29 "E se o ANO NOVO fosse na SUA casa? 🎆"** — EM ANDAMENTO (07/12/2026): narrado (projeto `projetos/imagina-so-29-ano-novo-na-sua-casa-mxd4lpv2`),
+montado em `AnoNovo3D.tsx` (comp `imagina-so-29-3d`), rascunho renderizado e ainda NÃO revisado nem exportado. Painéis "👥 convidados" (4 → 400)
++ relógio (23:50 → 00:00), multidão barata `Gente`/`Multidao`, contagem gigante 10-9-8. Publicar 28–31/12. Cuidado: `W(10, "novo", 1)`
+(o 1º "novo" é o de "Ano Novo").
+**#30 "Um da sua família é um IMPOSTOR 🤖 — você descobre quem?"** — 1º formato MISTÉRIO (curiosidade + comentário). Cada fala deixa um
+suspeito (mãe sorriu na segunda, pai pediu brócolis, vó não piscou, você acordou antes do despertador); a impostora é a VÓ, com pistas
+só visuais (olhos vermelhos por 2 quadros no café e no último quadro, fumaça na orelha, silhueta de coque à noite, cabo rosa do tricô na
+tomada, parafuso na cadeira de balanço). Painel fixo dos 4 suspeitos (ficam vermelhos ⚠️), selo SUSPEITO, cartão "❓" de 0,5 s no loop.
+Resposta só no comentário fixado do dia seguinte (texto pronto no txt). Fonte `Impostor3D.tsx`, comp `imagina-so-30-3d`, projeto
+`projetos/imagina-so-30-impostor-na-familia-mxd4tl7q`. **Feito e exportado (07/12/2026)**: `exportacoes/imagina-so/imagina-so-30-impostor-3d.mp4`
+(30,4 s) + `imagina-so-30-youtube.txt`. Se render bem: parte 2 "O impostor voltou… e agora são 2". Próximo número livre: **31**.
 Rede da empresa derruba resposta grande da ElevenLabs (`RemoteDisconnected`): narre com `VSC_EL_BLOCO=220 python ferramentas/narrar.py <id>`.
 
 ## Diretrizes de retenção (análise do canal, 26/11/2026)
