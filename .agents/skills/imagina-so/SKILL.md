@@ -163,7 +163,16 @@ luz roxa e alguém bate 3 vezes (TOC!). Placar fixo 🚪1 🚪2 🚪3 (❌ nas d
 cartão "1 2 3" de 0,5 s e loop para o close da mãe com a chave. Fonte `QualPorta3D.tsx`, comp `imagina-so-31-3d`, projeto
 `projetos/imagina-so-31-qual-porta-voce-abriria-mxd57a3n`. **Feito e exportado (07/12/2026)**: `exportacoes/imagina-so/imagina-so-31-qual-porta-3d.mp4`
 (26,2 s) + `imagina-so-31-youtube.txt`. Parte 2 = revelar a porta 3 com os palpites mais curtidos. Lição: plano das 3 portas em 9:16 pede
-portas a 2,05 de distância e câmera a ~10; parede alta (11) para o céu não aparecer. Próximo número livre: **32**.
+portas a 2,05 de distância e câmera a ~10; parede alta (11) para o céu não aparecer. Próximo número livre: **32** → ver #32.
+**#32 "E se você voltasse pro dia em que seus PAIS se conheceram? ⏪"** — tendência real (EN "What If You Got Stuck in the Year
+Your Parents Met?", 635 mil em 3 dias, dados yt-dlp de 07/12/2026). Rebobinar com fita/VHS + câmera girando (`roll`) e ano 2026 → 1999,
+praça de 1999 em sépia, pai jovem de cabelão + violão (câmera orbitando), mãe jovem de aparelho que ganha a coroa no "mandava",
+sorvete em câmera lenta + quadro congelado (⏸, borda branca), você piscando/sumindo com barra "🧍 VOCÊ %", empurrão + SPLASH,
+volta ⏩ para a sala e close da mãe desconfiada → loop no close do filho. Fonte `VoltaNoTempo3D.tsx`, comp `imagina-so-32-3d`, projeto
+`projetos/imagina-so-32-dia-em-que-seus-pais-se-co-mxd7epsc`. **Feito e exportado (07/12/2026)**: `exportacoes/imagina-so/imagina-so-32-volta-no-tempo-3d.mp4`
+(33,5 s) + `imagina-so-32-youtube.txt`. Lições: quadro congelado = `estado(CONGELA[0] - 0.001)` (sem o -0.001 recursão infinita);
+personagem de perfil (rotY ±π/2) esconde o rosto atrás do cabelo → usar ±(π/2 − 0,75); nada de filho em primeiro plano nos planos abertos.
+Próximo número livre: **33**.
 Rede da empresa derruba resposta grande da ElevenLabs (`RemoteDisconnected`): narre com `VSC_EL_BLOCO=220 python ferramentas/narrar.py <id>`.
 
 ## Diretrizes de retenção (análise do canal, 26/11/2026)

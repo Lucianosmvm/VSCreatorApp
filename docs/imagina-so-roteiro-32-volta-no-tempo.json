@@ -1,0 +1,16 @@
+{
+  "nome": "Imagina So 32 - dia em que seus pais se conheceram",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"texto": "Você caiu no passado. No dia em que os seus pais se conheceram.", "titulo": "VOLTA NO TEMPO ⏪"},
+    {"texto": "O seu pai tinha cabelão. E achava que era cantor."},
+    {"texto": "A sua mãe usava aparelho. E já mandava em todo mundo."},
+    {"texto": "Ele ia derrubar sorvete nela. Foi assim que eles se conheceram."},
+    {"texto": "Mas você pegou o sorvete no ar. Sem querer."},
+    {"texto": "Eles nem se olharam. E a sua mão começou a sumir."},
+    {"texto": "Você empurrou o seu pai. Ele caiu de cara no sorvete."},
+    {"texto": "A sua mãe riu tanto que se apaixonou."},
+    {"texto": "E aí, você voltou pra casa. E a sua mãe te olhou estranho."},
+    {"texto": "Ela disse: eu já te vi em algum lugar."}
+  ]
+}
