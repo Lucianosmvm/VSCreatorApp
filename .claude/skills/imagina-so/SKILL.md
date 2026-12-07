@@ -156,7 +156,14 @@ só visuais (olhos vermelhos por 2 quadros no café e no último quadro, fumaça
 tomada, parafuso na cadeira de balanço). Painel fixo dos 4 suspeitos (ficam vermelhos ⚠️), selo SUSPEITO, cartão "❓" de 0,5 s no loop.
 Resposta só no comentário fixado do dia seguinte (texto pronto no txt). Fonte `Impostor3D.tsx`, comp `imagina-so-30-3d`, projeto
 `projetos/imagina-so-30-impostor-na-familia-mxd4tl7q`. **Feito e exportado (07/12/2026)**: `exportacoes/imagina-so/imagina-so-30-impostor-3d.mp4`
-(30,4 s) + `imagina-so-30-youtube.txt`. Se render bem: parte 2 "O impostor voltou… e agora são 2". Próximo número livre: **31**.
+(30,4 s) + `imagina-so-30-youtube.txt`. Se render bem: parte 2 "O impostor voltou… e agora são 2". Próximo número livre: **31** → ver #31.
+**#31 "Qual PORTA você abriria? 🚪 1, 2 ou 3"** — formato ESCOLHA + MISTÉRIO. Porta 1 = piscina de chocolate (amargo, o pai de boia
+dentro), porta 2 = quarto de videogame (cada console ganha um caderno de lição), porta 3 nunca abre: a vó espia e foge, a porta treme com
+luz roxa e alguém bate 3 vezes (TOC!). Placar fixo 🚪1 🚪2 🚪3 (❌ nas duas primeiras, ❓ piscando na 3), portas com número de 7 segmentos,
+cartão "1 2 3" de 0,5 s e loop para o close da mãe com a chave. Fonte `QualPorta3D.tsx`, comp `imagina-so-31-3d`, projeto
+`projetos/imagina-so-31-qual-porta-voce-abriria-mxd57a3n`. **Feito e exportado (07/12/2026)**: `exportacoes/imagina-so/imagina-so-31-qual-porta-3d.mp4`
+(26,2 s) + `imagina-so-31-youtube.txt`. Parte 2 = revelar a porta 3 com os palpites mais curtidos. Lição: plano das 3 portas em 9:16 pede
+portas a 2,05 de distância e câmera a ~10; parede alta (11) para o céu não aparecer. Próximo número livre: **32**.
 Rede da empresa derruba resposta grande da ElevenLabs (`RemoteDisconnected`): narre com `VSC_EL_BLOCO=220 python ferramentas/narrar.py <id>`.
 
 ## Diretrizes de retenção (análise do canal, 26/11/2026)

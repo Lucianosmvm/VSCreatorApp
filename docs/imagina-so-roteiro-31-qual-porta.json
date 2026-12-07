@@ -1,0 +1,15 @@
+{
+  "nome": "Imagina So 31 - qual porta voce abriria",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"texto": "A sua mãe te deu 3 portas. Você só pode abrir uma.", "titulo": "QUAL PORTA? 🚪"},
+    {"texto": "Na porta 1: uma piscina de chocolate."},
+    {"texto": "Mas é chocolate amargo. E o seu pai já tá nadando nela."},
+    {"texto": "Na porta 2: um quarto cheio de videogame."},
+    {"texto": "Mas cada jogo vem com uma lição de casa."},
+    {"texto": "A vó espiou a porta 3. E saiu correndo."},
+    {"texto": "E aí, a porta 3 começou a tremer."},
+    {"texto": "Alguém lá dentro bateu. Três vezes."},
+    {"texto": "Qual porta você abriria?"}
+  ]
+}
