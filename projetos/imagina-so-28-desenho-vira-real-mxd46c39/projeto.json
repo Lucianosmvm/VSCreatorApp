@@ -1,0 +1,118 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1080x1920",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "12",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Imagina So 28 - desenho vira real",
+ "frames": [
+  {
+   "id": "fmxd46c39-0",
+   "prompt": "",
+   "text": "Tudo que você desenha vira real.",
+   "narration": "",
+   "titulo": "DESENHO REAL ✏️"
+  },
+  {
+   "id": "fmxd46c39-1",
+   "prompt": "",
+   "text": "Você desenhou um sorvete. Ele pulou do papel, geladinho.",
+   "narration": ""
+  },
+  {
+   "id": "fmxd46c39-2",
+   "prompt": "",
+   "text": "Depois, um skate com foguete. Você foi pra escola voando.",
+   "narration": ""
+  },
+  {
+   "id": "fmxd46c39-3",
+   "prompt": "",
+   "text": "O seu pai pediu um carro novo. Você desenhou… com três rodas.",
+   "narration": ""
+  },
+  {
+   "id": "fmxd46c39-4",
+   "prompt": "",
+   "text": "A vó pediu um gatinho. Saiu um gato quadrado.",
+   "narration": ""
+  },
+  {
+   "id": "fmxd46c39-5",
+   "prompt": "",
+   "text": "Aí você desenhou um dragão. Mas esqueceu de desenhar a coleira.",
+   "narration": ""
+  },
+  {
+   "id": "fmxd46c39-6",
+   "prompt": "",
+   "text": "O dragão de giz de cera saiu voando pela casa.",
+   "narration": ""
+  },
+  {
+   "id": "fmxd46c39-7",
+   "prompt": "",
+   "text": "Comeu o bolo, queimou a cortina e sentou no sofá do pai.",
+   "narration": ""
+  },
+  {
+   "id": "fmxd46c39-8",
+   "prompt": "",
+   "text": "E aí, a sua mãe pegou o lápis.",
+   "narration": ""
+  },
+  {
+   "id": "fmxd46c39-9",
+   "prompt": "",
+   "text": "Ela desenhou uma borracha gigante. E apagou toda a bagunça.",
+   "narration": ""
+  },
+  {
+   "id": "fmxd46c39-10",
+   "prompt": "",
+   "text": "Depois desenhou a família inteira junta, no sofá novinho.",
+   "narration": ""
+  },
+  {
+   "id": "fmxd46c39-11",
+   "prompt": "",
+   "text": "Aí você pegou o lápis de novo.",
+   "narration": ""
+  }
+ ],
+ "salvoEm": "2026-12-07T10:15:01.000Z"
+}

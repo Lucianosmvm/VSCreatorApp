@@ -137,7 +137,15 @@ pro carteiro, desliga a TV com a pata, pai na louça, virada "E aí, de noite…
 e abraça o filho; loop: o Bolinha olha pra ela e abre a boca. Cachorro próprio do episódio `Bolinha` (barriga 0..1, boca, brava,
 dorme, pata, treme; escala 1.8) em `CachorroMae3D.tsx`, comp `imagina-so-27-3d`, projeto `projetos/imagina-so-27-cachorro-engoliu-a-mae-mx9cwnnh`.
 **Feito e exportado (04/12/2026)**: `exportacoes/imagina-so/imagina-so-27-cachorro-engoliu-mae-3d.mp4` (42,8 s) + `imagina-so-27-youtube.txt`.
-Lição: cachorro na escala 1.8 pede close com distância ≥ 4,2 (`closeDog`) e planos abertos a ~10 de distância. Próximo número livre: **28**.
+Lição: cachorro na escala 1.8 pede close com distância ≥ 4,2 (`closeDog`) e planos abertos a ~10 de distância. Próximo número livre: **28** → ver #28.
+**#28 "E se tudo que você DESENHASSE virasse REAL? ✏️"** — tema próprio (fora da lista do Skylox), padrão novo. Contador fixo
+"✏️ DESENHOS VIVOS: n" (amarelo; ⚠️ vermelho no dragão; 0 depois da borracha; ❤️ 1 na família), desenhos com contorno grosso
+(`G = 0.07`, cara de giz): sorvete pulando do papel, skate com foguete na rua (`Rua3D` com desloc), carro de 3 rodas mancando,
+gato quadrado da vó, dragão de giz sem coleira (voa, come o bolo, queima a cortina, senta no sofá do pai), virada "E aí…" com a mãe
+pegando o lápis (borracha gigante passa e apaga), família inteira no sofá (`Sofa3D` esc 1.3) e loop: você pega o lápis de novo.
+Fonte `DesenhoReal3D.tsx`, comp `imagina-so-28-3d`, projeto `projetos/imagina-so-28-desenho-vira-real-mxd46c39`.
+**Feito e exportado (07/12/2026)**: `exportacoes/imagina-so/imagina-so-28-desenho-real-3d.mp4` (39,8 s) + `imagina-so-28-youtube.txt`.
+Lição: close da mãe com coroa precisa de câmera própria (alvo y 2.5, dist ≥ 5), o `closeRosto` corta a coroa. Próximo número livre: **29**.
 Rede da empresa derruba resposta grande da ElevenLabs (`RemoteDisconnected`): narre com `VSC_EL_BLOCO=220 python ferramentas/narrar.py <id>`.
 
 ## Diretrizes de retenção (análise do canal, 26/11/2026)
