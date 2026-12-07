@@ -173,6 +173,14 @@ volta ⏩ para a sala e close da mãe desconfiada → loop no close do filho. Fo
 (33,5 s) + `imagina-so-32-youtube.txt`. Lições: quadro congelado = `estado(CONGELA[0] - 0.001)` (sem o -0.001 recursão infinita);
 personagem de perfil (rotY ±π/2) esconde o rosto atrás do cabelo → usar ±(π/2 − 0,75); nada de filho em primeiro plano nos planos abertos.
 Próximo número livre: **33**.
+**Kit VIVO 2 (07/12/2026, `remotion/src/imaginaso/KitVivo.tsx`)** — da comparação com o canal Vida de Bloco (2D, mesmo formato
+"E se a sua mãe…", picos de 533 mil): título escrito no 1º quadro, fundos de raios, estrela de gibi, cenas em 1ª pessoa, interface de jogo,
+cenários cheios e movimento exagerado. Peças: `CapaTitulo` (3–4 linhas no topo nos ~2,6 s iniciais e no loop; empurrar placar de ano/
+contador para baixo enquanto aparece), `Raios2D` (vai ATRÁS do ThreeCanvas: nas falas de impacto não desenhar o cenário = "palco"),
+`Estouro2D` (estrela + palavra/número gigante, substitui a `Faixa3D`), `Velocidade2D`, `POV2D` (mãos de bloco em 1ª pessoa, com
+`tela` = celular), `StatusCelular`, `FaseHUD`, `LuzVivo` (chave + contorno rosa/ciano), `Fantasma3D`/`Rastro3D` (cópias
+transparentes), `ChuvaObjetos3D`, `QuartoVivo3D` (quarto roxo cheio), `CEU_POR_DO_SOL`. 1º uso: **#32 v2** (`imagina-so-32-3d-v2`,
+`exportacoes/imagina-so/imagina-so-32-volta-no-tempo-3d-v2.mp4`, mesma narração). **Usar o kit em todo Short novo a partir do #33.**
 Rede da empresa derruba resposta grande da ElevenLabs (`RemoteDisconnected`): narre com `VSC_EL_BLOCO=220 python ferramentas/narrar.py <id>`.
 
 ## Diretrizes de retenção (análise do canal, 26/11/2026)

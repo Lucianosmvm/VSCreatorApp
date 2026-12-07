@@ -6,6 +6,7 @@ import { COR, mola, useT } from "./Bloco";
 import { Boneco3D, Brilhos, Caixa, Camera, Coracao3D, type Expr, VIVO, closeRosto, exprSeq, tremor } from "./Bloco3D";
 import { Poof3D, Respingo3D } from "./Objetos3D";
 import { Sala3D } from "../laemcasa/Kit";
+import { CEU_POR_DO_SOL, CapaTitulo, ChuvaObjetos3D, Estouro2D, LuzVivo, POV2D, QuartoVivo3D, Raios2D, Rastro3D, Velocidade2D } from "./KitVivo";
 import { Chave3D, Faixa3D, Flash, Legenda3D, Marca3D, Sobe3D, chavesAuto, montarFala, type Banner } from "./Camada2D";
 
 // Imagina Só #32: "E se você voltasse pro dia em que seus PAIS se conheceram? ⏪" — viagem no tempo (tendência real:
@@ -118,9 +119,10 @@ const Arvore: React.FC<{ p: V3; h?: number }> = ({ p, h = 1 }) => (
     <Caixa p={[0, 4.0, 0]} s={[1.4, 0.8, 1.4]} cor="#4fc24a" contorno={0.04} />
   </group>
 );
-const Praca: React.FC<{ t: number }> = ({ t }) => (
+const Praca: React.FC<{ t: number; vivo?: boolean }> = ({ t, vivo = false }) => (
   <group>
-    <Caixa p={[0, -0.1, 0]} s={[30, 0.2, 24]} cor="#7bd66b" contorno={0.04} />
+    <Caixa p={[0, -0.1, 0]} s={[30, 0.2, 24]} cor={vivo ? "#4fd34a" : "#7bd66b"} contorno={0.04} />
+    {vivo && [[-3.5, 3.2, "#ff5fa2"], [3.8, 3.6, "#ffd23f"], [-1.2, 4.2, "#4fd8ff"], [5.6, 2.4, "#ff8a3d"], [-5.8, 2.6, "#ffffff"]].map(([x, z, c], i) => <Caixa key={i} p={[x as number, 0.12, z as number]} s={[0.3, 0.2, 0.3]} cor={c as string} contorno={0.02} />)}
     <Caixa p={[0, 0.02, 0.6]} s={[30, 0.04, 2.4]} cor="#e8d2a4" contorno={0.02} />
     <Arvore p={[-6.5, 0, -4]} h={1.1} /><Arvore p={[6.2, 0, -4.5]} /><Arvore p={[-2.2, 0, -7]} h={1.2} /><Arvore p={[2.8, 0, -7.5]} h={0.9} />
     {/* banco */}
@@ -309,20 +311,41 @@ const estado = (t: number): Estado => {
 const TREMORES: [number, number, number][] = [[CAIU0, 0.3, 0.06], [TR1[1] - 0.05, 0.35, 0.1], [MANDAVA, 0.25, 0.05], [AR, 0.3, 0.08], [MAO, 0.6, 0.05],
   [EMPURROU, 0.25, 0.06], [SORVETE6, 0.4, 0.12], [TR2[1] - 0.05, 0.35, 0.1], [LUGAR, 0.35, 0.07]];
 
-const Cena3D: React.FC = () => {
+// ── v2 (kit VIVO): palco de raios nas falas de impacto, POV das mãos sumindo, rastro, quarto vivo ──
+const PALCOS: { a: number; b: number; c1: string; c2: string }[] = [
+  { a: CABELAO - 0.05, b: S[2] - 0.05, c1: "#ff8a3d", c2: "#ffb347" },
+  { a: MANDAVA - 0.05, b: S[3] - 0.05, c1: "#ff5fa2", c2: "#ff8fc4" },
+  { a: MAO - 0.1, b: S[6] - 0.05, c1: "#5a2bb0", c2: "#7b4bd6" },
+  { a: APAIXONOU - 0.1, b: S[8] - 0.05, c1: "#ff5fa2", c2: "#ffa3cf" },
+  { a: ESTRANHO - 0.1, b: LOOP0, c1: "#3a1f7a", c2: "#5a2bb0" },
+];
+const palcoDe = (t: number) => (t >= LOOP0 ? undefined : PALCOS.find((p) => t >= p.a && t < p.b));
+const POV_MAO: [number, number] = [MAO - 0.1, S[6] - 0.05];
+
+const Cena3D: React.FC<{ v2?: boolean }> = ({ v2 = false }) => {
   const { t } = useT();
   const e = estado(t);
+  const palco = v2 && palcoDe(t);
+  const pov = v2 && emTR(t, POV_MAO);
+  const k = cenaDe(t);
+  const rastroDe = (idx: number) => (x: number) => { const a = estado(x).atores[idx]; return a ? <Personagem a={a.a} tipo={a.tipo} t={x} /> : null; };
   const tr = soma([0, 0, 0], ...TREMORES.map(([a, d, amp]) => tremor(t, a, d, amp)));
   return (
     <>
       <Camera pos={soma(e.cam.pos, tr)} alvo={e.cam.alvo} fov={e.cam.fov ?? 50} roll={e.cam.roll ?? 0} />
-      <ambientLight intensity={VIVO.luz.ambiente} />
-      <hemisphereLight args={["#e6f6ff", "#ffd9ec", 0.55]} />
-      <directionalLight position={[6, 12, 8]} intensity={VIVO.luz.sol} castShadow shadow-mapSize={[2048, 2048]}
-        shadow-camera-left={-14} shadow-camera-right={14} shadow-camera-top={14} shadow-camera-bottom={-14} />
-      {e.local === "sala" ? <Sala3D /> : <Praca t={t} />}
-      {e.atores.map((x, i) => <Personagem key={i} a={x.a} tipo={x.tipo} t={t} />)}
-      {e.objs}
+      {v2 ? <LuzVivo /> : <>
+        <ambientLight intensity={VIVO.luz.ambiente} />
+        <hemisphereLight args={["#e6f6ff", "#ffd9ec", 0.55]} />
+        <directionalLight position={[6, 12, 8]} intensity={VIVO.luz.sol} castShadow shadow-mapSize={[2048, 2048]}
+          shadow-camera-left={-14} shadow-camera-right={14} shadow-camera-top={14} shadow-camera-bottom={-14} />
+      </>}
+      {palco ? null : e.local === "sala" ? (v2 ? <QuartoVivo3D t={t} /> : <Sala3D />) : <Praca t={t} vivo={v2} />}
+      {!pov && e.atores.map((x, i) => <Personagem key={i} a={x.a} tipo={x.tipo} t={t} />)}
+      {!pov && e.objs}
+      {v2 && k === 4 && t >= PEGOU && t < AR + 0.4 && <Rastro3D t={Math.min(t, CONGELA[0] - 0.001)} quadro={rastroDe(0)} n={3} passo={0.07} />}
+      {v2 && k === 6 && t >= CAIU6 && t < CARA + 0.3 && <Rastro3D t={t} quadro={rastroDe(1)} n={3} passo={0.06} />}
+      {v2 && t >= APAIXONOU - 0.1 && t < S[8] && <ChuvaObjetos3D t={t} t0={APAIXONOU - 0.1} n={14} area={[8, 4]} centro={[ENCONTRO + 3.0, 0, -1]}
+        item={() => <Coracao3D esc={0.45} />} />}
     </>
   );
 };
@@ -341,12 +364,12 @@ const anoDe = (t: number) => {
   if (t < TR2[1]) return Math.round(1999 + 27 * inOut(lin(t, TR2[0], TR2[1] - 0.1)));
   return 2026;
 };
-const Ano: React.FC = () => {
+const Ano: React.FC<{ top?: number }> = ({ top = 150 }) => {
   const { t } = useT();
   const ano = anoDe(t);
   const gira = emTR(t, TR1) || emTR(t, TR2);
   return (
-    <div style={{ position: "absolute", left: 0, right: 0, top: 150, textAlign: "center" }}>
+    <div style={{ position: "absolute", left: 0, right: 0, top, textAlign: "center" }}>
       <span style={{ ...cartao, display: "inline-block", padding: "4px 30px", fontSize: 58, background: ano === 1999 ? "#ffe0a8" : "#ffffff",
         transform: `scale(${gira ? 1.15 : 1}) rotate(${gira ? Math.sin(t * 40) * 4 : 0}deg)` }}>📅 {ano}</span>
     </div>
@@ -429,25 +452,41 @@ const SONS: { t: number; s: string; v: number }[] = [
 
 const passado = (t: number) => t >= TR1[1] - 0.25 && t < TR2[0] + 0.3 && t < LOOP0;
 
-export const ImaginaSoVoltaNoTempo3D: React.FC = () => {
+const CAPA_T1 = 2.6;
+const VoltaNoTempo: React.FC<{ v2?: boolean }> = ({ v2 = false }) => {
   const { t } = useT();
   const loop = t >= LOOP0;
   const e = estado(t);
   const k = loop ? 0 : cenaDe(t);
   const rosa = k === 7;
-  const fundo = e.local === "sala" ? VIVO.ceu : rosa ? VIVO.ceuRosa : "linear-gradient(180deg, #f0b46a 0%, #ffdcaa 70%)";
+  const fundo = e.local === "sala" ? VIVO.ceu : rosa ? VIVO.ceuRosa : v2 ? CEU_POR_DO_SOL : "linear-gradient(180deg, #f0b46a 0%, #ffdcaa 70%)";
+  const palco = v2 ? palcoDe(t) : undefined;
+  const capa = v2 && (t < CAPA_T1 || loop);
   return (
     <AbsoluteFill style={{ background: fundo }}>
+      {palco && <Raios2D cor1={palco.c1} cor2={palco.c2} cy={40} />}
       <ThreeCanvas width={1080} height={1920} shadows flat camera={{ fov: 50, position: [0, 2.2, 8], near: 0.1, far: 200 }}>
-        <Cena3D />
+        <Cena3D v2={v2} />
       </ThreeCanvas>
-      {passado(t) && !rosa && <AbsoluteFill style={{ background: "rgba(255,190,110,.18)", mixBlendMode: "multiply" }} />}
+      {!v2 && passado(t) && !rosa && <AbsoluteFill style={{ background: "rgba(255,190,110,.18)", mixBlendMode: "multiply" }} />}
       {k === 5 && t >= MAO - 0.1 && <AbsoluteFill style={{ background: "radial-gradient(ellipse at center, rgba(90,40,200,0) 35%, rgba(70,20,160,.55) 100%)" }} />}
+      {v2 && <>
+        <Velocidade2D t0={TR1[0]} t1={TR1[1]} />
+        <Velocidade2D t0={PEGOU} t1={CONGELA[0]} cy={40} />
+        <Velocidade2D t0={EMPURROU} t1={CARA + 0.2} cx={60} cy={55} />
+        <POV2D t0={POV_MAO[0]} t1={POV_MAO[1]} pele="#bfe0ff" treme={1} opacidade={Math.floor(t * 30) % 4 < 2 ? 0.35 : 1 - 0.5 * lin(t, MAO, SUMIR + 0.5)} />
+      </>}
       <Marca3D />
-      <Ano />
+      {capa && <CapaTitulo t1={CAPA_T1} loop0={LOOP0} linhas={[{ txt: "E SE VOCÊ VOLTASSE", tam: 76 }, { txt: "NO TEMPO ⏪", tam: 150, cor: COR.amarelo },
+        { txt: "PRO DIA EM QUE SEUS PAIS", tam: 60 }, { txt: "SE CONHECERAM?", tam: 60 }]} />}
+      <Ano top={capa ? 640 : 150} />
       <Voce />
       <Notas />
-      {BANNERS.map((b, i) => <Faixa3D key={i} {...b} />)}
+      {!v2 && BANNERS.map((b, i) => <Faixa3D key={i} {...b} />)}
+      {v2 && <>
+        <Estouro2D t0={AR - 0.05} t1={AR + 0.9} txt="PEGOU!" sub="🍦 no ar" tam={170} y={300} />
+        <Estouro2D t0={SORVETE6 - 0.1} t1={SORVETE6 + 1.0} txt="SPLASH!" sub="🍦💥" cor="#ff5fa2" corTxt="#ffffff" tam={160} y={300} />
+      </>}
       <Congela />
       <Fita />
       {!loop && <Chave3D chaves={CHAVES} y={1200} tam={160} />}
@@ -464,3 +503,6 @@ export const ImaginaSoVoltaNoTempo3D: React.FC = () => {
     </AbsoluteFill>
   );
 };
+export const ImaginaSoVoltaNoTempo3D: React.FC = () => <VoltaNoTempo />;
+/** v2 com o kit VIVO (KitVivo.tsx): mesma narração e mesmo roteiro visual. */
+export const ImaginaSoVoltaNoTempo3Dv2: React.FC = () => <VoltaNoTempo v2 />;
