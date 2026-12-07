@@ -1,0 +1,406 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1920x1080",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "60",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Imagina So Longo 01 - preso no dia em que seus pais se conheceram",
+ "frames": [
+  {
+   "id": "fmxddtm7s-0",
+   "prompt": "",
+   "text": "Você vai ficar preso no dia em que os seus pais se conheceram. E se der errado, você some.",
+   "narration": "",
+   "titulo": "PRESO NO PASSADO ⏪"
+  },
+  {
+   "id": "fmxddtm7s-1",
+   "prompt": "",
+   "text": "Você vai ver o seu pai de cabelão. A sua mãe de aparelho. E a sua vó… correndo atrás de você com um chinelo.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-2",
+   "prompt": "",
+   "text": "Você vai tentar juntar os dois 8 vezes. E cada vez, você vai ficar mais transparente.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-3",
+   "prompt": "",
+   "text": "Mas tudo começou com um controle remoto velho, que a sua vó guardava numa gaveta trancada. Ela dizia que era o controle da TV antiga. Mas a TV antiga nem existia mais.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-4",
+   "prompt": "",
+   "text": "Era domingo. A sua mãe mandou você arrumar o quarto da vó. E a gaveta estava aberta. A vó estava na cozinha, fazendo bolo de fubá e cantando alto.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-5",
+   "prompt": "",
+   "text": "O controle tinha só um botão. Escrito, à mão: não aperta. Claro que você apertou.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-6",
+   "prompt": "",
+   "text": "A tela da TV começou a rebobinar. Tudo virou chiado, igual fita de videocassete. A sala girou. E você caiu de cara numa praça cheia de pombo.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-7",
+   "prompt": "",
+   "text": "Um pombo olhou pra você com desprezo: você tinha caído no milho dele. Em volta, gente de calça jeans até o peito, um orelhão em cada esquina e ninguém olhando pro celular.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-8",
+   "prompt": "",
+   "text": "No jornal da banca, a data: 1999. Você estava 27 anos no passado. O pão custava centavos. E o maior sonho das crianças era um videogame com fio.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-9",
+   "prompt": "",
+   "text": "Você procurou wi-fi. Nada. Nem uma barrinha. E pior: você ainda nem tinha nascido. Se você mexesse em qualquer coisa, a sua história inteira podia mudar.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-10",
+   "prompt": "",
+   "text": "No banco da praça, um rapaz tocava violão. Muito mal. Cabelão, bigode fino e camisa laranja.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-11",
+   "prompt": "",
+   "text": "Ele cantava pra ninguém. E achava que era o próximo astro do Brasil. Ele errava a mesma nota toda vez. E fazia cara de quem tinha acertado.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-12",
+   "prompt": "",
+   "text": "Você chegou perto. Ele piscou pra você e disse: um dia eu vou ser famoso, guri.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-13",
+   "prompt": "",
+   "text": "Você olhou bem. O bigode. A barriguinha. O jeito de rir da própria piada. Era o seu pai. Você lembrou na hora: ele ainda canta essa música no chuveiro. Desafinado do mesmo jeito.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-14",
+   "prompt": "",
+   "text": "O seu pai, com 19 anos, já contava piada ruim. Pelo menos isso não mudou.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-15",
+   "prompt": "",
+   "text": "E aí, do outro lado da praça, veio uma menina com três amigas atrás. Todas obedecendo ela.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-16",
+   "prompt": "",
+   "text": "Ela usava aparelho nos dentes. Tinha uma prancheta. E estava organizando a festa do bairro inteiro. Ela anotava tudo. Quem trazia refrigerante, quem trazia o som, quem limpava depois.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-17",
+   "prompt": "",
+   "text": "Ela apontou pra um rapaz e disse: você, carrega as cadeiras. E ele foi. Na hora. Ninguém discutia. Nem o dono da padaria, que tinha o dobro da idade dela.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-18",
+   "prompt": "",
+   "text": "Era a sua mãe. Com 18 anos, ela já mandava em todo mundo. Algumas coisas nascem prontas.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-19",
+   "prompt": "",
+   "text": "Foi aí que você lembrou da história que eles contam todo Natal: o sorvete. Eles contam essa história rindo. Toda vez. Com os mesmos detalhes. Você sabia de cor.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-20",
+   "prompt": "",
+   "text": "O seu pai tropeçou, derrubou sorvete de morango na sua mãe, e ela riu. Foi amor à primeira mancha. Era só isso. Um tropeço, um sorvete e uma risada. E vocês todos existiriam.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-21",
+   "prompt": "",
+   "text": "Você só precisava não estragar nada. Ficar quietinho. Olhar de longe.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-22",
+   "prompt": "",
+   "text": "O seu pai comprou o sorvete. Começou a andar. A sua mãe vinha na direção dele. Ia acontecer. Você contou os passos. Dez. Cinco. Três. O seu coração batia mais alto que o violão.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-23",
+   "prompt": "",
+   "text": "Ele tropeçou. O sorvete voou. E, sem pensar, você pulou e pegou o sorvete no ar. Foi reflexo. Você sempre foi bom de goleiro. Desta vez, bom até demais.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-24",
+   "prompt": "",
+   "text": "Silêncio. A sua mãe passou reto. O seu pai pegou o violão. E os dois nem se olharam.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-25",
+   "prompt": "",
+   "text": "Você olhou pra sua mão. Ela estava ficando transparente. Igual papel molhado. Dava pra ver o banco da praça através dos seus dedos.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-26",
+   "prompt": "",
+   "text": "Você estava sumindo. Se eles não se apaixonassem até a meia-noite, você nunca ia existir.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-27",
+   "prompt": "",
+   "text": "Tentativa número 2: um bilhete de amor. Você escreveu, assinou como seu pai e deixou na prancheta dela. Escreveu até poema. Rimou amor com dor, e sorvete com chiclete.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-28",
+   "prompt": "",
+   "text": "A sua mãe leu, corrigiu 3 erros de português com caneta vermelha e devolveu. Nota 4. Embaixo, ela ainda escreveu: letra feia. Melhore.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-29",
+   "prompt": "",
+   "text": "Tentativa número 3: fazer ele cantar pra ela. Você subiu num caixote e chamou a praça inteira.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-30",
+   "prompt": "",
+   "text": "O seu pai cantou. As pombas fugiram. Um cachorro uivou junto. A sua mãe tapou os ouvidos. Um senhor jogou uma moeda nele. Pra ele parar.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-31",
+   "prompt": "",
+   "text": "A sua mão sumiu até o cotovelo. Você ficou com metade de um braço e muito arrependimento. E coçar o nariz ficou bem mais difícil.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-32",
+   "prompt": "",
+   "text": "Tentativa número 4: um acidente romântico. Você jogou uma bola pra ela tropeçar no braço dele.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-33",
+   "prompt": "",
+   "text": "Mas quem pegou a sua mãe no colo foi outro cara. De jaqueta de couro e topete brilhando. Ele fez pose, jogou o cabelo pra trás e disse: oi, princesa.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-34",
+   "prompt": "",
+   "text": "Você conhecia aquele topete. Era o tio Nando. Com 17 anos. E ele também queria a sua mãe.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-35",
+   "prompt": "",
+   "text": "Se a sua mãe ficasse com o tio Nando, você ia ter o nariz dele. E a piada dele. Pior ainda. E nas festas de família, ninguém ia aguentar.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-36",
+   "prompt": "",
+   "text": "Tentativa número 5: afastar o tio Nando. Você disse que tinha uma pizza grátis do outro lado da cidade.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-37",
+   "prompt": "",
+   "text": "Ele saiu correndo. Funcionou. O tio Nando sempre foi fácil de enganar com comida. Você anotou mentalmente: até hoje isso funciona.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-38",
+   "prompt": "",
+   "text": "Mas aí apareceu outra pessoa. Uma senhora de coque, avental e chinelo na mão. Desconfiada.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-39",
+   "prompt": "",
+   "text": "Era a sua vó. Mais nova, mais rápida, e com a mira do chinelo ainda melhor. Ela não andava. Ela patrulhava.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-40",
+   "prompt": "",
+   "text": "Ela olhou pra você e disse: menino, esse seu rosto não me é estranho. De quem você é filho?",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-41",
+   "prompt": "",
+   "text": "Você não podia contar a verdade. Então disse: eu sou… um primo. Da Bahia. Recém-chegado. E ela apertou os olhos. Daquele jeito que todo neto conhece.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-42",
+   "prompt": "",
+   "text": "A vó cruzou os braços. Ninguém mente pra vó. Nem em 1999. Ela já tinha descoberto mentira pior. Inclusive a do seu pai.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-43",
+   "prompt": "",
+   "text": "Tentativa número 6: pedir ajuda pra ela. Você contou que a filha dela ia casar com o rapaz do violão.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-44",
+   "prompt": "",
+   "text": "Ela olhou pro seu pai, que tocava violão pra uma árvore. E disse: só por cima do meu chinelo. E levantou o chinelo. Você saiu correndo pela praça, com meio braço balançando.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-45",
+   "prompt": "",
+   "text": "Tentativa número 7 deu tão errado que ninguém fala sobre ela. Envolvia um bode. E um carro de pamonha. Os bombeiros foram chamados. O bode está bem.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-46",
+   "prompt": "",
+   "text": "Já eram 11 da noite. Você só tinha uma perna, meio braço e um pedaço de cabeça.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-47",
+   "prompt": "",
+   "text": "A barra dizia: você, 10%. Faltava uma hora pra você deixar de existir. Os números caíam a cada minuto. 9%. 8%. Você começou a piscar igual lâmpada velha.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-48",
+   "prompt": "",
+   "text": "Última chance: o baile do bairro. A festa que a sua mãe organizou. Todo mundo estaria lá. Tinha bolo, ponche, e uma caixa de som do tamanho de uma geladeira.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-49",
+   "prompt": "",
+   "text": "Você empurrou o seu pai pra dentro. Ele entrou tropeçando, com o violão e o cabelão. Ninguém olhou. A sua mãe estava ocupada demais mandando no DJ.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-50",
+   "prompt": "",
+   "text": "E aí, no meio do baile, a luz acabou. A festa inteira da sua mãe, no escuro. Gritaria. Gente esbarrando. E o ponche indo direto pro chão.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-51",
+   "prompt": "",
+   "text": "Ela entrou em pânico. Era a primeira vez que alguma coisa fugia do controle dela.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-52",
+   "prompt": "",
+   "text": "Foi o seu pai que acendeu uma lanterna. Subiu no palco. E começou a tocar. Ainda muito mal. A lanterna tremia. A voz também. Mas ele não parou.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-53",
+   "prompt": "",
+   "text": "Mas todo mundo cantou junto. E a festa continuou. A sua mãe olhou pra ele pela primeira vez. Os olhos dela brilharam. Mais que o aparelho.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-54",
+   "prompt": "",
+   "text": "Ele tropeçou no fio. O sorvete que ele segurava voou. E caiu bem na cabeça dela. Desta vez, você não pegou. Você só assistiu. E sorriu.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-55",
+   "prompt": "",
+   "text": "A sua mãe riu tanto que se apaixonou. E você voltou: braço, perna, cabeça. 100%. A vó, lá do fundo, abaixou o chinelo. Devagar.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-56",
+   "prompt": "",
+   "text": "O controle da vó apitou no seu bolso. A praça girou. E você caiu no tapete da sala de casa. O bolo de fubá ainda estava no forno. Tinham se passado só 5 minutos.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-57",
+   "prompt": "",
+   "text": "Tudo normal. O seu pai contando piada ruim. A sua mãe mandando em todo mundo. Você inteiro. Você abraçou os dois tão forte que eles acharam que você estava doente.",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-58",
+   "prompt": "",
+   "text": "Só que a vó olhou pra você, sorriu e disse: e aí, primo da Bahia? Gostou do baile?",
+   "narration": ""
+  },
+  {
+   "id": "fmxddtm7s-59",
+   "prompt": "",
+   "text": "Ela sempre soube. E ela ainda tem o controle. Com outro botão. Escrito: futuro.",
+   "narration": ""
+  }
+ ],
+ "salvoEm": "2026-12-07T14:45:04.000Z"
+}

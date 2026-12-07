@@ -181,6 +181,16 @@ contador para baixo enquanto aparece), `Raios2D` (vai ATRÁS do ThreeCanvas: nas
 `tela` = celular), `StatusCelular`, `FaseHUD`, `LuzVivo` (chave + contorno rosa/ciano), `Fantasma3D`/`Rastro3D` (cópias
 transparentes), `ChuvaObjetos3D`, `QuartoVivo3D` (quarto roxo cheio), `CEU_POR_DO_SOL`. 1º uso: **#32 v2** (`imagina-so-32-3d-v2`,
 `exportacoes/imagina-so/imagina-so-32-volta-no-tempo-3d-v2.mp4`, mesma narração). **Usar o kit em todo Short novo a partir do #33.**
+**LONGO 01 "E se você ficasse PRESO no dia em que seus pais se conheceram? ⏪"** (07/12/2026) — 1º vídeo longo do canal, 16:9,
+~8:13 (60 cenas, 1.420 palavras, vel 1,05). Roteiro `docs/imagina-so-longo-01-preso-no-passado.json`, projeto
+projetos/imagina-so-longo-01-preso-no-dia-em-que--mxddtm7s, montagem `remotion/src/imaginaso/PresoNoPassado16x9.tsx` (comp
+`imagina-so-longo-01`, 1920x1080), entrega `exportacoes/imagina-so/imagina-so-longo-01-preso-no-passado.mp4` + `imagina-so-longo-01-youtube.txt`
+(capítulos, 3 Shorts sugeridos para cortar). Estrutura que segura 8 min: prévia (3 cenas) → mundo normal → viagem → apresentações →
+o erro → contagem regressiva visível (barra `VOCÊ %` + relógio até meia-noite) → 7 tentativas com HUD "TENTATIVA N" → clímax no escuro →
+volta e virada final. Lições 16:9: `closeRosto` com fov 34 precisa de `dist × 1,55` (senão o rosto ocupa a tela toda); `Estouro2D` em
+escala 0,62; balões em x ≥ 1300 para não cobrir a barra; `Velocidade2D`/`POV2D` são 9:16 (usar as cópias 16:9 do arquivo); em `W(k, palavra, n)`
+contar TODAS as ocorrências na cena ("A sua mãe…", "a gaveta…", "A vó…" → "a" #2). Revisão por folha de contato: um still por cena com
+um bundle só (`node remotion/stills.mjs <comp> <timeline.json> <saída> 0.55`), 3 folhas de 20.
 Rede da empresa derruba resposta grande da ElevenLabs (`RemoteDisconnected`): narre com `VSC_EL_BLOCO=220 python ferramentas/narrar.py <id>`.
 
 ## Diretrizes de retenção (análise do canal, 26/11/2026)
