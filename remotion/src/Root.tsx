@@ -40,6 +40,8 @@ import { ImaginaSoPresoNoPassado16x9, PRESO_DUR } from "./imaginaso/PresoNoPassa
 import { ImaginaSoPresoNoShort3D, SHORT_DUR } from "./imaginaso/PresoNoShort3D";
 import { ImaginaSoQuartoDez3D, QUARTO_DEZ_DUR } from "./imaginaso/QuartoDez3D";
 import { ImaginaSoMaeMinecraft3D, MAE_MINECRAFT_DUR } from "./imaginaso/MaeMinecraft3D";
+import { ComoFuncionaMotor4T, MOTOR4T_DUR } from "./comofunciona/Motor4T";
+import { ComoFuncionaTeclado, TECLADO_DUR } from "./comofunciona/Teclado";
 import { ImaginaSoDinos3D, DINOS_3D_DUR } from "./imaginaso/Dinos3D";
 import { ImaginaSoProfessora3D, PROFESSORA_DUR } from "./imaginaso/MaeProfessora3D";
 import { ImaginaSoProfessoraV2Previa, PROFESSORA_V2_PREVIA_DUR } from "./imaginaso/MaeProfessoraV2";
@@ -106,6 +108,8 @@ export const Root: React.FC = () => (
       <Composition id="imagina-so-31-3d" component={ImaginaSoQualPorta3D} durationInFrames={Math.round(PORTA_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-32-3d" component={ImaginaSoVoltaNoTempo3D} durationInFrames={Math.round(VOLTA_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-32-3d-v2" component={ImaginaSoVoltaNoTempo3Dv2} durationInFrames={Math.round(VOLTA_DUR * 30)} fps={30} width={1080} height={1920} />
+      <Composition id="como-funciona-02-teclado" component={ComoFuncionaTeclado} durationInFrames={Math.round(TECLADO_DUR * 30)} fps={30} width={1080} height={1920} />
+      <Composition id="como-funciona-01-motor-4t" component={ComoFuncionaMotor4T} durationInFrames={Math.round(MOTOR4T_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-35-3d" component={ImaginaSoMaeMinecraft3D} durationInFrames={Math.round(MAE_MINECRAFT_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-34-3d" component={ImaginaSoQuartoDez3D} durationInFrames={Math.round(QUARTO_DEZ_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-33-3d" component={ImaginaSoPresoNoShort3D} durationInFrames={Math.round(SHORT_DUR * 30)} fps={30} width={1080} height={1920} />

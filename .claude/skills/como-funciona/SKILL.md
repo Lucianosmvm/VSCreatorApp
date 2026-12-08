@@ -1,0 +1,60 @@
+---
+name: como-funciona
+description: Gera um Short do canal COMO FUNCIONA (máquinas e objetos por dentro em 3D raio-X) no VSCreatorApp — carcaça de vidro com contorno azul, peças de metal, fluido/energia brilhando, 4 etapas em loop de 12 s, título fixo, etiquetas que seguem as peças, sem narração, montado em Remotion + three.js. Use quando o usuário chamar /como-funciona ou pedir "como funciona X por dentro" / um vídeo do canal Como Funciona passando a máquina ou objeto.
+argument-hint: "<máquina ou objeto: 'carburador', 'turbo', 'descarga do vaso'>"
+---
+
+# Short COMO FUNCIONA (raio-X 3D)
+
+Canal novo (criado em 08/12/2026), inspirado no formato "COMO FUNCIONA X POR DENTRO?" (Short de 10 s com 709 mil views).
+**Tudo animado por nós**: nunca repostar animação de outro canal (strike e "conteúdo reutilizado" sem monetização).
+Sem Blender: o usuário aprovou o estilo Remotion + three.js (o Blender foi testado e descartado).
+
+## Formato (fixo)
+
+- 1080x1920, 30 fps, **12 s em loop**: o último quadro volta ao primeiro (mesma câmera, peças em repouso).
+- **4 etapas de 3 s** (ou 4 tempos do ciclo da máquina), cada uma com cor própria:
+  número em círculo + NOME gigante + frase curta embaixo (top 1440) + barra de progresso de 4 segmentos.
+- **Título fixo no topo** (top 110): "COMO FUNCIONA O" / **NOME EM AMARELO #ffd23f** / "POR DENTRO? <emoji>".
+- Marca d'água "⚙️ COMO FUNCIONA" no canto (top 40).
+- Fundo `radial-gradient(#1c2a4a → #0b1020)` + `gridHelper` escuro no chão.
+- **Raio-X**: carcaça `meshPhysicalMaterial` transparente (opacidade 0.06–0.13, clearcoat) + `EdgesGeometry` azul `#7fd3ff`;
+  peças de metal `meshStandardMaterial` metalness 0.85; o que "flui" (mistura, corrente, água, ar) são esferinhas
+  emissivas que correm por trilhas/dutos, com `pointLight` da mesma cor.
+- Peças que escondem o mecanismo ficam transparentes na etapa em que ele aparece (ex.: teclas a 25% na etapa da borracha).
+- **Etiquetas** projetadas com a mesma câmera do 3D (`projetar` com `THREE.PerspectiveCamera` + `vector.project`):
+  bolinha na peça + linha + caixinha colorida; caixa presa dentro da tela (30 px da borda, y entre 380 e 1380).
+- **Câmera**: quadros-chave `{t, pos, alvo}` com `smoothstep`; o último = o primeiro. Começa no plano aberto, aproxima
+  da peça de cada etapa. Em transição longa, passar **por cima** (y alto) para não atravessar peças.
+- Fato-surpresa na 2ª metade da etapa 4, no lugar da frase ("na vida real, tudo isso leva 0,005 segundo ⚡").
+- **Som**: só efeitos de `public/sfx/` (whoosh, impacto, fogo, tecla, risco…). Som característico sintetizado com numpy
+  quando fizer sentido (ex.: `sfx/nota-do.wav`, nota Dó de piano com harmônicos e decaimento). Sem música de terceiros.
+
+## Fluxo
+
+1. Pesquisar como a máquina funciona de verdade e dividir em **4 etapas** visuais (o que se mexe, o que flui, em que ordem).
+2. Criar `remotion/src/comofunciona/<Nome>.tsx` copiando a estrutura de `Teclado.tsx` (etapas, quadros de câmera, peças,
+   `Pulso`/partículas, `Etiqueta`, camada 2D) e registrar em `remotion/src/Root.tsx` como `como-funciona-NN-<slug>`.
+3. Typecheck: `cd remotion && node node_modules/typescript/bin/tsc -p .`
+4. Stills (o `stills.mjs` exige uma timeline qualquer; usar nome:segundos):
+   `cd remotion && node stills.mjs como-funciona-NN-<slug> public/videos/<qualquer>/timeline.json out/stNN 0.6 a:0.3 b:2.0 c:4.5 d:7.5 e:10.5 f:11.8`
+   e montar folha de contato com PIL. Conferir: peça inteira no plano aberto, etiquetas dentro da tela e longe do título,
+   câmera sem atravessar peça, clarões sem estourar o branco.
+5. Render: `cd remotion && node node_modules/@remotion/cli/remotion-cli.js render src/index.ts como-funciona-NN-<slug> out/como-funciona-NN-<slug>.mp4 --gl=angle`
+6. Exportar para `exportacoes/como-funciona/como-funciona-NN-<slug>.mp4` + `como-funciona-NN-youtube.txt`
+   (TÍTULO "COMO FUNCIONA O X POR DENTRO? <emoji> #shorts" + 2 alternativas, DESCRIÇÃO com as 4 etapas numeradas e
+   um fato com número, TAGS, COMENTÁRIO FIXADO com votação do próximo). `exportacoes/` é ignorado: `git add -f` no txt.
+7. Atualizar a tabela abaixo (nas duas cópias da skill: `.claude/skills` e `.agents/skills`).
+
+## Vídeos
+
+| # | Tema | Arquivo | Comp | Etapas |
+|---|---|---|---|---|
+| 01 | Motor 4 tempos | `Motor4T.tsx` | `como-funciona-01-motor-4t` | admissão / compressão / explosão / escape (1 ciclo = 2 voltas do virabrequim); biela e virabrequim de verdade, válvulas com came, mistura verde → laranja → fumaça cinza |
+| 02 | Teclado musical | `Teclado.tsx` | `como-funciona-02-teclado` | tecla / contato (borracha + pastilha de carbono) / processador / alto-falante (cone vibra, ondas, nota Dó real) |
+
+Lições: plano aberto 9:16 precisa de distância ~16 para uma peça de ~8 de altura caber abaixo do título; teclado
+(largo) pede câmera alta olhando de cima. Explosão: `pointLight` ≤ 30 e véu 2D ≤ 0,22 para não estourar.
+
+Próximo número livre: **03**. Ideias: carburador, turbo, câmbio, freio ABS, embreagem, bomba d'água, descarga do vaso,
+fechadura, caneta de clique, zíper, isqueiro, geladeira, ar-condicionado, alto-falante, microfone, controle de videogame.
