@@ -55,6 +55,7 @@ Sem Blender: o usuário aprovou o estilo Remotion + three.js (o Blender foi test
 | 03 | Câmbio do carro | `Cambio.tsx` | `como-funciona-03-cambio` | motor (engrenagens sempre encaixadas, giram soltas, roda parada) / embreagem (pedal, platô solta o disco) / engate (luva desliza e prende a 1ª) / roda (força passa pela 1ª); som de motor sintetizado `sfx/motor-cambio.wav` |
 | 04 | Turbo | `Turbo.tsx` | `como-funciona-04-turbo` (+ `-narrado`, 45 s) | escape (gás quente sopra a turbina) / turbina (mesmo eixo gira o compressor) / compressor (ar fresco, intercooler) / motor (explosões mais fortes) + válvula "psssh"; motores com pistões, canos `TubeGeometry` com partículas `getPointAt`, rotores com pás torcidas; sons `turbo.wav`, `turbo-narrado.wav`, `psssh.wav` |
 | 05 | Freio ABS | `FreioABS.tsx` | `como-funciona-05-abs` (+ `-narrado`, 48 s, principal) | freada (pedal → cilindro mestre → fluido → pastilhas) / travou (pista andando, roda parada, marca preta e fumaça, sensor sem sinal) / módulo ABS (válvula solta a pressão) / roda gira (aperta-solta, pedal treme); velocímetros 2D CARRO x RODA; som `abs.wav`, `abs-narrado.wav` |
+| 06 | Ar-condicionado | `ArCondicionado.tsx` | `como-funciona-06-ar-condicionado` (+ `-narrado`, 38 s, principal) | evaporador (gás gelado puxa o calor do quarto, ar quente entra/ar gelado sai) / compressor (espreme, gás a 70°C, brilho vermelho) / condensador (hélice joga o calor pra rua) / válvula (expande e gela, geadinha); gás muda de cor ao longo de 5 trechos de cano; som `ar.wav`, `ar-narrado.wav` |
 
 Lições: plano aberto 9:16 precisa de distância ~16 para uma peça de ~8 de altura caber abaixo do título; teclado
 (largo) pede câmera alta olhando de cima. Explosão: `pointLight` ≤ 30 e véu 2D ≤ 0,22 para não estourar.
@@ -93,5 +94,13 @@ ABS (#05): para pulsos sincronizados com palavras repetidas ("aperta, solta, ape
 com a n-ésima ocorrência e marque no `MAPA` os pontos de mínimo/máximo do pulso (mín. em 6,456 + n·0,625, máx. em
 6,769 + n·0,625 com 1,6 Hz). Som de narração gerado direto do `MAPA` (`np.interp(t, MV, MA)` dá o tempo de animação).
 
-Próximo número livre: **06** (carburador). Ideias: carburador, embreagem, bomba d'água, descarga do vaso,
-fechadura, caneta de clique, zíper, isqueiro, geladeira, ar-condicionado, alto-falante, microfone, controle de videogame.
+**Tema é livre** (usuário, 08/12/2026): qualquer coisa por dentro (caneta, carro, moto, barco, objetos do dia a dia), não só peças de carro. Logo e banner do canal: `Marca.tsx` (`como-funciona-logo` 800x800, `como-funciona-banner` 2560x1440) → `exportacoes/como-funciona/marca/`.
+
+Ar-condicionado (#06): movimento contínuo (gás, hélices, ar) separado do tempo de etapa: `QuadroAr` recebe `tm` (tempo
+real do vídeo) para o movimento e `te` (tempo do vídeo) para as janelas das etiquetas, com `a/b` das etiquetas narradas
+escritos com `em()`/`SV`. Assim trechos de animação comprimidos no `MAPA` não ficam em câmera lenta nem com etiqueta
+apagada (o fade de 0,25 em tempo de animação some quando o trecho é curto). Narração curta (34,7 s): `VEL = 1.0` e
+`PAUSA = 0.35` s entre falas → 38 s.
+
+Próximo número livre: **07**. Ideias: geladeira, fechadura, caneta de clique, descarga do vaso, carburador, embreagem,
+bomba d'água, zíper, isqueiro, alto-falante, microfone, controle de videogame.

@@ -1,0 +1,15 @@
+{
+  "nome": "Como Funciona 06 - ar-condicionado",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"texto": "Seu ar-condicionado não cria frio. Nem um pouquinho."},
+    {"texto": "Então de onde vem esse ar gelado? A resposta é estranha."},
+    {"texto": "Dentro dele corre um gás que dá a volta na casa sem parar."},
+    {"texto": "No evaporador, esse gás gelado puxa o calor do ar do quarto."},
+    {"texto": "Aí o compressor lá fora espreme o gás, e ele chega a setenta graus."},
+    {"texto": "O ventilador do condensador joga esse calor todo pra rua."},
+    {"texto": "Na válvula, o gás se expande de repente… e gela na hora."},
+    {"texto": "E volta pro quarto pra buscar mais calor. Sem parar."},
+    {"texto": "O ar não faz frio: ele carrega o calor do seu quarto pra fora."}
+  ]
+}
