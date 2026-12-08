@@ -1,0 +1,16 @@
+{
+  "nome": "Imagina So 37 - nunca parar de jogar",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"texto": "Você começou a jogar no sábado… e nunca mais parou.", "titulo": "NUNCA PARAR DE JOGAR"},
+    {"texto": "Dia 2: a sua mãe chamou pro almoço 47 vezes."},
+    {"texto": "Dia 5: você virou parte do sofá."},
+    {"texto": "Dia 10: você ganhou barba. Com 10 anos."},
+    {"texto": "Dia 30: a sua família se mudou. E esqueceu você."},
+    {"texto": "Dia 100: você zerou o jogo!"},
+    {"texto": "E apareceu: agora começa a parte 2."},
+    {"texto": "E aí… a luz acabou."},
+    {"texto": "Você saiu de casa pela primeira vez em 100 dias."},
+    {"texto": "A sua mãe tava lá fora. E disse: o almoço esfriou."}
+  ]
+}

@@ -40,6 +40,8 @@ import { ImaginaSoPresoNoPassado16x9, PRESO_DUR } from "./imaginaso/PresoNoPassa
 import { ImaginaSoPresoNoShort3D, SHORT_DUR } from "./imaginaso/PresoNoShort3D";
 import { ImaginaSoQuartoDez3D, QUARTO_DEZ_DUR } from "./imaginaso/QuartoDez3D";
 import { ImaginaSoMaeMinecraft3D, MAE_MINECRAFT_DUR } from "./imaginaso/MaeMinecraft3D";
+import { ImaginaSoVoarFeliz3D, VOAR_FELIZ_DUR } from "./imaginaso/VoarFeliz3D";
+import { ImaginaSoNuncaParar3D, NUNCA_PARAR_DUR } from "./imaginaso/NuncaParar3D";
 import { ComoFuncionaMotor4T, MOTOR4T_DUR } from "./comofunciona/Motor4T";
 import { ComoFuncionaTeclado, TECLADO_DUR } from "./comofunciona/Teclado";
 import { ComoFuncionaCambio, ComoFuncionaCambioNarrado, CAMBIO_DUR, CAMBIO_NARRADO_DUR } from "./comofunciona/Cambio";
@@ -126,6 +128,8 @@ export const Root: React.FC = () => (
       <Composition id="como-funciona-03-cambio-narrado" component={ComoFuncionaCambioNarrado} durationInFrames={Math.round(CAMBIO_NARRADO_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="como-funciona-01-motor-4t" component={ComoFuncionaMotor4T} durationInFrames={Math.round(MOTOR4T_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-35-3d" component={ImaginaSoMaeMinecraft3D} durationInFrames={Math.round(MAE_MINECRAFT_DUR * 30)} fps={30} width={1080} height={1920} />
+      <Composition id="imagina-so-36-3d" component={ImaginaSoVoarFeliz3D} durationInFrames={Math.round(VOAR_FELIZ_DUR * 30)} fps={30} width={1080} height={1920} />
+      <Composition id="imagina-so-37-3d" component={ImaginaSoNuncaParar3D} durationInFrames={Math.round(NUNCA_PARAR_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-34-3d" component={ImaginaSoQuartoDez3D} durationInFrames={Math.round(QUARTO_DEZ_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-33-3d" component={ImaginaSoPresoNoShort3D} durationInFrames={Math.round(SHORT_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-longo-01" component={ImaginaSoPresoNoPassado16x9} durationInFrames={Math.round(PRESO_DUR * 30)} fps={30} width={1920} height={1080} />

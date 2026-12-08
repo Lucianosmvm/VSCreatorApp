@@ -121,7 +121,7 @@ const Placa: React.FC<{ pos: V3 }> = ({ pos }) => (
   </group>
 );
 /** caminhão de mudança (frente para +x… anda de +x para -x, então rotY = PI) */
-const Caminhao: React.FC<{ pos: V3; rodas?: number }> = ({ pos, rodas = 0 }) => (
+export const Caminhao: React.FC<{ pos: V3; rodas?: number }> = ({ pos, rodas = 0 }) => (
   <group position={pos}>
     <Caixa p={[1.2, 1.9, 0]} s={[4.4, 3.0, 2.4]} cor="#ffd23f" contorno={0.07} />
     <Caixa p={[1.2, 1.9, 1.22]} s={[3.6, 0.6, 0.04]} cor="#ff8a3d" contorno={0} />

@@ -1,0 +1,106 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1080x1920",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "10",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Imagina So 37 - nunca parar de jogar",
+ "frames": [
+  {
+   "id": "fmxez8xml-0",
+   "prompt": "",
+   "text": "Você começou a jogar no sábado… e nunca mais parou.",
+   "narration": "",
+   "titulo": "NUNCA PARAR DE JOGAR"
+  },
+  {
+   "id": "fmxez8xml-1",
+   "prompt": "",
+   "text": "Dia 2: a sua mãe chamou pro almoço 47 vezes.",
+   "narration": ""
+  },
+  {
+   "id": "fmxez8xml-2",
+   "prompt": "",
+   "text": "Dia 5: você virou parte do sofá.",
+   "narration": ""
+  },
+  {
+   "id": "fmxez8xml-3",
+   "prompt": "",
+   "text": "Dia 10: você ganhou barba. Com 10 anos.",
+   "narration": ""
+  },
+  {
+   "id": "fmxez8xml-4",
+   "prompt": "",
+   "text": "Dia 30: a sua família se mudou. E esqueceu você.",
+   "narration": ""
+  },
+  {
+   "id": "fmxez8xml-5",
+   "prompt": "",
+   "text": "Dia 100: você zerou o jogo!",
+   "narration": ""
+  },
+  {
+   "id": "fmxez8xml-6",
+   "prompt": "",
+   "text": "E apareceu: agora começa a parte 2.",
+   "narration": ""
+  },
+  {
+   "id": "fmxez8xml-7",
+   "prompt": "",
+   "text": "E aí… a luz acabou.",
+   "narration": ""
+  },
+  {
+   "id": "fmxez8xml-8",
+   "prompt": "",
+   "text": "Você saiu de casa pela primeira vez em 100 dias.",
+   "narration": ""
+  },
+  {
+   "id": "fmxez8xml-9",
+   "prompt": "",
+   "text": "A sua mãe tava lá fora. E disse: o almoço esfriou.",
+   "narration": ""
+  }
+ ],
+ "salvoEm": "2026-12-08T17:32:37.000Z"
+}

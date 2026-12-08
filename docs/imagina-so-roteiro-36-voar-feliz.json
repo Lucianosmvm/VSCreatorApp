@@ -1,0 +1,17 @@
+{
+  "nome": "Imagina So 36 - voar quando feliz",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"texto": "Você acordou feliz… e bateu a cara no teto.", "titulo": "VOCÊ PODE VOAR"},
+    {"texto": "Esse é o poder: feliz, você sobe. Triste, você despenca."},
+    {"texto": "Sua mãe gritou: tem bolo! Você saiu pelo telhado."},
+    {"texto": "Na escola, prova surpresa. Você afundou no chão até o joelho."},
+    {"texto": "Aí você tirou 10 e foi parar nas nuvens."},
+    {"texto": "Seu time ganhou. Você bateu num avião."},
+    {"texto": "Ganhou um videogame novo… e foi parar no espaço."},
+    {"texto": "Aí seu pai mandou um áudio com a piada do pavê. Você despencou."},
+    {"texto": "E aí… sua mãe descobriu como o poder funciona."},
+    {"texto": "Agora ela só fala: vai lavar a louça. E você cai direto na pia."},
+    {"texto": "Mas amanhã é sábado."}
+  ]
+}

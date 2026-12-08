@@ -39,6 +39,8 @@ Nunca recrie peça que já existe: confira a lista do kit abaixo antes de desenh
 | 22 | E se a sua VÓ fosse dona do TikTok | `VoTikTok3D.tsx` | `imagina-so-22-3d` | formato B com a **vó** no controle, 1.0x, ~35 s, **sem CTA, loop** | sala do kit `laemcasa/Kit.tsx` (`Sala3D`, `Atores`), trono + celular gigante na parede, BOM DIA com girassóis (abre e fecha o loop), bolos caindo, piscina na sala, live às 5h, chuva de "Amém", marmita na cara, áudio de 4:00, tudo congela |
 | 23 | E se você pudesse PARAR O TEMPO | `PararTempo3D.tsx` | `imagina-so-23-3d` | padrão novo (Skylox), 1.05x, ~47 s, arco com virada, **sem CTA, loop** | selo fixo "⏸ TEMPO PARADO" (azul/verde/vermelho), filtro frio + onda de choque no estalo, `Congelados` (pai estátua `pedra` na churrasqueira, vizinhos no ar, pássaro e bola parados), chinelo dourado vindo na câmera, `Sala3D`+`Sofa3D` com xícara, calendário 2D de ⏸, montagem louça/roupa/cochilo (Zzz), lupa, "REGRA Nº 1", pai pisca e anda = loop |
 | 24 | E se a sua MÃE te desse só 10 SEGUNDOS de CELULAR | `CelularDez3D.tsx` | `imagina-so-24-3d` | **1º no padrão novo (Skylox)**, 1.05x, ~45 s, **sem CTA, loop** | contador na tela o vídeo todo (`Contador`, vermelho no 4, verde no +10), cartão "SEGUNDO N", close no rosto com `exprSeq`, `Chave3D`, `VIVO`, quarto do `laemcasa/Kit.tsx` (`Quarto3D`), chefão de jogo (figurante `esc 2.4`), `Pizza3D` voando pela janela, multidão de figurantes, tela 2D do celular com botão "+10 SEGUNDOS", mãe voando em câmera lenta, pilhas de pratos |
+| 36 | E se você pudesse VOAR | `VoarFeliz3D.tsx` | `imagina-so-36-3d` | formato A, 1.05x, ~38 s, **sem CTA, loop** | medidor fixo "🎈 ALTURA", teto no `QuartoVivo3D`, estoura o telhado, afunda na prova, nuvens + passarinho, avião, espaço, cratera no churrasco, de cabeça na pia |
+| 37 | E se você NUNCA parasse de jogar | `NuncaParar3D.tsx` | `imagina-so-37-3d` | tema genérico do Skylox, 1.05x, ~33 s, **sem CTA, loop** | contador DIA N, sofá de frente com luz da TV, 47× almoço, teia + ninho, barba, mudança, zerou/parte 2, apagão, derrete no sol |
 
 MP4 e texto do YouTube de cada um em `exportacoes/imagina-so/` (`imagina-so-NN-*.mp4`, `imagina-so-NN-youtube.txt`).
 Os EP07 a EP12 estão exportados e narrados; publicação confirmada no Studio em 27/11/2026. Do #10 vale a **v2** (`imagina-so-10-mae-motorista-uber-3d-v2.mp4`). Próximo número livre: **18**. #13 continua reservado e aguardando créditos. #14 V4 está narrado e exportado com o roteiro integral do usuário.
@@ -210,7 +212,28 @@ mansão com o quarto da tia brotando, zumbis lavando louça, virada "E aí… mo
 `projetos/imagina-so-35-mae-dona-do-minecraft-mxejufqo`, 1.05x, ~34 s, `MaeMinecraft3D.tsx`, comp `imagina-so-35-3d`.
 Exportado em `exportacoes/imagina-so/imagina-so-35-mae-dona-minecraft-3d.mp4` + `imagina-so-35-youtube.txt`.
 Lições: personagem gigante no fundo vira parede rosa nos planos baixos: mostrar só no plano aberto (fov 60) e nos closes
-(`closeRosto(MG, { esc })`). Noite: além do céu, um véu 2D escuro por cima. Próximo número livre: **36**.
+(`closeRosto(MG, { esc })`). Noite: além do céu, um véu 2D escuro por cima. Próximo número livre: **36** → ver #36.
+**#36 "E se você pudesse VOAR? 🎈"** (08/12/2026) — formato A (você + poder com defeito; o #35 foi B): feliz = você sobe,
+triste = despenca. Medidor fixo "🎈 ALTURA" (verde ⬆️ subindo, vermelho ⬇️ caindo; m → km), close batendo a cara no teto (teto
+próprio sobre o `QuartoVivo3D`, `amassa`), palco `Raios2D` amarelo/azul na regra, mãe com bolo → estoura o telhado (`Mundo3D` + telhas),
+prova surpresa afunda até o joelho (`SalaAula3D` + rachaduras), 10 → nuvens com passarinho, avião (`Aviao3D` girado π, você achatado
+no nariz), videogame → espaço (`Terra3D`/`Lua3D`/`Estrelas3D`), áudio do pai com a piada do pavê → PLOFT na cratera do churrasco,
+virada "E aí…" com a mãe e a lâmpada, "vai lavar a louça" → de cabeça na pia, "amanhã é sábado" → sobe = loop. Projeto
+`projetos/imagina-so-36-voar-quando-feliz-mxev5lly`, 1.05x, ~38 s, `VoarFeliz3D.tsx`, comp `imagina-so-36-3d`, roteiro
+`docs/imagina-so-roteiro-36-voar-feliz.json`. Exportado em `exportacoes/imagina-so/imagina-so-36-voar-feliz-3d.mp4` (só o MP4; o usuário pediu para não guardar o txt do YouTube).
+Lições: objeto na mão da mãe no close vai ao lado do rosto (x +1, y 2) com câmera a 5,4; avião vindo para −x precisa de rotY π
+(o nariz do `Aviao3D` é +x). Próximo número livre: **37** → ver #37.
+**#37 "E se você NUNCA parasse de jogar? 🎮"** (08/12/2026) — tema GENÉRICO do Skylox ("never stopped playing", 790 mil) pedido
+pelo usuário. Contador fixo "🎮 JOGANDO: N h → DIA N" (amarelo a partir do dia 30, "⚡ SEM LUZ" vermelho na virada), você no sofá de
+FRENTE para a câmera com a TV atrás da câmera (`pointLight` ciano pisca no rosto), mãe na porta com a panela (`Tigela3D`) + balões
+"🍲 ALMOÇO!" até 47×, teia + pele esverdeada + ninho com passarinho no boné, `barba` 0→1 aos 10 anos, caminhão de mudança
+(`Caminhao`, agora exportado de `MelhorAmigo3D.tsx`) e sala vazia, ZEROU + troféu + confete (`ChuvaObjetos3D`), cartão "PARTE 2 ⏳ 300 HORAS",
+apagão 2D, sai de casa e derrete no sol (TSSSS + fumaça), mãe lá fora "o almoço esfriou" → você corre de volta = loop. Projeto
+`projetos/imagina-so-37-nunca-parar-de-jogar-mxez8xml`, 1.05x, 32,7 s, `NuncaParar3D.tsx`, comp `imagina-so-37-3d`, roteiro
+`docs/imagina-so-roteiro-37-nunca-parar-de-jogar.json`. Exportado só o MP4: `exportacoes/imagina-so/imagina-so-37-nunca-parar-de-jogar-3d.mp4`.
+Análise do Skylox em 08/12/2026: os Shorts dele caíram de 0,8–3,7 mi (fim de out.) para 17–60 mil (fim de nov.); o canal migrou para
+vídeos longos "e se o MUNDO INTEIRO virasse X" (100–470 mil). Nosso canal: mediana ~1,5 mil, 7 de 32 estouraram (mãe no controle,
+poder com defeito, mistério). Usuário prefere **só o MP4** em `exportacoes/` (texto do YouTube só na resposta). Próximo número livre: **38**.
 **LONGO 01 "E se você ficasse PRESO no dia em que seus pais se conheceram? ⏪"** (07/12/2026) — 1º vídeo longo do canal, 16:9,
 ~8:13 (60 cenas, 1.420 palavras, vel 1,05). Roteiro `docs/imagina-so-longo-01-preso-no-passado.json`, projeto
 projetos/imagina-so-longo-01-preso-no-dia-em-que--mxddtm7s, montagem `remotion/src/imaginaso/PresoNoPassado16x9.tsx` (comp
