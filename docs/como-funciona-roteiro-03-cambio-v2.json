@@ -1,0 +1,15 @@
+{
+  "nome": "Como Funciona 03 - cambio do carro v2",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"texto": "Você pisa na embreagem todo dia… mas nunca viu o que acontece aqui dentro."},
+    {"texto": "Esse é o motor. Ele nunca para de girar, nem quando o carro está parado no sinal."},
+    {"texto": "E olha que estranho: as engrenagens giram o tempo todo… mas a roda não se mexe. Como?"},
+    {"texto": "O segredo: essas engrenagens de baixo giram soltas no eixo. É o tal do ponto morto."},
+    {"texto": "Quando você pisa na embreagem, esse disco se solta do motor. E a força é cortada na hora."},
+    {"texto": "Aí você puxa a alavanca. Ela empurra essa luva, que desliza e trava a primeira marcha. Clac!"},
+    {"texto": "Soltou o pedal, o disco encosta de novo… e a força finalmente chega na roda."},
+    {"texto": "A engrenagem pequena gira a grande: a roda vai mais devagar, mas com três vezes e meia mais força."},
+    {"texto": "Por isso o carro sai da primeira. E se você soltar o pedal rápido demais… o motor morre."}
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "nome": "Como Funciona 03 - cambio do carro",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"texto": "Olha o que acontece dentro do câmbio quando você engata a primeira."},
+    {"texto": "Em ponto morto, o motor gira as engrenagens… mas a roda fica parada."},
+    {"texto": "Quando você aperta a embreagem, o disco se solta e corta a força."},
+    {"texto": "Aí a alavanca empurra a luva, que trava a engrenagem da primeira."},
+    {"texto": "Solta o pedal, e a força chega na roda… com três vezes e meia mais força!"}
+  ]
+}

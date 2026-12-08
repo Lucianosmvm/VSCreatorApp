@@ -52,9 +52,34 @@ Sem Blender: o usuário aprovou o estilo Remotion + three.js (o Blender foi test
 |---|---|---|---|---|
 | 01 | Motor 4 tempos | `Motor4T.tsx` | `como-funciona-01-motor-4t` | admissão / compressão / explosão / escape (1 ciclo = 2 voltas do virabrequim); biela e virabrequim de verdade, válvulas com came, mistura verde → laranja → fumaça cinza |
 | 02 | Teclado musical | `Teclado.tsx` | `como-funciona-02-teclado` | tecla / contato (borracha + pastilha de carbono) / processador / alto-falante (cone vibra, ondas, nota Dó real) |
+| 03 | Câmbio do carro | `Cambio.tsx` | `como-funciona-03-cambio` | motor (engrenagens sempre encaixadas, giram soltas, roda parada) / embreagem (pedal, platô solta o disco) / engate (luva desliza e prende a 1ª) / roda (força passa pela 1ª); som de motor sintetizado `sfx/motor-cambio.wav` |
 
 Lições: plano aberto 9:16 precisa de distância ~16 para uma peça de ~8 de altura caber abaixo do título; teclado
 (largo) pede câmera alta olhando de cima. Explosão: `pointLight` ≤ 30 e véu 2D ≤ 0,22 para não estourar.
 
-Próximo número livre: **03**. Ideias: carburador, turbo, câmbio, freio ABS, embreagem, bomba d'água, descarga do vaso,
+Câmbio (#03): `geoEngrenagem(r, n, larg)` faz engrenagem de dentes retos com eixo em X (ExtrudeGeometry + `rotateY`);
+para engrenar, mesmo módulo (r = 0,045·n), a de cima com base −π/2 e a de baixo com π/2 − π/n, e a de baixo gira
+−ang·nA/nB. Giro variável: `integrar(w, período, t0)` soma a velocidade e corrige no último segundo para o ângulo final
+cair num múltiplo do período (loop sem pulo). Peça comprida na horizontal: câmera em diagonal (~45°) e distância ~19.
+
+**Versão narrada** (#03, a pedido do usuário): voz do Imagina Só (`BY2YHOQTNuJ2oMUKv3Kg`, `eleven_v4`, modo faixa,
+herdada pelo `novo_projeto.py`). Roteiro de 5 falas (gancho + 1 por etapa) em `docs/como-funciona-roteiro-NN-*.json`,
+aprovado antes ("Aprovado, narra"), depois `VSC_EL_BLOCO=220 python ferramentas/narrar.py <id>`. No TSX, a animação de
+12 s é esticada para seguir a fala (`animDe(tv)`: gancho = 0..0,8 s do plano aberto, fala k = etapa k), a frase da etapa
+vira legenda com a palavra falada em amarelo, voz com `playbackRate` 1,1, som do motor regerado no tempo novo
+(`sfx/motor-cambio-narrado.wav`). Número por extenso na fala ("três vezes e meia") e em dígito na tela ("3,5x").
+Comp `como-funciona-03-cambio-narrado`: versão final de **~47 s** (usuário quer média de 45 s, roteiro com curiosidade:
+gancho "você usa todo dia e nunca viu", mistério "giram mas a roda não mexe. Como?", recompensa e virada final "o motor
+morre" com tremor + véu vermelho). 9 falas em `docs/como-funciona-roteiro-03-cambio-v2.json`. `MAPA` liga cada evento da
+animação à palavra dita (`em(fala, "palavra")`), câmera própria `QUADROS_N` com closes por fala, etiquetas próprias
+(`etiquetasN`), legenda em pedaços de até 7 palavras. ~140 palavras de fala = ~47 s com vel 1,1.
+
+## Mercado (análise de 08/12/2026, yt-dlp, 24 temas PT x EN)
+
+O vácuo é **"o carro por dentro"**: Shorts em inglês com 25–27 mi de views (câmbio/embreagem, turbo) e quase nenhum
+Short em português (câmbio 3 mil, turbo 0, carburador 0). Freio ABS: 2,3 mi EN x 231 mil PT. Ar-condicionado: 2,3 mi EN,
+0 PT. Objetos de casa (zíper, caneta, geladeira) têm pouca procura até em inglês; coração/corpo é saturado. Ordem
+recomendada: 03 câmbio → 04 turbo → 05 freio ABS → carburador → ar-condicionado → motor de moto.
+
+Próximo número livre: **04** (turbo). Ideias: carburador, turbo, freio ABS, embreagem, bomba d'água, descarga do vaso,
 fechadura, caneta de clique, zíper, isqueiro, geladeira, ar-condicionado, alto-falante, microfone, controle de videogame.
