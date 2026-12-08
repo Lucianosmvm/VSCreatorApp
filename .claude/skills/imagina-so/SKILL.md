@@ -199,7 +199,18 @@ treme/estufa/explode, `Gato3D`, `Aspirador3D`, `Fogo3D`, `MonteMeias`, `OculosEs
 Exportado em `exportacoes/imagina-so/imagina-so-34-10-segundos-quarto-3d.mp4` + `imagina-so-34-youtube.txt`.
 Lições: na cena com o boneco entre a câmera e o alvo ele tampa tudo; deixar o ator ≥ 1 unidade fora da linha câmera→alvo.
 Close da mãe com coroa e título por cima: `closeRosto(..., { dist: 4.0–4.4, alto: -0.2 })`. Objeto pequeno na mão some no close:
-desenhar solto na frente do peito. Estouro2D por cima do rosto esconde o acessório (tirei o 😎). Próximo número livre: **35**.
+desenhar solto na frente do peito. Estouro2D por cima do rosto esconde o acessório (tirei o 😎). Próximo número livre: **35** → ver #35.
+
+**#35 "E se a sua MÃE fosse a DONA do Minecraft? ⛏️"** (08/12/2026) — formato B (mãe no controle de universo conhecido, como o
+Roblox do #02, 12 mil): uma regra nova por cena (HUD "📜 REGRA Nº N" + faixa com o texto da regra), mundo de blocos genérico
+próprio (`MundoBlocos3D`: chão de blocos 2×2, morros, árvores, sol/lua de bloco, dia↔noite), mãe gigante atrás dos morros
+(`MG` z −20, escala 5,5), monstro-bomba verde genérico (`Bomba3D`, nada da marca desenhado), baú + gema, lava com placa,
+mansão com o quarto da tia brotando, zumbis lavando louça, virada "E aí… modo criativo" (HUD verde), ela tira o voo, PLOFT,
+"desliga esse jogo!" → a tela fecha numa linha (TV antiga) → loop no close da abertura. Projeto
+`projetos/imagina-so-35-mae-dona-do-minecraft-mxejufqo`, 1.05x, ~34 s, `MaeMinecraft3D.tsx`, comp `imagina-so-35-3d`.
+Exportado em `exportacoes/imagina-so/imagina-so-35-mae-dona-minecraft-3d.mp4` + `imagina-so-35-youtube.txt`.
+Lições: personagem gigante no fundo vira parede rosa nos planos baixos: mostrar só no plano aberto (fov 60) e nos closes
+(`closeRosto(MG, { esc })`). Noite: além do céu, um véu 2D escuro por cima. Próximo número livre: **36**.
 **LONGO 01 "E se você ficasse PRESO no dia em que seus pais se conheceram? ⏪"** (07/12/2026) — 1º vídeo longo do canal, 16:9,
 ~8:13 (60 cenas, 1.420 palavras, vel 1,05). Roteiro `docs/imagina-so-longo-01-preso-no-passado.json`, projeto
 projetos/imagina-so-longo-01-preso-no-dia-em-que--mxddtm7s, montagem `remotion/src/imaginaso/PresoNoPassado16x9.tsx` (comp
