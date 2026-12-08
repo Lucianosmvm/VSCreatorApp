@@ -1,0 +1,15 @@
+{
+  "nome": "Como Funciona 05 - freio ABS",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"texto": "Se você pisar fundo no freio sem isso aqui… o carro não obedece mais o volante."},
+    {"texto": "Quando você pisa, o pedal empurra o fluido de freio por esses canos."},
+    {"texto": "E lá na roda, ele aperta as pastilhas contra o disco. É isso que segura o carro."},
+    {"texto": "Mas se apertar demais, a roda trava. Olha: o carro ainda está a oitenta por hora… e a roda parada."},
+    {"texto": "O pneu arrasta no asfalto, e roda travada não vira. Você gira o volante… e nada."},
+    {"texto": "É aí que entra o ABS. Esse sensor conta os dentinhos da roda passando. Se eles param, ele avisa."},
+    {"texto": "O módulo abre uma válvula e solta a pressão. A roda volta a girar. Aí ele aperta de novo."},
+    {"texto": "Aperta, solta, aperta, solta… até quinze vezes por segundo. A roda nunca chega a travar."},
+    {"texto": "Sabe aquela tremedeira no pedal numa freada forte? Não é defeito. É o ABS salvando você."}
+  ]
+}

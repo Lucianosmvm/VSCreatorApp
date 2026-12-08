@@ -54,6 +54,7 @@ Sem Blender: o usuário aprovou o estilo Remotion + three.js (o Blender foi test
 | 02 | Teclado musical | `Teclado.tsx` | `como-funciona-02-teclado` | tecla / contato (borracha + pastilha de carbono) / processador / alto-falante (cone vibra, ondas, nota Dó real) |
 | 03 | Câmbio do carro | `Cambio.tsx` | `como-funciona-03-cambio` | motor (engrenagens sempre encaixadas, giram soltas, roda parada) / embreagem (pedal, platô solta o disco) / engate (luva desliza e prende a 1ª) / roda (força passa pela 1ª); som de motor sintetizado `sfx/motor-cambio.wav` |
 | 04 | Turbo | `Turbo.tsx` | `como-funciona-04-turbo` (+ `-narrado`, 45 s) | escape (gás quente sopra a turbina) / turbina (mesmo eixo gira o compressor) / compressor (ar fresco, intercooler) / motor (explosões mais fortes) + válvula "psssh"; motores com pistões, canos `TubeGeometry` com partículas `getPointAt`, rotores com pás torcidas; sons `turbo.wav`, `turbo-narrado.wav`, `psssh.wav` |
+| 05 | Freio ABS | `FreioABS.tsx` | `como-funciona-05-abs` (+ `-narrado`, 48 s, principal) | freada (pedal → cilindro mestre → fluido → pastilhas) / travou (pista andando, roda parada, marca preta e fumaça, sensor sem sinal) / módulo ABS (válvula solta a pressão) / roda gira (aperta-solta, pedal treme); velocímetros 2D CARRO x RODA; som `abs.wav`, `abs-narrado.wav` |
 
 Lições: plano aberto 9:16 precisa de distância ~16 para uma peça de ~8 de altura caber abaixo do título; teclado
 (largo) pede câmera alta olhando de cima. Explosão: `pointLight` ≤ 30 e véu 2D ≤ 0,22 para não estourar.
@@ -86,7 +87,11 @@ Turbo (#04): closes da versão narrada saem ~38% mais longe que os da versão de
 cobrem título e legenda; faixa escura (`linear-gradient`) atrás do painel de baixo para a legenda ler por cima de partículas.
 
 **Padrão do canal a partir do #03**: versão narrada de ~45 s (9 falas, ~140 palavras, curiosidade no gancho, mistério,
-recompensa, virada final) é a principal; a de 12 s sem voz fica como extra.
+recompensa, virada final) é a principal; a de 12 s sem voz pode ser feita no Remotion, mas **em `exportacoes/` fica só a versão principal** (pedido do usuário, 08/12/2026).
 
-Próximo número livre: **05** (freio ABS). Ideias: carburador, freio ABS, embreagem, bomba d'água, descarga do vaso,
+ABS (#05): para pulsos sincronizados com palavras repetidas ("aperta, solta, aperta, solta") use `em(fala, palavra, n)`
+com a n-ésima ocorrência e marque no `MAPA` os pontos de mínimo/máximo do pulso (mín. em 6,456 + n·0,625, máx. em
+6,769 + n·0,625 com 1,6 Hz). Som de narração gerado direto do `MAPA` (`np.interp(t, MV, MA)` dá o tempo de animação).
+
+Próximo número livre: **06** (carburador). Ideias: carburador, embreagem, bomba d'água, descarga do vaso,
 fechadura, caneta de clique, zíper, isqueiro, geladeira, ar-condicionado, alto-falante, microfone, controle de videogame.

@@ -44,6 +44,7 @@ import { ComoFuncionaMotor4T, MOTOR4T_DUR } from "./comofunciona/Motor4T";
 import { ComoFuncionaTeclado, TECLADO_DUR } from "./comofunciona/Teclado";
 import { ComoFuncionaCambio, ComoFuncionaCambioNarrado, CAMBIO_DUR, CAMBIO_NARRADO_DUR } from "./comofunciona/Cambio";
 import { ComoFuncionaTurbo, ComoFuncionaTurboNarrado, TURBO_DUR, TURBO_NARRADO_DUR } from "./comofunciona/Turbo";
+import { ComoFuncionaABS, ComoFuncionaABSNarrado, ABS_DUR, ABS_NARRADO_DUR } from "./comofunciona/FreioABS";
 import { ImaginaSoDinos3D, DINOS_3D_DUR } from "./imaginaso/Dinos3D";
 import { ImaginaSoProfessora3D, PROFESSORA_DUR } from "./imaginaso/MaeProfessora3D";
 import { ImaginaSoProfessoraV2Previa, PROFESSORA_V2_PREVIA_DUR } from "./imaginaso/MaeProfessoraV2";
@@ -111,6 +112,8 @@ export const Root: React.FC = () => (
       <Composition id="imagina-so-32-3d" component={ImaginaSoVoltaNoTempo3D} durationInFrames={Math.round(VOLTA_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-32-3d-v2" component={ImaginaSoVoltaNoTempo3Dv2} durationInFrames={Math.round(VOLTA_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="como-funciona-02-teclado" component={ComoFuncionaTeclado} durationInFrames={Math.round(TECLADO_DUR * 30)} fps={30} width={1080} height={1920} />
+      <Composition id="como-funciona-05-abs" component={ComoFuncionaABS} durationInFrames={Math.round(ABS_DUR * 30)} fps={30} width={1080} height={1920} />
+      <Composition id="como-funciona-05-abs-narrado" component={ComoFuncionaABSNarrado} durationInFrames={Math.round(ABS_NARRADO_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="como-funciona-04-turbo" component={ComoFuncionaTurbo} durationInFrames={Math.round(TURBO_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="como-funciona-04-turbo-narrado" component={ComoFuncionaTurboNarrado} durationInFrames={Math.round(TURBO_NARRADO_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="como-funciona-03-cambio" component={ComoFuncionaCambio} durationInFrames={Math.round(CAMBIO_DUR * 30)} fps={30} width={1080} height={1920} />
