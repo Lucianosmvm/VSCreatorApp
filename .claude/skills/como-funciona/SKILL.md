@@ -53,6 +53,7 @@ Sem Blender: o usuário aprovou o estilo Remotion + three.js (o Blender foi test
 | 01 | Motor 4 tempos | `Motor4T.tsx` | `como-funciona-01-motor-4t` | admissão / compressão / explosão / escape (1 ciclo = 2 voltas do virabrequim); biela e virabrequim de verdade, válvulas com came, mistura verde → laranja → fumaça cinza |
 | 02 | Teclado musical | `Teclado.tsx` | `como-funciona-02-teclado` | tecla / contato (borracha + pastilha de carbono) / processador / alto-falante (cone vibra, ondas, nota Dó real) |
 | 03 | Câmbio do carro | `Cambio.tsx` | `como-funciona-03-cambio` | motor (engrenagens sempre encaixadas, giram soltas, roda parada) / embreagem (pedal, platô solta o disco) / engate (luva desliza e prende a 1ª) / roda (força passa pela 1ª); som de motor sintetizado `sfx/motor-cambio.wav` |
+| 04 | Turbo | `Turbo.tsx` | `como-funciona-04-turbo` (+ `-narrado`, 45 s) | escape (gás quente sopra a turbina) / turbina (mesmo eixo gira o compressor) / compressor (ar fresco, intercooler) / motor (explosões mais fortes) + válvula "psssh"; motores com pistões, canos `TubeGeometry` com partículas `getPointAt`, rotores com pás torcidas; sons `turbo.wav`, `turbo-narrado.wav`, `psssh.wav` |
 
 Lições: plano aberto 9:16 precisa de distância ~16 para uma peça de ~8 de altura caber abaixo do título; teclado
 (largo) pede câmera alta olhando de cima. Explosão: `pointLight` ≤ 30 e véu 2D ≤ 0,22 para não estourar.
@@ -81,5 +82,11 @@ Short em português (câmbio 3 mil, turbo 0, carburador 0). Freio ABS: 2,3 mi EN
 0 PT. Objetos de casa (zíper, caneta, geladeira) têm pouca procura até em inglês; coração/corpo é saturado. Ordem
 recomendada: 03 câmbio → 04 turbo → 05 freio ABS → carburador → ar-condicionado → motor de moto.
 
-Próximo número livre: **04** (turbo). Ideias: carburador, turbo, freio ABS, embreagem, bomba d'água, descarga do vaso,
+Turbo (#04): closes da versão narrada saem ~38% mais longe que os da versão de 12 s (`afasta(q, 1.38)`), senão peças
+cobrem título e legenda; faixa escura (`linear-gradient`) atrás do painel de baixo para a legenda ler por cima de partículas.
+
+**Padrão do canal a partir do #03**: versão narrada de ~45 s (9 falas, ~140 palavras, curiosidade no gancho, mistério,
+recompensa, virada final) é a principal; a de 12 s sem voz fica como extra.
+
+Próximo número livre: **05** (freio ABS). Ideias: carburador, freio ABS, embreagem, bomba d'água, descarga do vaso,
 fechadura, caneta de clique, zíper, isqueiro, geladeira, ar-condicionado, alto-falante, microfone, controle de videogame.

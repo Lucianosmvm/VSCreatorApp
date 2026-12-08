@@ -1,0 +1,15 @@
+{
+  "nome": "Como Funciona 04 - turbo",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"texto": "Esse motor é pequeno… mas com isso aqui ele ganha a força de um motor muito maior."},
+    {"texto": "Todo motor joga fora um monte de gás quente pelo escapamento. É energia indo pro lixo."},
+    {"texto": "O turbo pega esse gás e usa pra soprar uma turbina. Olha ela começando a girar."},
+    {"texto": "E ela não gira devagar: chega a duzentas mil voltas por minuto. Mais rápido que um motor a jato."},
+    {"texto": "O segredo: do outro lado do mesmo eixo tem outro rotor. O compressor."},
+    {"texto": "Ele puxa ar fresco e espreme pra dentro do motor. E o ar fica tão quente que passa pelo intercooler pra esfriar."},
+    {"texto": "Mais ar dentro do cilindro deixa queimar mais combustível. Cada explosão fica bem mais forte."},
+    {"texto": "Por isso um motor pequeno com turbo anda igual a um motor bem maior."},
+    {"texto": "E esse barulho que todo mundo ama? É a válvula soltando a pressão que sobrou. Psssh!"}
+  ]
+}

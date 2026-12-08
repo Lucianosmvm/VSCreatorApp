@@ -1,0 +1,99 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1080x1920",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "9",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Como Funciona 04 - turbo",
+ "frames": [
+  {
+   "id": "fmxemng72-0",
+   "prompt": "",
+   "text": "Esse motor é pequeno… mas com isso aqui ele ganha a força de um motor muito maior.",
+   "narration": ""
+  },
+  {
+   "id": "fmxemng72-1",
+   "prompt": "",
+   "text": "Todo motor joga fora um monte de gás quente pelo escapamento. É energia indo pro lixo.",
+   "narration": ""
+  },
+  {
+   "id": "fmxemng72-2",
+   "prompt": "",
+   "text": "O turbo pega esse gás e usa pra soprar uma turbina. Olha ela começando a girar.",
+   "narration": ""
+  },
+  {
+   "id": "fmxemng72-3",
+   "prompt": "",
+   "text": "E ela não gira devagar: chega a duzentas mil voltas por minuto. Mais rápido que um motor a jato.",
+   "narration": ""
+  },
+  {
+   "id": "fmxemng72-4",
+   "prompt": "",
+   "text": "O segredo: do outro lado do mesmo eixo tem outro rotor. O compressor.",
+   "narration": ""
+  },
+  {
+   "id": "fmxemng72-5",
+   "prompt": "",
+   "text": "Ele puxa ar fresco e espreme pra dentro do motor. E o ar fica tão quente que passa pelo intercooler pra esfriar.",
+   "narration": ""
+  },
+  {
+   "id": "fmxemng72-6",
+   "prompt": "",
+   "text": "Mais ar dentro do cilindro deixa queimar mais combustível. Cada explosão fica bem mais forte.",
+   "narration": ""
+  },
+  {
+   "id": "fmxemng72-7",
+   "prompt": "",
+   "text": "Por isso um motor pequeno com turbo anda igual a um motor bem maior.",
+   "narration": ""
+  },
+  {
+   "id": "fmxemng72-8",
+   "prompt": "",
+   "text": "E esse barulho que todo mundo ama? É a válvula soltando a pressão que sobrou. Psssh!",
+   "narration": ""
+  }
+ ],
+ "salvoEm": "2026-12-08T11:39:59.000Z"
+}
