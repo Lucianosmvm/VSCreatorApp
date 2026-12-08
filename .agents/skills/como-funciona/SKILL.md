@@ -56,6 +56,7 @@ Sem Blender: o usuário aprovou o estilo Remotion + three.js (o Blender foi test
 | 04 | Turbo | `Turbo.tsx` | `como-funciona-04-turbo` (+ `-narrado`, 45 s) | escape (gás quente sopra a turbina) / turbina (mesmo eixo gira o compressor) / compressor (ar fresco, intercooler) / motor (explosões mais fortes) + válvula "psssh"; motores com pistões, canos `TubeGeometry` com partículas `getPointAt`, rotores com pás torcidas; sons `turbo.wav`, `turbo-narrado.wav`, `psssh.wav` |
 | 05 | Freio ABS | `FreioABS.tsx` | `como-funciona-05-abs` (+ `-narrado`, 48 s, principal) | freada (pedal → cilindro mestre → fluido → pastilhas) / travou (pista andando, roda parada, marca preta e fumaça, sensor sem sinal) / módulo ABS (válvula solta a pressão) / roda gira (aperta-solta, pedal treme); velocímetros 2D CARRO x RODA; som `abs.wav`, `abs-narrado.wav` |
 | 06 | Ar-condicionado | `ArCondicionado.tsx` | `como-funciona-06-ar-condicionado` (+ `-narrado`, 38 s, principal) | evaporador (gás gelado puxa o calor do quarto, ar quente entra/ar gelado sai) / compressor (espreme, gás a 70°C, brilho vermelho) / condensador (hélice joga o calor pra rua) / válvula (expande e gela, geadinha); gás muda de cor ao longo de 5 trechos de cano; som `ar.wav`, `ar-narrado.wav` |
+| 07 | Caneta esferográfica | `Caneta.tsx` | `como-funciona-07-caneta` (+ `-narrado`, 45 s, principal) | tinta (carga cheia, quase pasta) / bolinha (metal com pintinhas pra ver o giro, presa na ponta de latão) / gira (papel pautado anda, risco azul em onda cresce, gotas de tinta descem até a bolinha) / ar (furinho no corpo, ar desce na carga); tampa ao lado com furo no topo para a virada; som `caneta.wav`, `caneta-narrado.wav` |
 
 Lições: plano aberto 9:16 precisa de distância ~16 para uma peça de ~8 de altura caber abaixo do título; teclado
 (largo) pede câmera alta olhando de cima. Explosão: `pointLight` ≤ 30 e véu 2D ≤ 0,22 para não estourar.
@@ -102,5 +103,9 @@ escritos com `em()`/`SV`. Assim trechos de animação comprimidos no `MAPA` não
 apagada (o fade de 0,25 em tempo de animação some quando o trecho é curto). Narração curta (34,7 s): `VEL = 1.0` e
 `PAUSA = 0.35` s entre falas → 38 s.
 
-Próximo número livre: **07**. Ideias: geladeira, fechadura, caneta de clique, descarga do vaso, carburador, embreagem,
-bomba d'água, zíper, isqueiro, alto-falante, microfone, controle de videogame.
+Caneta (#07): na narrada o papel anda em tempo de VÍDEO (`andaN`, integral de `escrevendo(animDe(tv))`), passado como
+`off` para `QuadroCaneta`; com o tempo de animação, a escrita ficava em câmera lenta quando falas longas cobrem um trecho
+curto do loop. `arIni` atrasa o ar até "Sem ar, ela trava". Gancho e virada na mesma peça (furo da tampa) fecham o loop.
+
+Próximo número livre: **08**. Ideias: zíper, isqueiro, fechadura, geladeira, descarga do vaso, carburador, embreagem,
+bomba d'água, alto-falante, microfone, controle de videogame.

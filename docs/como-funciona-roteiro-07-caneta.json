@@ -1,0 +1,15 @@
+{
+  "nome": "Como Funciona 07 - caneta esferografica",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"texto": "Por que a tampa da caneta tem um furinho? Guarda essa pergunta."},
+    {"texto": "Por dentro, ela é só um tubo cheio de tinta. Mas essa tinta é grossa, quase uma pasta."},
+    {"texto": "Se fosse líquida, vazava no seu bolso. Grossa assim, ela não sai sozinha."},
+    {"texto": "Lá na ponta tem uma bolinha de metal, menor que a cabeça de um alfinete… presa num encaixe."},
+    {"texto": "Quando você escreve, a bolinha rola no papel. E cada volta puxa um pouquinho de tinta lá de dentro."},
+    {"texto": "É igual um rolo de pintura, só que minúsculo. Uma caneta dessas escreve até dois quilômetros de linha."},
+    {"texto": "Mas tem um problema: a tinta que sai deixa um vazio lá dentro. Sem ar, ela trava."},
+    {"texto": "Por isso tem esse furinho no corpo: o ar entra por cima e empurra a tinta pra baixo."},
+    {"texto": "E o furo da tampa? É pra salvar vidas: se uma criança engolir, o ar continua passando."}
+  ]
+}
