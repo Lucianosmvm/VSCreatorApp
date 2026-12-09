@@ -1,0 +1,249 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1080x1920",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "29",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Imagina So 42 - Infinito do Gojo na vida real (formato Quase Possivel, ~2:30)",
+ "frames": [
+  {
+   "id": "fmxgehod6-0",
+   "prompt": "",
+   "text": "A bola vem a cento e vinte por hora na sua cara… e para a um palmo do seu nariz. Você tem o Infinito do Gojo.",
+   "narration": "",
+   "titulo": "O INFINITO NA VIDA REAL",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-1",
+   "prompt": "",
+   "text": "E hoje ele vai te render cinquenta reais.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-2",
+   "prompt": "",
+   "text": "Uma semana antes, você era o goleiro do interclasse. O pior. Tudo que chutavam, entrava. Até recuo.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-3",
+   "prompt": "",
+   "text": "O Caio Canhão, artilheiro do nono ano, faz sete gols em você. E te dá um apelido: Peneira.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-4",
+   "prompt": "",
+   "text": "Em uma hora, a escola inteira te chama de Peneira. Até a tia da cantina.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-5",
+   "prompt": "",
+   "text": "Ferido no orgulho, você desafia: revanche no sábado, valendo cinquenta reais. Ele aceita antes de você terminar a frase.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-6",
+   "prompt": "",
+   "text": "Detalhe: você não tem cinquenta reais. Você tem dois e trinta e uma figurinha repetida.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-7",
+   "prompt": "",
+   "text": "Aí o seu tio volta do Paraguai com um presente: uma venda de dormir. Ele jura que é japonesa.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-8",
+   "prompt": "",
+   "text": "É original, sobrinho. Original de lá.",
+   "narration": "",
+   "quem": "tio"
+  },
+  {
+   "id": "fmxgehod6-9",
+   "prompt": "",
+   "text": "Na etiqueta tá escrito: feito na esquina. Mesmo assim, você dorme com ela.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-10",
+   "prompt": "",
+   "text": "De madrugada, o despertador cai da estante… e para no ar. A um palmo da sua cara. Tudo em volta brilhando azul.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-11",
+   "prompt": "",
+   "text": "Você acaba de despertar o Infinito. Versão de feira.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-12",
+   "prompt": "",
+   "text": "Hora dos testes. Sua mãe joga o chinelo. Ele vem chegando, chegando… e nunca chega.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-13",
+   "prompt": "",
+   "text": "Desliga isso agora, menino!",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmxgehod6-14",
+   "prompt": "",
+   "text": "Sua vó vem te dar um abraço. O abraço não chega. Ela fica abraçando o ar.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-15",
+   "prompt": "",
+   "text": "Nem a vó pode mais, é?",
+   "narration": "",
+   "quem": "avo"
+  },
+  {
+   "id": "fmxgehod6-16",
+   "prompt": "",
+   "text": "No almoço, o garfo para na frente da sua boca. O Infinito também não deixa a comida entrar.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-17",
+   "prompt": "",
+   "text": "Você passa o dia com fome. Então você treina.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-18",
+   "prompt": "",
+   "text": "Liga, desliga. A pizza passa, o chinelo não. A bolinha de papel para, a bala de goma entra.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-19",
+   "prompt": "",
+   "text": "No banho, a água para em volta de você. Você sai sequinho. E alguém percebe.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-20",
+   "prompt": "",
+   "text": "Você tá sem banho faz três dias?!",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmxgehod6-21",
+   "prompt": "",
+   "text": "Sábado. Interclasse. Último lance. O Caio Canhão na cara do gol. A escola inteira grita: Peneira!",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-22",
+   "prompt": "",
+   "text": "Ele chuta com tudo. Cento e vinte por hora. Você liga o Infinito.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-23",
+   "prompt": "",
+   "text": "A bola para a um palmo do seu nariz. O juiz coça a cabeça. O Caio coça a cabeça.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-24",
+   "prompt": "",
+   "text": "Ele chuta de novo. E de novo. Sete bolas paradas no ar, em fila, na frente do seu gol.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-25",
+   "prompt": "",
+   "text": "Você desliga. As sete caem no seu pé. E você manda a de verdade, do seu gol até o gol dele.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-26",
+   "prompt": "",
+   "text": "Um a zero. O apelido troca de dono. Agora o Peneira é ele.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-27",
+   "prompt": "",
+   "text": "Ele te paga os cinquenta reais. Pena que o Infinito ainda tava ligado. A nota parou no ar… e o vento levou.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgehod6-28",
+   "prompt": "",
+   "text": "Se você tivesse o Infinito por um dia, o que você não deixava chegar perto? Comenta aí.",
+   "narration": "",
+   "quem": "narrador"
+  }
+ ],
+ "salvoEm": "2026-12-09T17:27:05.000Z"
+}

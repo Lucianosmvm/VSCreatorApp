@@ -59,6 +59,7 @@ Sem Blender: o usuário aprovou o estilo Remotion + three.js (o Blender foi test
 | 07 | Caneta esferográfica | `Caneta.tsx` | `como-funciona-07-caneta` (+ `-narrado`, 45 s, principal) | tinta (carga cheia, quase pasta) / bolinha (metal com pintinhas pra ver o giro, presa na ponta de latão) / gira (papel pautado anda, risco azul em onda cresce, gotas de tinta descem até a bolinha) / ar (furinho no corpo, ar desce na carga); tampa ao lado com furo no topo para a virada; som `caneta.wav`, `caneta-narrado.wav` |
 | 08 | Controlador do pulverizador | `Pulverizador.tsx` | `como-funciona-08-pulverizador` (só narrada, 43 s) | velocidade (satélite → antena GPS) / fluxômetro (turbina no cano conta litros) / controlador (ECU recebe os 2 sinais) / válvula (esfera gira e abre) + painel 2D fixo km/h · L/min · L/ha (vermelho quando a dose cai, no mistério) + virada corte de seções (faixa já pulverizada, bicos ficam vermelhos); som `pulverizador-narrado.wav` |
 | 09 | Turbina de avião | `TurbinaAviao.tsx` | `como-funciona-09-turbina-aviao` (só narrada, 47 s) | fan (carro ao lado pra escala; ar azul que dá a volta = ~80% do empurrão) / compressor (8 fileiras, ar 40x) / combustão (bicos borrifando, anel de fogo, termômetro 2D até 1.500°C, pá ampliada com furinhos soltando capa de ar frio) / turbina (mesmo eixo brilha até o fan) + virada reverso (capa traseira desliza, grade rosa, ar sai pra frente); som `turbina-aviao-narrado.wav` (rugido + assobio sintetizados) |
+| 10 | Roteador Wi-Fi | `Roteador.tsx` | `como-funciona-10-roteador` (só narrado, ~50 s) | cabo (pacotes = envelopes com endereço entram pela porta WAN) / processador (lê o endereço; NAT: 1 endereço pra rua, .2/.3/.4 por aparelho, lista de anotações 2D) / rádio (ondas em anel saindo das 2 antenas) / celular (junta os pacotes, vídeo aparece, "0,005 s"); virada: lista enche, trava, desligar apaga (`ligado(t)` apaga LEDs, pacotes e luz) e religa; pacote branco antes do processador, cor do aparelho depois |
 
 Lições: plano aberto 9:16 precisa de distância ~16 para uma peça de ~8 de altura caber abaixo do título; teclado
 (largo) pede câmera alta olhando de cima. Explosão: `pointLight` ≤ 30 e véu 2D ≤ 0,22 para não estourar.
@@ -124,5 +125,9 @@ vermelho-laranja (`#ff3d0a`) com força ≤ 1,5 e `pointLight` ≤ 11. Pá ampli
 real, funciona melhor que close dentro do miolo. Nichos em teste (09/12/2026): carro, objetos, agro, aviação; o
 usuário quer ≥ 3 vídeos por nicho antes de comparar (views 48 h, % que continuou assistindo, inscritos).
 
-Próximo número livre: **10**. Ideias: zíper, isqueiro, fechadura, geladeira, descarga do vaso, carburador, embreagem,
+Próximo número livre: **11**.
+
+**Esqueleto obrigatório do roteiro (09/12/2026)**: pessoa no topo → 1ª fala com o que quer + o que atrapalha + prazo → um "só que" a cada degrau → maior problema logo antes do fim → resposta da pergunta inicial só nos últimos ~10%. Detalhes na skill `roteiro-vivo` (seção "Esqueleto") e em `docs/guia-roteiro-vivo.md`.
+
+Roteador (#10): aparelho atrás da peça bloqueia a câmera de trás (TV escondeu a porta WAN): deixar objetos de cena fora da linha câmera→alvo e confirmar nos stills. Ideias: zíper, isqueiro, fechadura, geladeira, descarga do vaso, carburador, embreagem,
 bomba d'água, alto-falante, microfone, controle de videogame.

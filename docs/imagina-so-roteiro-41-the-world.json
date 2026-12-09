@@ -1,0 +1,19 @@
+{
+  "nome": "Imagina So 41 - The World do DIO na vida real (dialogo)",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"quem": "mae", "texto": "Volta aqui, menino!", "titulo": "THE WORLD NA VIDA REAL"},
+    {"quem": "davi", "texto": "Tempo… pare!"},
+    {"quem": "narrador", "texto": "Tudo congela. Tudo cinza. O chinelo parado no ar. Você tem o The World do DIO."},
+    {"quem": "narrador", "texto": "Só que dura cinco segundos. Você conta? Eu conto."},
+    {"quem": "narrador", "texto": "Dia um: você para o tempo na prova pra colar. Deu tempo de copiar… o nome do colega."},
+    {"quem": "narrador", "texto": "Dia dois: fila do lanche. Você passa na frente de todo mundo. Até do diretor."},
+    {"quem": "narrador", "texto": "Dia três: treinou tanto que já são nove segundos. Você se sente o vilão do anime."},
+    {"quem": "davi", "texto": "Ninguém pode me parar!"},
+    {"quem": "narrador", "texto": "E aí… a sua mãe jogou o chinelo. Você parou o tempo e jogou ele de volta."},
+    {"quem": "narrador", "texto": "Só que o tempo voltou… e o chinelo acertou o seu pai."},
+    {"quem": "pai", "texto": "Quem jogou isso em mim?!"},
+    {"quem": "narrador", "texto": "Agora são dois chinelos voando. Comenta pare se você ia usar na escola."},
+    {"quem": "mae", "texto": "Volta aqui, menino!"}
+  ]
+}

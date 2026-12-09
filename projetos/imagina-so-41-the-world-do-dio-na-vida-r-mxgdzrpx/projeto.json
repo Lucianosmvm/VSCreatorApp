@@ -1,0 +1,137 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1080x1920",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "13",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Imagina So 41 - The World do DIO na vida real (dialogo)",
+ "frames": [
+  {
+   "id": "fmxgdzrpx-0",
+   "prompt": "",
+   "text": "Volta aqui, menino!",
+   "narration": "",
+   "titulo": "THE WORLD NA VIDA REAL",
+   "quem": "mae"
+  },
+  {
+   "id": "fmxgdzrpx-1",
+   "prompt": "",
+   "text": "Tempo… pare!",
+   "narration": "",
+   "quem": "davi"
+  },
+  {
+   "id": "fmxgdzrpx-2",
+   "prompt": "",
+   "text": "Tudo congela. Tudo cinza. O chinelo parado no ar. Você tem o The World do DIO.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgdzrpx-3",
+   "prompt": "",
+   "text": "Só que dura cinco segundos. Você conta? Eu conto.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgdzrpx-4",
+   "prompt": "",
+   "text": "Dia um: você para o tempo na prova pra colar. Deu tempo de copiar… o nome do colega.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgdzrpx-5",
+   "prompt": "",
+   "text": "Dia dois: fila do lanche. Você passa na frente de todo mundo. Até do diretor.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgdzrpx-6",
+   "prompt": "",
+   "text": "Dia três: treinou tanto que já são nove segundos. Você se sente o vilão do anime.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgdzrpx-7",
+   "prompt": "",
+   "text": "Ninguém pode me parar!",
+   "narration": "",
+   "quem": "davi"
+  },
+  {
+   "id": "fmxgdzrpx-8",
+   "prompt": "",
+   "text": "E aí… a sua mãe jogou o chinelo. Você parou o tempo e jogou ele de volta.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgdzrpx-9",
+   "prompt": "",
+   "text": "Só que o tempo voltou… e o chinelo acertou o seu pai.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgdzrpx-10",
+   "prompt": "",
+   "text": "Quem jogou isso em mim?!",
+   "narration": "",
+   "quem": "pai"
+  },
+  {
+   "id": "fmxgdzrpx-11",
+   "prompt": "",
+   "text": "Agora são dois chinelos voando. Comenta pare se você ia usar na escola.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxgdzrpx-12",
+   "prompt": "",
+   "text": "Volta aqui, menino!",
+   "narration": "",
+   "quem": "mae"
+  }
+ ],
+ "salvoEm": "2026-12-09T17:13:09.000Z"
+}

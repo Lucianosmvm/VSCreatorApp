@@ -46,6 +46,8 @@ import { ImaginaSoMaeYoutube3D, MAE_YOUTUBE_DUR } from "./imaginaso/MaeYoutube3D
 import { ImaginaSoMaeYoutubeV2, MAE_YOUTUBE_V2_DUR } from "./imaginaso/MaeYoutubeV2";
 import { ImaginaSoMaeObrigaJogar3D, MAE_OBRIGA_DUR } from "./imaginaso/MaeObrigaJogar3D";
 import { ImaginaSoPaiBarraVida3D, PAI_VIDA_DUR } from "./imaginaso/PaiBarraVida3D";
+import { ImaginaSoTheWorld3D, THE_WORLD_DUR } from "./imaginaso/TheWorld3D";
+import { ImaginaSoInfinitoGojo3D, INFINITO_DUR } from "./imaginaso/InfinitoGojo3D";
 import { ImaginaSoLongo01, LONGO01_DUR } from "./imaginaso/Longo01MundoRoblox";
 import { ComoFuncionaMotor4T, MOTOR4T_DUR } from "./comofunciona/Motor4T";
 import { ComoFuncionaTeclado, TECLADO_DUR } from "./comofunciona/Teclado";
@@ -56,6 +58,7 @@ import { ComoFuncionaLogo, ComoFuncionaBanner } from "./comofunciona/Marca";
 import { ComoFuncionaCaneta, ComoFuncionaCanetaNarrado, CANETA_DUR, CANETA_NARRADO_DUR } from "./comofunciona/Caneta";
 import { ComoFuncionaPulverizador, PULVERIZADOR_DUR } from "./comofunciona/Pulverizador";
 import { ComoFuncionaTurbinaAviao, TURBINA_DUR } from "./comofunciona/TurbinaAviao";
+import { ComoFuncionaRoteador, ROTEADOR_DUR } from "./comofunciona/Roteador";
 import { ComoFuncionaAr, ComoFuncionaArNarrado, AR_DUR, AR_NARRADO_DUR } from "./comofunciona/ArCondicionado";
 import { ImaginaSoDinos3D, DINOS_3D_DUR } from "./imaginaso/Dinos3D";
 import { ImaginaSoProfessora3D, PROFESSORA_DUR } from "./imaginaso/MaeProfessora3D";
@@ -130,6 +133,7 @@ export const Root: React.FC = () => (
       <Composition id="como-funciona-07-caneta-narrado" component={ComoFuncionaCanetaNarrado} durationInFrames={Math.round(CANETA_NARRADO_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="como-funciona-08-pulverizador" component={ComoFuncionaPulverizador} durationInFrames={Math.round(PULVERIZADOR_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="como-funciona-09-turbina-aviao" component={ComoFuncionaTurbinaAviao} durationInFrames={Math.round(TURBINA_DUR * 30)} fps={30} width={1080} height={1920} />
+      <Composition id="como-funciona-10-roteador" component={ComoFuncionaRoteador} durationInFrames={Math.round(ROTEADOR_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="como-funciona-06-ar-condicionado" component={ComoFuncionaAr} durationInFrames={Math.round(AR_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="como-funciona-06-ar-condicionado-narrado" component={ComoFuncionaArNarrado} durationInFrames={Math.round(AR_NARRADO_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="como-funciona-05-abs" component={ComoFuncionaABS} durationInFrames={Math.round(ABS_DUR * 30)} fps={30} width={1080} height={1920} />
@@ -146,6 +150,8 @@ export const Root: React.FC = () => (
       <Composition id="imagina-so-38-v2-3d" component={ImaginaSoMaeYoutubeV2} durationInFrames={Math.round(MAE_YOUTUBE_V2_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-39-3d" component={ImaginaSoMaeObrigaJogar3D} durationInFrames={Math.round(MAE_OBRIGA_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-40-3d" component={ImaginaSoPaiBarraVida3D} durationInFrames={Math.round(PAI_VIDA_DUR * 30)} fps={30} width={1080} height={1920} />
+      <Composition id="imagina-so-41-3d" component={ImaginaSoTheWorld3D} durationInFrames={Math.round(THE_WORLD_DUR * 30)} fps={30} width={1080} height={1920} />
+      <Composition id="imagina-so-42-3d" component={ImaginaSoInfinitoGojo3D} durationInFrames={Math.round(INFINITO_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-longo-02-mundo-roblox" component={ImaginaSoLongo01} durationInFrames={Math.round(LONGO01_DUR * 30)} fps={30} width={1920} height={1080} />
       <Composition id="imagina-so-34-3d" component={ImaginaSoQuartoDez3D} durationInFrames={Math.round(QUARTO_DEZ_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-33-3d" component={ImaginaSoPresoNoShort3D} durationInFrames={Math.round(SHORT_DUR * 30)} fps={30} width={1080} height={1920} />

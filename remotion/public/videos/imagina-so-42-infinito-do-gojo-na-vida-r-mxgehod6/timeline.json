@@ -1,0 +1,2104 @@
+{
+ "fps": 24,
+ "largura": 1080,
+ "altura": 1920,
+ "duracao": 160.26,
+ "projeto": {
+  "id": "imagina-so-42-infinito-do-gojo-na-vida-r-mxgehod6",
+  "nome": "Imagina So 42 - Infinito do Gojo na vida real (formato Quase Possivel, ~2:30)"
+ },
+ "legenda": {
+  "pos": 80,
+  "estilo": "outline"
+ },
+ "cenas": [
+  {
+   "inicio": 0.0,
+   "dur": 7.06,
+   "fala": 6.88,
+   "janela": 0,
+   "texto": "A bola vem a cento e vinte por hora na sua cara… e para a um palmo do seu nariz. Você tem o Infinito do Gojo.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "A",
+     "t": 0.0
+    },
+    {
+     "w": "bola",
+     "t": 0.16
+    },
+    {
+     "w": "vem",
+     "t": 0.4
+    },
+    {
+     "w": "a",
+     "t": 0.64
+    },
+    {
+     "w": "cento",
+     "t": 0.84
+    },
+    {
+     "w": "e",
+     "t": 1.04
+    },
+    {
+     "w": "vinte",
+     "t": 1.16
+    },
+    {
+     "w": "por",
+     "t": 1.44
+    },
+    {
+     "w": "hora",
+     "t": 1.6
+    },
+    {
+     "w": "na",
+     "t": 1.84
+    },
+    {
+     "w": "sua",
+     "t": 1.96
+    },
+    {
+     "w": "cara…",
+     "t": 2.32
+    },
+    {
+     "w": "e",
+     "t": 3.04
+    },
+    {
+     "w": "para",
+     "t": 3.24
+    },
+    {
+     "w": "a",
+     "t": 3.387
+    },
+    {
+     "w": "um",
+     "t": 3.44
+    },
+    {
+     "w": "palmo",
+     "t": 3.68
+    },
+    {
+     "w": "do",
+     "t": 4.04
+    },
+    {
+     "w": "seu",
+     "t": 4.16
+    },
+    {
+     "w": "nariz.",
+     "t": 4.32
+    },
+    {
+     "w": "Você",
+     "t": 5.24
+    },
+    {
+     "w": "tem",
+     "t": 5.44
+    },
+    {
+     "w": "o",
+     "t": 5.6
+    },
+    {
+     "w": "Infinito",
+     "t": 5.68
+    },
+    {
+     "w": "do",
+     "t": 6.24
+    },
+    {
+     "w": "Gojo.",
+     "t": 6.4
+    }
+   ],
+   "audio": "cena_000.wav"
+  },
+  {
+   "inicio": 7.06,
+   "dur": 3.14,
+   "fala": 2.96,
+   "janela": 0,
+   "texto": "E hoje ele vai te render cinquenta reais.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "E",
+     "t": 0.0
+    },
+    {
+     "w": "hoje",
+     "t": 0.16
+    },
+    {
+     "w": "ele",
+     "t": 0.64
+    },
+    {
+     "w": "vai",
+     "t": 0.8
+    },
+    {
+     "w": "te",
+     "t": 0.96
+    },
+    {
+     "w": "render",
+     "t": 1.24
+    },
+    {
+     "w": "cinquenta",
+     "t": 1.56
+    },
+    {
+     "w": "reais.",
+     "t": 2.08
+    }
+   ],
+   "audio": "cena_001.wav"
+  },
+  {
+   "inicio": 10.2,
+   "dur": 7.14,
+   "fala": 6.96,
+   "janela": 0,
+   "texto": "Uma semana antes, você era o goleiro do interclasse. O pior. Tudo que chutavam, entrava. Até recuo.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Uma",
+     "t": 0.0
+    },
+    {
+     "w": "semana",
+     "t": 0.24
+    },
+    {
+     "w": "antes,",
+     "t": 0.64
+    },
+    {
+     "w": "você",
+     "t": 1.16
+    },
+    {
+     "w": "era",
+     "t": 1.4
+    },
+    {
+     "w": "o",
+     "t": 1.52
+    },
+    {
+     "w": "goleiro",
+     "t": 1.573
+    },
+    {
+     "w": "do",
+     "t": 2.04
+    },
+    {
+     "w": "interclasse.",
+     "t": 2.24
+    },
+    {
+     "w": "O",
+     "t": 3.147
+    },
+    {
+     "w": "pior.",
+     "t": 3.24
+    },
+    {
+     "w": "Tudo",
+     "t": 4.08
+    },
+    {
+     "w": "que",
+     "t": 4.32
+    },
+    {
+     "w": "chutavam,",
+     "t": 4.44
+    },
+    {
+     "w": "entrava.",
+     "t": 5.12
+    },
+    {
+     "w": "Até",
+     "t": 5.92
+    },
+    {
+     "w": "recuo.",
+     "t": 6.16
+    }
+   ],
+   "audio": "cena_002.wav"
+  },
+  {
+   "inicio": 17.34,
+   "dur": 6.66,
+   "fala": 6.48,
+   "janela": 0,
+   "texto": "O Caio Canhão, artilheiro do nono ano, faz sete gols em você. E te dá um apelido: Peneira.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "O",
+     "t": 0.0
+    },
+    {
+     "w": "Caio",
+     "t": 0.16
+    },
+    {
+     "w": "Canhão,",
+     "t": 0.4
+    },
+    {
+     "w": "artilheiro",
+     "t": 1.04
+    },
+    {
+     "w": "do",
+     "t": 1.6
+    },
+    {
+     "w": "nono",
+     "t": 1.76
+    },
+    {
+     "w": "ano,",
+     "t": 2.08
+    },
+    {
+     "w": "faz",
+     "t": 2.4
+    },
+    {
+     "w": "sete",
+     "t": 2.72
+    },
+    {
+     "w": "gols",
+     "t": 3.12
+    },
+    {
+     "w": "em",
+     "t": 3.36
+    },
+    {
+     "w": "você.",
+     "t": 3.48
+    },
+    {
+     "w": "E",
+     "t": 4.213
+    },
+    {
+     "w": "te",
+     "t": 4.32
+    },
+    {
+     "w": "dá",
+     "t": 4.44
+    },
+    {
+     "w": "um",
+     "t": 4.56
+    },
+    {
+     "w": "apelido:",
+     "t": 4.64
+    },
+    {
+     "w": "Peneira.",
+     "t": 5.52
+    }
+   ],
+   "audio": "cena_003.wav"
+  },
+  {
+   "inicio": 24.0,
+   "dur": 4.82,
+   "fala": 4.64,
+   "janela": 0,
+   "texto": "Em uma hora, a escola inteira te chama de Peneira. Até a tia da cantina.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Em",
+     "t": 0.0
+    },
+    {
+     "w": "uma",
+     "t": 0.28
+    },
+    {
+     "w": "hora,",
+     "t": 0.56
+    },
+    {
+     "w": "a",
+     "t": 0.84
+    },
+    {
+     "w": "escola",
+     "t": 0.96
+    },
+    {
+     "w": "inteira",
+     "t": 1.44
+    },
+    {
+     "w": "te",
+     "t": 1.84
+    },
+    {
+     "w": "chama",
+     "t": 1.96
+    },
+    {
+     "w": "de",
+     "t": 2.24
+    },
+    {
+     "w": "Peneira.",
+     "t": 2.4
+    },
+    {
+     "w": "Até",
+     "t": 3.16
+    },
+    {
+     "w": "a",
+     "t": 3.36
+    },
+    {
+     "w": "tia",
+     "t": 3.48
+    },
+    {
+     "w": "da",
+     "t": 3.68
+    },
+    {
+     "w": "cantina.",
+     "t": 3.92
+    }
+   ],
+   "audio": "cena_004.wav"
+  },
+  {
+   "inicio": 28.82,
+   "dur": 8.18,
+   "fala": 8.0,
+   "janela": 0,
+   "texto": "Ferido no orgulho, você desafia: revanche no sábado, valendo cinquenta reais. Ele aceita antes de você terminar a frase.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Ferido",
+     "t": 0.0
+    },
+    {
+     "w": "no",
+     "t": 0.44
+    },
+    {
+     "w": "orgulho,",
+     "t": 0.6
+    },
+    {
+     "w": "você",
+     "t": 1.16
+    },
+    {
+     "w": "desafia:",
+     "t": 1.44
+    },
+    {
+     "w": "revanche",
+     "t": 2.52
+    },
+    {
+     "w": "no",
+     "t": 2.88
+    },
+    {
+     "w": "sábado,",
+     "t": 3.04
+    },
+    {
+     "w": "valendo",
+     "t": 3.68
+    },
+    {
+     "w": "cinquenta",
+     "t": 4.0
+    },
+    {
+     "w": "reais.",
+     "t": 4.48
+    },
+    {
+     "w": "Ele",
+     "t": 5.44
+    },
+    {
+     "w": "aceita",
+     "t": 5.68
+    },
+    {
+     "w": "antes",
+     "t": 6.16
+    },
+    {
+     "w": "de",
+     "t": 6.44
+    },
+    {
+     "w": "você",
+     "t": 6.52
+    },
+    {
+     "w": "terminar",
+     "t": 6.88
+    },
+    {
+     "w": "a",
+     "t": 7.173
+    },
+    {
+     "w": "frase.",
+     "t": 7.28
+    }
+   ],
+   "audio": "cena_005.wav"
+  },
+  {
+   "inicio": 37.0,
+   "dur": 5.78,
+   "fala": 5.6,
+   "janela": 0,
+   "texto": "Detalhe: você não tem cinquenta reais. Você tem dois e trinta e uma figurinha repetida.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Detalhe:",
+     "t": 0.0
+    },
+    {
+     "w": "você",
+     "t": 0.84
+    },
+    {
+     "w": "não",
+     "t": 1.08
+    },
+    {
+     "w": "tem",
+     "t": 1.36
+    },
+    {
+     "w": "cinquenta",
+     "t": 1.52
+    },
+    {
+     "w": "reais.",
+     "t": 1.92
+    },
+    {
+     "w": "Você",
+     "t": 2.68
+    },
+    {
+     "w": "tem",
+     "t": 2.88
+    },
+    {
+     "w": "dois",
+     "t": 3.12
+    },
+    {
+     "w": "e",
+     "t": 3.52
+    },
+    {
+     "w": "trinta",
+     "t": 3.68
+    },
+    {
+     "w": "e",
+     "t": 3.96
+    },
+    {
+     "w": "uma",
+     "t": 4.08
+    },
+    {
+     "w": "figurinha",
+     "t": 4.24
+    },
+    {
+     "w": "repetida.",
+     "t": 4.64
+    }
+   ],
+   "audio": "cena_006.wav"
+  },
+  {
+   "inicio": 42.78,
+   "dur": 6.18,
+   "fala": 6.0,
+   "janela": 0,
+   "texto": "Aí o seu tio volta do Paraguai com um presente: uma venda de dormir. Ele jura que é japonesa.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Aí",
+     "t": 0.0
+    },
+    {
+     "w": "o",
+     "t": 0.2
+    },
+    {
+     "w": "seu",
+     "t": 0.32
+    },
+    {
+     "w": "tio",
+     "t": 0.48
+    },
+    {
+     "w": "volta",
+     "t": 0.84
+    },
+    {
+     "w": "do",
+     "t": 1.08
+    },
+    {
+     "w": "Paraguai",
+     "t": 1.2
+    },
+    {
+     "w": "com",
+     "t": 1.64
+    },
+    {
+     "w": "um",
+     "t": 1.72
+    },
+    {
+     "w": "presente:",
+     "t": 1.84
+    },
+    {
+     "w": "uma",
+     "t": 2.84
+    },
+    {
+     "w": "venda",
+     "t": 3.04
+    },
+    {
+     "w": "de",
+     "t": 3.36
+    },
+    {
+     "w": "dormir.",
+     "t": 3.48
+    },
+    {
+     "w": "Ele",
+     "t": 4.24
+    },
+    {
+     "w": "jura",
+     "t": 4.56
+    },
+    {
+     "w": "que",
+     "t": 4.84
+    },
+    {
+     "w": "é",
+     "t": 4.92
+    },
+    {
+     "w": "japonesa.",
+     "t": 5.0
+    }
+   ],
+   "audio": "cena_007.wav"
+  },
+  {
+   "inicio": 48.96,
+   "dur": 2.58,
+   "fala": 2.4,
+   "janela": 0,
+   "texto": "É original, sobrinho. Original de lá.",
+   "quem": "tio",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "É",
+     "t": 0.0
+    },
+    {
+     "w": "original,",
+     "t": 0.36
+    },
+    {
+     "w": "sobrinho.",
+     "t": 0.693
+    },
+    {
+     "w": "Original",
+     "t": 1.28
+    },
+    {
+     "w": "de",
+     "t": 1.84
+    },
+    {
+     "w": "lá.",
+     "t": 2.16
+    }
+   ],
+   "audio": "cena_008.wav"
+  },
+  {
+   "inicio": 51.54,
+   "dur": 5.22,
+   "fala": 5.04,
+   "janela": 0,
+   "texto": "Na etiqueta tá escrito: feito na esquina. Mesmo assim, você dorme com ela.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Na",
+     "t": 0.0
+    },
+    {
+     "w": "etiqueta",
+     "t": 0.16
+    },
+    {
+     "w": "tá",
+     "t": 0.64
+    },
+    {
+     "w": "escrito:",
+     "t": 0.84
+    },
+    {
+     "w": "feito",
+     "t": 1.68
+    },
+    {
+     "w": "na",
+     "t": 1.88
+    },
+    {
+     "w": "esquina.",
+     "t": 2.0
+    },
+    {
+     "w": "Mesmo",
+     "t": 3.0
+    },
+    {
+     "w": "assim,",
+     "t": 3.2
+    },
+    {
+     "w": "você",
+     "t": 3.72
+    },
+    {
+     "w": "dorme",
+     "t": 4.0
+    },
+    {
+     "w": "com",
+     "t": 4.32
+    },
+    {
+     "w": "ela.",
+     "t": 4.48
+    }
+   ],
+   "audio": "cena_009.wav"
+  },
+  {
+   "inicio": 56.76,
+   "dur": 8.42,
+   "fala": 8.24,
+   "janela": 0,
+   "texto": "De madrugada, o despertador cai da estante… e para no ar. A um palmo da sua cara. Tudo em volta brilhando azul.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "De",
+     "t": 0.0
+    },
+    {
+     "w": "madrugada,",
+     "t": 0.12
+    },
+    {
+     "w": "o",
+     "t": 0.933
+    },
+    {
+     "w": "despertador",
+     "t": 1.04
+    },
+    {
+     "w": "cai",
+     "t": 1.68
+    },
+    {
+     "w": "da",
+     "t": 1.88
+    },
+    {
+     "w": "estante…",
+     "t": 2.08
+    },
+    {
+     "w": "e",
+     "t": 2.96
+    },
+    {
+     "w": "para",
+     "t": 3.24
+    },
+    {
+     "w": "no",
+     "t": 3.44
+    },
+    {
+     "w": "ar.",
+     "t": 3.6
+    },
+    {
+     "w": "A",
+     "t": 4.32
+    },
+    {
+     "w": "um",
+     "t": 4.4
+    },
+    {
+     "w": "palmo",
+     "t": 4.76
+    },
+    {
+     "w": "da",
+     "t": 5.04
+    },
+    {
+     "w": "sua",
+     "t": 5.16
+    },
+    {
+     "w": "cara.",
+     "t": 5.44
+    },
+    {
+     "w": "Tudo",
+     "t": 6.24
+    },
+    {
+     "w": "em",
+     "t": 6.48
+    },
+    {
+     "w": "volta",
+     "t": 6.64
+    },
+    {
+     "w": "brilhando",
+     "t": 7.04
+    },
+    {
+     "w": "azul.",
+     "t": 7.52
+    }
+   ],
+   "audio": "cena_010.wav"
+  },
+  {
+   "inicio": 65.18,
+   "dur": 3.94,
+   "fala": 3.76,
+   "janela": 0,
+   "texto": "Você acaba de despertar o Infinito. Versão de feira.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Você",
+     "t": 0.0
+    },
+    {
+     "w": "acaba",
+     "t": 0.32
+    },
+    {
+     "w": "de",
+     "t": 0.8
+    },
+    {
+     "w": "despertar",
+     "t": 0.96
+    },
+    {
+     "w": "o",
+     "t": 1.44
+    },
+    {
+     "w": "Infinito.",
+     "t": 1.52
+    },
+    {
+     "w": "Versão",
+     "t": 2.56
+    },
+    {
+     "w": "de",
+     "t": 2.88
+    },
+    {
+     "w": "feira.",
+     "t": 3.04
+    }
+   ],
+   "audio": "cena_011.wav"
+  },
+  {
+   "inicio": 69.12,
+   "dur": 7.46,
+   "fala": 7.28,
+   "janela": 0,
+   "texto": "Hora dos testes. Sua mãe joga o chinelo. Ele vem chegando, chegando… e nunca chega.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Hora",
+     "t": 0.0
+    },
+    {
+     "w": "dos",
+     "t": 0.36
+    },
+    {
+     "w": "testes.",
+     "t": 0.64
+    },
+    {
+     "w": "Sua",
+     "t": 1.52
+    },
+    {
+     "w": "mãe",
+     "t": 1.76
+    },
+    {
+     "w": "joga",
+     "t": 2.04
+    },
+    {
+     "w": "o",
+     "t": 2.28
+    },
+    {
+     "w": "chinelo.",
+     "t": 2.44
+    },
+    {
+     "w": "Ele",
+     "t": 3.28
+    },
+    {
+     "w": "vem",
+     "t": 3.413
+    },
+    {
+     "w": "chegando,",
+     "t": 3.56
+    },
+    {
+     "w": "chegando…",
+     "t": 4.56
+    },
+    {
+     "w": "e",
+     "t": 6.027
+    },
+    {
+     "w": "nunca",
+     "t": 6.16
+    },
+    {
+     "w": "chega.",
+     "t": 6.56
+    }
+   ],
+   "audio": "cena_012.wav"
+  },
+  {
+   "inicio": 76.58,
+   "dur": 2.42,
+   "fala": 2.24,
+   "janela": 0,
+   "texto": "Desliga isso agora, menino!",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Desliga",
+     "t": 0.0
+    },
+    {
+     "w": "isso",
+     "t": 0.56
+    },
+    {
+     "w": "agora,",
+     "t": 0.88
+    },
+    {
+     "w": "menino!",
+     "t": 1.4
+    }
+   ],
+   "audio": "cena_013.wav"
+  },
+  {
+   "inicio": 79.0,
+   "dur": 5.14,
+   "fala": 4.96,
+   "janela": 0,
+   "texto": "Sua vó vem te dar um abraço. O abraço não chega. Ela fica abraçando o ar.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Sua",
+     "t": 0.0
+    },
+    {
+     "w": "vó",
+     "t": 0.32
+    },
+    {
+     "w": "vem",
+     "t": 0.52
+    },
+    {
+     "w": "te",
+     "t": 0.68
+    },
+    {
+     "w": "dar",
+     "t": 0.8
+    },
+    {
+     "w": "um",
+     "t": 0.92
+    },
+    {
+     "w": "abraço.",
+     "t": 1.04
+    },
+    {
+     "w": "O",
+     "t": 2.08
+    },
+    {
+     "w": "abraço",
+     "t": 2.16
+    },
+    {
+     "w": "não",
+     "t": 2.56
+    },
+    {
+     "w": "chega.",
+     "t": 2.8
+    },
+    {
+     "w": "Ela",
+     "t": 3.493
+    },
+    {
+     "w": "fica",
+     "t": 3.68
+    },
+    {
+     "w": "abraçando",
+     "t": 3.96
+    },
+    {
+     "w": "o",
+     "t": 4.32
+    },
+    {
+     "w": "ar.",
+     "t": 4.4
+    }
+   ],
+   "audio": "cena_014.wav"
+  },
+  {
+   "inicio": 84.14,
+   "dur": 2.18,
+   "fala": 2.0,
+   "janela": 0,
+   "texto": "Nem a vó pode mais, é?",
+   "quem": "avo",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Nem",
+     "t": 0.0
+    },
+    {
+     "w": "a",
+     "t": 0.32
+    },
+    {
+     "w": "vó",
+     "t": 0.48
+    },
+    {
+     "w": "pode",
+     "t": 0.8
+    },
+    {
+     "w": "mais,",
+     "t": 1.24
+    },
+    {
+     "w": "é?",
+     "t": 1.6
+    }
+   ],
+   "audio": "cena_015.wav"
+  },
+  {
+   "inicio": 86.32,
+   "dur": 5.78,
+   "fala": 5.6,
+   "janela": 0,
+   "texto": "No almoço, o garfo para na frente da sua boca. O Infinito também não deixa a comida entrar.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "No",
+     "t": 0.0
+    },
+    {
+     "w": "almoço,",
+     "t": 0.16
+    },
+    {
+     "w": "o",
+     "t": 0.853
+    },
+    {
+     "w": "garfo",
+     "t": 0.96
+    },
+    {
+     "w": "para",
+     "t": 1.4
+    },
+    {
+     "w": "na",
+     "t": 1.6
+    },
+    {
+     "w": "frente",
+     "t": 1.72
+    },
+    {
+     "w": "da",
+     "t": 2.04
+    },
+    {
+     "w": "sua",
+     "t": 2.16
+    },
+    {
+     "w": "boca.",
+     "t": 2.36
+    },
+    {
+     "w": "O",
+     "t": 3.093
+    },
+    {
+     "w": "Infinito",
+     "t": 3.2
+    },
+    {
+     "w": "também",
+     "t": 3.68
+    },
+    {
+     "w": "não",
+     "t": 4.0
+    },
+    {
+     "w": "deixa",
+     "t": 4.24
+    },
+    {
+     "w": "a",
+     "t": 4.507
+    },
+    {
+     "w": "comida",
+     "t": 4.56
+    },
+    {
+     "w": "entrar.",
+     "t": 4.92
+    }
+   ],
+   "audio": "cena_016.wav"
+  },
+  {
+   "inicio": 92.1,
+   "dur": 3.54,
+   "fala": 3.36,
+   "janela": 0,
+   "texto": "Você passa o dia com fome. Então você treina.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Você",
+     "t": 0.0
+    },
+    {
+     "w": "passa",
+     "t": 0.44
+    },
+    {
+     "w": "o",
+     "t": 0.667
+    },
+    {
+     "w": "dia",
+     "t": 0.84
+    },
+    {
+     "w": "com",
+     "t": 1.04
+    },
+    {
+     "w": "fome.",
+     "t": 1.24
+    },
+    {
+     "w": "Então",
+     "t": 2.08
+    },
+    {
+     "w": "você",
+     "t": 2.28
+    },
+    {
+     "w": "treina.",
+     "t": 2.64
+    }
+   ],
+   "audio": "cena_017.wav"
+  },
+  {
+   "inicio": 95.64,
+   "dur": 7.14,
+   "fala": 6.96,
+   "janela": 0,
+   "texto": "Liga, desliga. A pizza passa, o chinelo não. A bolinha de papel para, a bala de goma entra.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Liga,",
+     "t": 0.0
+    },
+    {
+     "w": "desliga.",
+     "t": 0.76
+    },
+    {
+     "w": "A",
+     "t": 1.64
+    },
+    {
+     "w": "pizza",
+     "t": 1.76
+    },
+    {
+     "w": "passa,",
+     "t": 2.16
+    },
+    {
+     "w": "o",
+     "t": 2.84
+    },
+    {
+     "w": "chinelo",
+     "t": 2.96
+    },
+    {
+     "w": "não.",
+     "t": 3.4
+    },
+    {
+     "w": "A",
+     "t": 4.04
+    },
+    {
+     "w": "bolinha",
+     "t": 4.16
+    },
+    {
+     "w": "de",
+     "t": 4.44
+    },
+    {
+     "w": "papel",
+     "t": 4.56
+    },
+    {
+     "w": "para,",
+     "t": 4.96
+    },
+    {
+     "w": "a",
+     "t": 5.56
+    },
+    {
+     "w": "bala",
+     "t": 5.68
+    },
+    {
+     "w": "de",
+     "t": 5.92
+    },
+    {
+     "w": "goma",
+     "t": 6.04
+    },
+    {
+     "w": "entra.",
+     "t": 6.44
+    }
+   ],
+   "audio": "cena_018.wav"
+  },
+  {
+   "inicio": 102.78,
+   "dur": 5.62,
+   "fala": 5.44,
+   "janela": 0,
+   "texto": "No banho, a água para em volta de você. Você sai sequinho. E alguém percebe.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "No",
+     "t": 0.0
+    },
+    {
+     "w": "banho,",
+     "t": 0.24
+    },
+    {
+     "w": "a",
+     "t": 0.8
+    },
+    {
+     "w": "água",
+     "t": 0.88
+    },
+    {
+     "w": "para",
+     "t": 1.32
+    },
+    {
+     "w": "em",
+     "t": 1.48
+    },
+    {
+     "w": "volta",
+     "t": 1.6
+    },
+    {
+     "w": "de",
+     "t": 1.88
+    },
+    {
+     "w": "você.",
+     "t": 2.0
+    },
+    {
+     "w": "Você",
+     "t": 2.72
+    },
+    {
+     "w": "sai",
+     "t": 3.04
+    },
+    {
+     "w": "sequinho.",
+     "t": 3.36
+    },
+    {
+     "w": "E",
+     "t": 4.16
+    },
+    {
+     "w": "alguém",
+     "t": 4.24
+    },
+    {
+     "w": "percebe.",
+     "t": 4.6
+    }
+   ],
+   "audio": "cena_019.wav"
+  },
+  {
+   "inicio": 108.4,
+   "dur": 3.14,
+   "fala": 2.96,
+   "janela": 0,
+   "texto": "Você tá sem banho faz três dias?!",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Você",
+     "t": 0.0
+    },
+    {
+     "w": "tá",
+     "t": 0.32
+    },
+    {
+     "w": "sem",
+     "t": 0.48
+    },
+    {
+     "w": "banho",
+     "t": 0.8
+    },
+    {
+     "w": "faz",
+     "t": 1.04
+    },
+    {
+     "w": "três",
+     "t": 1.44
+    },
+    {
+     "w": "dias?!",
+     "t": 1.92
+    }
+   ],
+   "audio": "cena_020.wav"
+  },
+  {
+   "inicio": 111.54,
+   "dur": 7.7,
+   "fala": 7.52,
+   "janela": 0,
+   "texto": "Sábado. Interclasse. Último lance. O Caio Canhão na cara do gol. A escola inteira grita: Peneira!",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Sábado.",
+     "t": 0.0
+    },
+    {
+     "w": "Interclasse.",
+     "t": 0.96
+    },
+    {
+     "w": "Último",
+     "t": 1.92
+    },
+    {
+     "w": "lance.",
+     "t": 2.28
+    },
+    {
+     "w": "O",
+     "t": 3.04
+    },
+    {
+     "w": "Caio",
+     "t": 3.2
+    },
+    {
+     "w": "Canhão",
+     "t": 3.52
+    },
+    {
+     "w": "na",
+     "t": 3.84
+    },
+    {
+     "w": "cara",
+     "t": 4.08
+    },
+    {
+     "w": "do",
+     "t": 4.36
+    },
+    {
+     "w": "gol.",
+     "t": 4.48
+    },
+    {
+     "w": "A",
+     "t": 5.04
+    },
+    {
+     "w": "escola",
+     "t": 5.12
+    },
+    {
+     "w": "inteira",
+     "t": 5.6
+    },
+    {
+     "w": "grita:",
+     "t": 6.0
+    },
+    {
+     "w": "Peneira!",
+     "t": 6.613
+    }
+   ],
+   "audio": "cena_021.wav"
+  },
+  {
+   "inicio": 119.24,
+   "dur": 4.9,
+   "fala": 4.72,
+   "janela": 0,
+   "texto": "Ele chuta com tudo. Cento e vinte por hora. Você liga o Infinito.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Ele",
+     "t": 0.0
+    },
+    {
+     "w": "chuta",
+     "t": 0.28
+    },
+    {
+     "w": "com",
+     "t": 0.72
+    },
+    {
+     "w": "tudo.",
+     "t": 0.92
+    },
+    {
+     "w": "Cento",
+     "t": 1.6
+    },
+    {
+     "w": "e",
+     "t": 1.92
+    },
+    {
+     "w": "vinte",
+     "t": 2.04
+    },
+    {
+     "w": "por",
+     "t": 2.32
+    },
+    {
+     "w": "hora.",
+     "t": 2.56
+    },
+    {
+     "w": "Você",
+     "t": 3.333
+    },
+    {
+     "w": "liga",
+     "t": 3.56
+    },
+    {
+     "w": "o",
+     "t": 3.707
+    },
+    {
+     "w": "Infinito.",
+     "t": 3.76
+    }
+   ],
+   "audio": "cena_022.wav"
+  },
+  {
+   "inicio": 124.14,
+   "dur": 6.34,
+   "fala": 6.16,
+   "janela": 0,
+   "texto": "A bola para a um palmo do seu nariz. O juiz coça a cabeça. O Caio coça a cabeça.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "A",
+     "t": 0.0
+    },
+    {
+     "w": "bola",
+     "t": 0.16
+    },
+    {
+     "w": "para",
+     "t": 0.48
+    },
+    {
+     "w": "a",
+     "t": 0.8
+    },
+    {
+     "w": "um",
+     "t": 0.96
+    },
+    {
+     "w": "palmo",
+     "t": 1.24
+    },
+    {
+     "w": "do",
+     "t": 1.48
+    },
+    {
+     "w": "seu",
+     "t": 1.6
+    },
+    {
+     "w": "nariz.",
+     "t": 1.76
+    },
+    {
+     "w": "O",
+     "t": 2.64
+    },
+    {
+     "w": "juiz",
+     "t": 2.72
+    },
+    {
+     "w": "coça",
+     "t": 3.12
+    },
+    {
+     "w": "a",
+     "t": 3.387
+    },
+    {
+     "w": "cabeça.",
+     "t": 3.44
+    },
+    {
+     "w": "O",
+     "t": 4.4
+    },
+    {
+     "w": "Caio",
+     "t": 4.56
+    },
+    {
+     "w": "coça",
+     "t": 5.04
+    },
+    {
+     "w": "a",
+     "t": 5.227
+    },
+    {
+     "w": "cabeça.",
+     "t": 5.28
+    }
+   ],
+   "audio": "cena_023.wav"
+  },
+  {
+   "inicio": 130.48,
+   "dur": 6.42,
+   "fala": 6.24,
+   "janela": 0,
+   "texto": "Ele chuta de novo. E de novo. Sete bolas paradas no ar, em fila, na frente do seu gol.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Ele",
+     "t": 0.0
+    },
+    {
+     "w": "chuta",
+     "t": 0.24
+    },
+    {
+     "w": "de",
+     "t": 0.52
+    },
+    {
+     "w": "novo.",
+     "t": 0.64
+    },
+    {
+     "w": "E",
+     "t": 1.4
+    },
+    {
+     "w": "de",
+     "t": 1.52
+    },
+    {
+     "w": "novo.",
+     "t": 1.68
+    },
+    {
+     "w": "Sete",
+     "t": 2.6
+    },
+    {
+     "w": "bolas",
+     "t": 2.88
+    },
+    {
+     "w": "paradas",
+     "t": 3.28
+    },
+    {
+     "w": "no",
+     "t": 3.68
+    },
+    {
+     "w": "ar,",
+     "t": 3.84
+    },
+    {
+     "w": "em",
+     "t": 4.16
+    },
+    {
+     "w": "fila,",
+     "t": 4.4
+    },
+    {
+     "w": "na",
+     "t": 4.88
+    },
+    {
+     "w": "frente",
+     "t": 5.08
+    },
+    {
+     "w": "do",
+     "t": 5.4
+    },
+    {
+     "w": "seu",
+     "t": 5.52
+    },
+    {
+     "w": "gol.",
+     "t": 5.68
+    }
+   ],
+   "audio": "cena_024.wav"
+  },
+  {
+   "inicio": 136.9,
+   "dur": 6.58,
+   "fala": 6.4,
+   "janela": 0,
+   "texto": "Você desliga. As sete caem no seu pé. E você manda a de verdade, do seu gol até o gol dele.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Você",
+     "t": 0.0
+    },
+    {
+     "w": "desliga.",
+     "t": 0.24
+    },
+    {
+     "w": "As",
+     "t": 1.24
+    },
+    {
+     "w": "sete",
+     "t": 1.48
+    },
+    {
+     "w": "caem",
+     "t": 1.76
+    },
+    {
+     "w": "no",
+     "t": 2.08
+    },
+    {
+     "w": "seu",
+     "t": 2.2
+    },
+    {
+     "w": "pé.",
+     "t": 2.4
+    },
+    {
+     "w": "E",
+     "t": 3.0
+    },
+    {
+     "w": "você",
+     "t": 3.12
+    },
+    {
+     "w": "manda",
+     "t": 3.44
+    },
+    {
+     "w": "a",
+     "t": 3.56
+    },
+    {
+     "w": "de",
+     "t": 3.64
+    },
+    {
+     "w": "verdade,",
+     "t": 3.76
+    },
+    {
+     "w": "do",
+     "t": 4.48
+    },
+    {
+     "w": "seu",
+     "t": 4.64
+    },
+    {
+     "w": "gol",
+     "t": 4.88
+    },
+    {
+     "w": "até",
+     "t": 5.32
+    },
+    {
+     "w": "o",
+     "t": 5.52
+    },
+    {
+     "w": "gol",
+     "t": 5.6
+    },
+    {
+     "w": "dele.",
+     "t": 5.84
+    }
+   ],
+   "audio": "cena_025.wav"
+  },
+  {
+   "inicio": 143.48,
+   "dur": 4.26,
+   "fala": 4.08,
+   "janela": 0,
+   "texto": "Um a zero. O apelido troca de dono. Agora o Peneira é ele.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Um",
+     "t": 0.0
+    },
+    {
+     "w": "a",
+     "t": 0.2
+    },
+    {
+     "w": "zero.",
+     "t": 0.32
+    },
+    {
+     "w": "O",
+     "t": 0.96
+    },
+    {
+     "w": "apelido",
+     "t": 1.04
+    },
+    {
+     "w": "troca",
+     "t": 1.52
+    },
+    {
+     "w": "de",
+     "t": 1.84
+    },
+    {
+     "w": "dono.",
+     "t": 2.0
+    },
+    {
+     "w": "Agora",
+     "t": 2.64
+    },
+    {
+     "w": "o",
+     "t": 2.933
+    },
+    {
+     "w": "Peneira",
+     "t": 3.0
+    },
+    {
+     "w": "é",
+     "t": 3.36
+    },
+    {
+     "w": "ele.",
+     "t": 3.52
+    }
+   ],
+   "audio": "cena_026.wav"
+  },
+  {
+   "inicio": 147.74,
+   "dur": 7.14,
+   "fala": 6.96,
+   "janela": 0,
+   "texto": "Ele te paga os cinquenta reais. Pena que o Infinito ainda tava ligado. A nota parou no ar… e o vento levou.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Ele",
+     "t": 0.0
+    },
+    {
+     "w": "te",
+     "t": 0.24
+    },
+    {
+     "w": "paga",
+     "t": 0.4
+    },
+    {
+     "w": "os",
+     "t": 0.64
+    },
+    {
+     "w": "cinquenta",
+     "t": 0.72
+    },
+    {
+     "w": "reais.",
+     "t": 1.2
+    },
+    {
+     "w": "Pena",
+     "t": 2.053
+    },
+    {
+     "w": "que",
+     "t": 2.28
+    },
+    {
+     "w": "o",
+     "t": 2.347
+    },
+    {
+     "w": "Infinito",
+     "t": 2.4
+    },
+    {
+     "w": "ainda",
+     "t": 2.907
+    },
+    {
+     "w": "tava",
+     "t": 3.16
+    },
+    {
+     "w": "ligado.",
+     "t": 3.48
+    },
+    {
+     "w": "A",
+     "t": 4.24
+    },
+    {
+     "w": "nota",
+     "t": 4.32
+    },
+    {
+     "w": "parou",
+     "t": 4.64
+    },
+    {
+     "w": "no",
+     "t": 4.96
+    },
+    {
+     "w": "ar…",
+     "t": 5.12
+    },
+    {
+     "w": "e",
+     "t": 5.733
+    },
+    {
+     "w": "o",
+     "t": 5.84
+    },
+    {
+     "w": "vento",
+     "t": 6.04
+    },
+    {
+     "w": "levou.",
+     "t": 6.24
+    }
+   ],
+   "audio": "cena_027.wav"
+  },
+  {
+   "inicio": 154.88,
+   "dur": 5.38,
+   "fala": 5.2,
+   "janela": 0,
+   "texto": "Se você tivesse o Infinito por um dia, o que você não deixava chegar perto? Comenta aí.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Se",
+     "t": 0.0
+    },
+    {
+     "w": "você",
+     "t": 0.16
+    },
+    {
+     "w": "tivesse",
+     "t": 0.4
+    },
+    {
+     "w": "o",
+     "t": 0.747
+    },
+    {
+     "w": "Infinito",
+     "t": 0.8
+    },
+    {
+     "w": "por",
+     "t": 1.28
+    },
+    {
+     "w": "um",
+     "t": 1.52
+    },
+    {
+     "w": "dia,",
+     "t": 1.68
+    },
+    {
+     "w": "o",
+     "t": 2.24
+    },
+    {
+     "w": "que",
+     "t": 2.32
+    },
+    {
+     "w": "você",
+     "t": 2.44
+    },
+    {
+     "w": "não",
+     "t": 2.8
+    },
+    {
+     "w": "deixava",
+     "t": 3.0
+    },
+    {
+     "w": "chegar",
+     "t": 3.4
+    },
+    {
+     "w": "perto?",
+     "t": 3.72
+    },
+    {
+     "w": "Comenta",
+     "t": 4.427
+    },
+    {
+     "w": "aí.",
+     "t": 4.72
+    }
+   ],
+   "audio": "cena_028.wav"
+  }
+ ]
+}

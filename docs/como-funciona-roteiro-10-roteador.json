@@ -1,0 +1,15 @@
+{
+  "nome": "Como Funciona 10 - roteador Wi-Fi",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"texto": "Tem um carteiro escondido na sua casa. Ele entrega milhares de cartas por segundo… e você nunca viu."},
+    {"texto": "Celular, TV e videogame usam a mesma internet. Como cada vídeo chega no aparelho certo?"},
+    {"texto": "A internet entra por um cabo só, nessa porta. E ela vem picada em pacotinhos, cada um com um endereço."},
+    {"texto": "Aqui dentro, o processador lê o endereço de cada pacote. Igual o carteiro olhando o envelope."},
+    {"texto": "Pra rua, a sua casa tem um endereço só. Por dentro, cada aparelho ganha um número. E ele anota quem pediu o quê."},
+    {"texto": "Aí entra o rádio. Ele transforma os pacotes em ondas invisíveis, e as antenas espalham pela casa."},
+    {"texto": "O seu celular pega a onda, junta os pacotes… e o vídeo aparece. Tudo em milésimos de segundo."},
+    {"texto": "E sabe por que tirar da tomada resolve? Essa lista de anotações enche, trava… e desligar apaga tudo."},
+    {"texto": "Ou seja: às vezes, o carteiro da sua casa só precisa de um cochilo."}
+  ]
+}

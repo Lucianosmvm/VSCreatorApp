@@ -60,3 +60,50 @@ comparadas com os nossos roteiros (#36–#38 do Imagina Só e #07–#09 do Como 
 **Imagina Só #38 (mãe dona do YouTube)**
 - Antes (narrador): "O botão de pular virou: arrumar o quarto."
 - Depois (diálogo): NARRADOR "Aí você procura o botão de pular…" · MÃE "Pular? Pula pro quarto e arruma essa bagunça!"
+
+
+## Esqueleto: pergunta, problema, resposta (ZeroN, analisado em 09/12/2026)
+
+Vídeo "Seu Roteiro é uma DROGA! (corrija isso)" (ZeroN, 4:19, https://www.youtube.com/watch?v=AFLho0k4lhg).
+Ele mostra que 3 vídeos brasileiros gigantes, de assuntos diferentes, usam as mesmas 3 peças.
+Funciona também em vídeo só de narração. Resumo, com as nossas palavras:
+
+| Peça | O que achamos | O que funciona | Exemplo citado | Regra de bolso | Como conferir no roteiro |
+|---|---|---|---|---|---|
+| **Pergunta** | "o começo explica o assunto" | o começo abre uma pergunta: **o que quer + o que atrapalha + até quando** | Natan atravessa a ilha com R$1 antes do pôr do sol (50 km) → "será que chega?" | — | ler os primeiros 15 s; faltou um dos 3, escrever a frase |
+| **Problema** | "vídeo bom é quando dá tudo certo" | algo atrapalha a cada ~2 min, e o maior fica pro fim | Natan: ninguém compra, banho no cachorro, a gasolina da carona acaba no fim. Enaldinho: o carro vira sauna, enche de isopor, cada aperto faz alguém desistir | "você não fica pelo carro, fica pra ver quem sai" | procurar o 1º "só que" |
+| **Resposta** | "o fim é a hora de se despedir" | a pergunta do começo só fecha no fim | Natan chega à praia aos 14:00 de 14:30. Manual do Mundo: 4 anos, "CONSEGUIMOS!!!" no título e ainda prende até a escotilha abrir | — | achar a frase que responde o começo; se está no meio, levar pro fim ou deixar um problema aberto |
+| **Pra quem** | — | vem antes das 3 peças: falar com **uma** pessoa | JoutJout: "você, que tá num relacionamento abusivo… saia já!" | — | nome de uma pessoa no topo do roteiro |
+
+Mais duas observações do vídeo:
+- **Títulos** com verbo ou desafio já contam um pedaço: "atravessei", "o último a sair", "conseguimos".
+- **Em tutorial** (o nosso Como Funciona), a pergunta é "resultado + limite + prazo" e o problema é o erro do jeito comum.
+
+O próprio vídeo usa a técnica:
+- cada peça abre com "o que todo mundo acha: … Não.";
+- fecha com uma "regra de bolso";
+- termina abrindo um problema novo para puxar o próximo vídeo.
+
+### Como aplicamos
+
+**Imagina Só curto (35 s, loop):**
+- Fala 1: quer + atrapalha + prazo. Ex.: "Você tem 5 segundos de poder… e a sua mãe já jogou o chinelo".
+- Cada degrau da escada (Dia 1, 2, 3) é um "só que" novo.
+- A virada "E aí…" é o maior problema.
+- A resposta vem na penúltima fala, e o loop reabre a pergunta.
+
+**Imagina Só longo (~2:30, formato Quase Possível):**
+- Fala 1 no clímax: "e hoje ele vai te render R$50".
+- Rival + aposta + prazo ("revanche no sábado") até 15 s.
+- Teste ou treino com um "só que" a cada 20–30 s.
+- A resposta (ganhou?) só nos últimos 10 s, depois o rodapé "Pena que…".
+
+**Como Funciona (~45 s):**
+- O gancho é a pergunta: um mistério com um limite.
+- Cada etapa tem um "se não fosse isso, daria errado".
+- A resposta do mistério vem na fala 8 ou 9, não na 3.
+
+Revisão dos últimos roteiros:
+- **#41 The World:** a pergunta abre sem prazo e sem objetivo; cada "dia" tem problema.
+- **#42 Infinito:** tem as 3 peças, e é o modelo a seguir.
+- **CF #10 Roteador:** a pergunta "como chega no aparelho certo?" fecha na fala 6 (de 9); depois a virada abre uma pergunta nova. Para ficar melhor, abrir a pergunta da tomada já no gancho.

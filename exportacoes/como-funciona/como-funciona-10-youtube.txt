@@ -1,0 +1,24 @@
+TÍTULO
+COMO FUNCIONA O ROTEADOR POR DENTRO? 📶 #shorts
+
+ALTERNATIVAS
+- Por que desligar o roteador da tomada RESOLVE? 🔌📶
+- Tem um CARTEIRO escondido no seu roteador 📶✉️
+
+DESCRIÇÃO
+Celular, TV e videogame usam a mesma internet. Como cada vídeo chega no aparelho certo? 📶
+
+1️⃣ CABO — a internet chega por um cabo só, picada em pacotinhos com endereço
+2️⃣ PROCESSADOR — lê o endereço de cada pacote; pra rua a casa tem 1 endereço, por dentro cada aparelho ganha um número (NAT)
+3️⃣ RÁDIO — transforma os pacotes em ondas de 2,4 ou 5 GHz que as antenas espalham
+4️⃣ CELULAR — junta os pacotes e o vídeo aparece em milésimos de segundo ⚡
+
+E por que tirar da tomada resolve? A lista de anotações enche e trava. Desligar apaga tudo e começa do zero 🔌
+
+#comofunciona #roteador #wifi #internet #tecnologia #shorts #curiosidades
+
+TAGS
+como funciona, roteador, wifi, wi-fi, internet, como funciona o roteador, roteador por dentro, NAT, endereço IP, rede de casa, tecnologia, curiosidades, raio-x, animação 3d
+
+COMENTÁRIO FIXADO
+Qual o próximo? 🔍 Comenta: MICRO-ONDAS 🍿, GELADEIRA 🧊 ou FECHADURA 🔐

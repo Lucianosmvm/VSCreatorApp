@@ -1,0 +1,704 @@
+{
+ "fps": 24,
+ "largura": 1080,
+ "altura": 1920,
+ "duracao": 51.3,
+ "projeto": {
+  "id": "imagina-so-41-the-world-do-dio-na-vida-r-mxgdzrpx",
+  "nome": "Imagina So 41 - The World do DIO na vida real (dialogo)"
+ },
+ "legenda": {
+  "pos": 80,
+  "estilo": "outline"
+ },
+ "cenas": [
+  {
+   "inicio": 0.0,
+   "dur": 1.7,
+   "fala": 1.52,
+   "janela": 0,
+   "texto": "Volta aqui, menino!",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Volta",
+     "t": 0.0
+    },
+    {
+     "w": "aqui,",
+     "t": 0.48
+    },
+    {
+     "w": "menino!",
+     "t": 0.8
+    }
+   ],
+   "audio": "cena_000.wav"
+  },
+  {
+   "inicio": 1.7,
+   "dur": 1.94,
+   "fala": 1.76,
+   "janela": 0,
+   "texto": "Tempo… pare!",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Tempo…",
+     "t": 0.0
+    },
+    {
+     "w": "pare!",
+     "t": 1.08
+    }
+   ],
+   "audio": "cena_001.wav"
+  },
+  {
+   "inicio": 3.64,
+   "dur": 6.58,
+   "fala": 6.4,
+   "janela": 0,
+   "texto": "Tudo congela. Tudo cinza. O chinelo parado no ar. Você tem o The World do DIO.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Tudo",
+     "t": 0.0
+    },
+    {
+     "w": "congela.",
+     "t": 0.36
+    },
+    {
+     "w": "Tudo",
+     "t": 1.24
+    },
+    {
+     "w": "cinza.",
+     "t": 1.6
+    },
+    {
+     "w": "O",
+     "t": 2.52
+    },
+    {
+     "w": "chinelo",
+     "t": 2.68
+    },
+    {
+     "w": "parado",
+     "t": 3.04
+    },
+    {
+     "w": "no",
+     "t": 3.44
+    },
+    {
+     "w": "ar.",
+     "t": 3.6
+    },
+    {
+     "w": "Você",
+     "t": 4.44
+    },
+    {
+     "w": "tem",
+     "t": 4.64
+    },
+    {
+     "w": "o",
+     "t": 4.8
+    },
+    {
+     "w": "The",
+     "t": 4.88
+    },
+    {
+     "w": "World",
+     "t": 5.04
+    },
+    {
+     "w": "do",
+     "t": 5.52
+    },
+    {
+     "w": "DIO.",
+     "t": 5.68
+    }
+   ],
+   "audio": "cena_002.wav"
+  },
+  {
+   "inicio": 10.22,
+   "dur": 4.02,
+   "fala": 3.84,
+   "janela": 0,
+   "texto": "Só que dura cinco segundos. Você conta? Eu conto.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Só",
+     "t": 0.0
+    },
+    {
+     "w": "que",
+     "t": 0.24
+    },
+    {
+     "w": "dura",
+     "t": 0.427
+    },
+    {
+     "w": "cinco",
+     "t": 0.72
+    },
+    {
+     "w": "segundos.",
+     "t": 0.96
+    },
+    {
+     "w": "Você",
+     "t": 1.96
+    },
+    {
+     "w": "conta?",
+     "t": 2.2
+    },
+    {
+     "w": "Eu",
+     "t": 2.88
+    },
+    {
+     "w": "conto.",
+     "t": 3.04
+    }
+   ],
+   "audio": "cena_003.wav"
+  },
+  {
+   "inicio": 14.24,
+   "dur": 6.02,
+   "fala": 5.84,
+   "janela": 0,
+   "texto": "Dia um: você para o tempo na prova pra colar. Deu tempo de copiar… o nome do colega.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Dia",
+     "t": 0.0
+    },
+    {
+     "w": "um:",
+     "t": 0.32
+    },
+    {
+     "w": "você",
+     "t": 0.92
+    },
+    {
+     "w": "para",
+     "t": 1.2
+    },
+    {
+     "w": "o",
+     "t": 1.4
+    },
+    {
+     "w": "tempo",
+     "t": 1.52
+    },
+    {
+     "w": "na",
+     "t": 1.84
+    },
+    {
+     "w": "prova",
+     "t": 2.0
+    },
+    {
+     "w": "pra",
+     "t": 2.24
+    },
+    {
+     "w": "colar.",
+     "t": 2.4
+    },
+    {
+     "w": "Deu",
+     "t": 3.2
+    },
+    {
+     "w": "tempo",
+     "t": 3.44
+    },
+    {
+     "w": "de",
+     "t": 3.68
+    },
+    {
+     "w": "copiar…",
+     "t": 3.88
+    },
+    {
+     "w": "o",
+     "t": 4.68
+    },
+    {
+     "w": "nome",
+     "t": 4.8
+    },
+    {
+     "w": "do",
+     "t": 5.08
+    },
+    {
+     "w": "colega.",
+     "t": 5.2
+    }
+   ],
+   "audio": "cena_004.wav"
+  },
+  {
+   "inicio": 20.26,
+   "dur": 5.62,
+   "fala": 5.44,
+   "janela": 0,
+   "texto": "Dia dois: fila do lanche. Você passa na frente de todo mundo. Até do diretor.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Dia",
+     "t": 0.0
+    },
+    {
+     "w": "dois:",
+     "t": 0.32
+    },
+    {
+     "w": "fila",
+     "t": 1.08
+    },
+    {
+     "w": "do",
+     "t": 1.24
+    },
+    {
+     "w": "lanche.",
+     "t": 1.36
+    },
+    {
+     "w": "Você",
+     "t": 2.24
+    },
+    {
+     "w": "passa",
+     "t": 2.48
+    },
+    {
+     "w": "na",
+     "t": 2.72
+    },
+    {
+     "w": "frente",
+     "t": 2.88
+    },
+    {
+     "w": "de",
+     "t": 3.12
+    },
+    {
+     "w": "todo",
+     "t": 3.4
+    },
+    {
+     "w": "mundo.",
+     "t": 3.6
+    },
+    {
+     "w": "Até",
+     "t": 4.373
+    },
+    {
+     "w": "do",
+     "t": 4.56
+    },
+    {
+     "w": "diretor.",
+     "t": 4.76
+    }
+   ],
+   "audio": "cena_005.wav"
+  },
+  {
+   "inicio": 25.88,
+   "dur": 5.7,
+   "fala": 5.52,
+   "janela": 0,
+   "texto": "Dia três: treinou tanto que já são nove segundos. Você se sente o vilão do anime.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Dia",
+     "t": 0.0
+    },
+    {
+     "w": "três:",
+     "t": 0.32
+    },
+    {
+     "w": "treinou",
+     "t": 1.12
+    },
+    {
+     "w": "tanto",
+     "t": 1.56
+    },
+    {
+     "w": "que",
+     "t": 1.88
+    },
+    {
+     "w": "já",
+     "t": 1.96
+    },
+    {
+     "w": "são",
+     "t": 2.2
+    },
+    {
+     "w": "nove",
+     "t": 2.4
+    },
+    {
+     "w": "segundos.",
+     "t": 2.72
+    },
+    {
+     "w": "Você",
+     "t": 3.72
+    },
+    {
+     "w": "se",
+     "t": 3.92
+    },
+    {
+     "w": "sente",
+     "t": 4.08
+    },
+    {
+     "w": "o",
+     "t": 4.28
+    },
+    {
+     "w": "vilão",
+     "t": 4.44
+    },
+    {
+     "w": "do",
+     "t": 4.8
+    },
+    {
+     "w": "anime.",
+     "t": 4.88
+    }
+   ],
+   "audio": "cena_006.wav"
+  },
+  {
+   "inicio": 31.58,
+   "dur": 2.34,
+   "fala": 2.16,
+   "janela": 0,
+   "texto": "Ninguém pode me parar!",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Ninguém",
+     "t": 0.0
+    },
+    {
+     "w": "pode",
+     "t": 0.72
+    },
+    {
+     "w": "me",
+     "t": 1.04
+    },
+    {
+     "w": "parar!",
+     "t": 1.2
+    }
+   ],
+   "audio": "cena_007.wav"
+  },
+  {
+   "inicio": 33.92,
+   "dur": 5.22,
+   "fala": 5.04,
+   "janela": 0,
+   "texto": "E aí… a sua mãe jogou o chinelo. Você parou o tempo e jogou ele de volta.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "E",
+     "t": 0.0
+    },
+    {
+     "w": "aí…",
+     "t": 0.16
+    },
+    {
+     "w": "a",
+     "t": 0.88
+    },
+    {
+     "w": "sua",
+     "t": 0.96
+    },
+    {
+     "w": "mãe",
+     "t": 1.16
+    },
+    {
+     "w": "jogou",
+     "t": 1.32
+    },
+    {
+     "w": "o",
+     "t": 1.6
+    },
+    {
+     "w": "chinelo.",
+     "t": 1.68
+    },
+    {
+     "w": "Você",
+     "t": 2.64
+    },
+    {
+     "w": "parou",
+     "t": 2.8
+    },
+    {
+     "w": "o",
+     "t": 3.08
+    },
+    {
+     "w": "tempo",
+     "t": 3.2
+    },
+    {
+     "w": "e",
+     "t": 3.64
+    },
+    {
+     "w": "jogou",
+     "t": 3.72
+    },
+    {
+     "w": "ele",
+     "t": 4.08
+    },
+    {
+     "w": "de",
+     "t": 4.24
+    },
+    {
+     "w": "volta.",
+     "t": 4.44
+    }
+   ],
+   "audio": "cena_008.wav"
+  },
+  {
+   "inicio": 39.14,
+   "dur": 3.86,
+   "fala": 3.68,
+   "janela": 0,
+   "texto": "Só que o tempo voltou… e o chinelo acertou o seu pai.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Só",
+     "t": 0.0
+    },
+    {
+     "w": "que",
+     "t": 0.24
+    },
+    {
+     "w": "o",
+     "t": 0.32
+    },
+    {
+     "w": "tempo",
+     "t": 0.52
+    },
+    {
+     "w": "voltou…",
+     "t": 0.72
+    },
+    {
+     "w": "e",
+     "t": 1.64
+    },
+    {
+     "w": "o",
+     "t": 1.707
+    },
+    {
+     "w": "chinelo",
+     "t": 1.76
+    },
+    {
+     "w": "acertou",
+     "t": 2.24
+    },
+    {
+     "w": "o",
+     "t": 2.68
+    },
+    {
+     "w": "seu",
+     "t": 2.8
+    },
+    {
+     "w": "pai.",
+     "t": 3.04
+    }
+   ],
+   "audio": "cena_009.wav"
+  },
+  {
+   "inicio": 43.0,
+   "dur": 1.78,
+   "fala": 1.6,
+   "janela": 0,
+   "texto": "Quem jogou isso em mim?!",
+   "quem": "pai",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Quem",
+     "t": 0.0
+    },
+    {
+     "w": "jogou",
+     "t": 0.24
+    },
+    {
+     "w": "isso",
+     "t": 0.64
+    },
+    {
+     "w": "em",
+     "t": 0.8
+    },
+    {
+     "w": "mim?!",
+     "t": 0.92
+    }
+   ],
+   "audio": "cena_010.wav"
+  },
+  {
+   "inicio": 44.78,
+   "dur": 4.74,
+   "fala": 4.56,
+   "janela": 0,
+   "texto": "Agora são dois chinelos voando. Comenta pare se você ia usar na escola.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Agora",
+     "t": 0.0
+    },
+    {
+     "w": "são",
+     "t": 0.44
+    },
+    {
+     "w": "dois",
+     "t": 0.64
+    },
+    {
+     "w": "chinelos",
+     "t": 0.88
+    },
+    {
+     "w": "voando.",
+     "t": 1.28
+    },
+    {
+     "w": "Comenta",
+     "t": 2.16
+    },
+    {
+     "w": "pare",
+     "t": 2.64
+    },
+    {
+     "w": "se",
+     "t": 2.88
+    },
+    {
+     "w": "você",
+     "t": 3.0
+    },
+    {
+     "w": "ia",
+     "t": 3.28
+    },
+    {
+     "w": "usar",
+     "t": 3.44
+    },
+    {
+     "w": "na",
+     "t": 3.64
+    },
+    {
+     "w": "escola.",
+     "t": 3.76
+    }
+   ],
+   "audio": "cena_011.wav"
+  },
+  {
+   "inicio": 49.52,
+   "dur": 1.78,
+   "fala": 1.6,
+   "janela": 0,
+   "texto": "Volta aqui, menino!",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Volta",
+     "t": 0.0
+    },
+    {
+     "w": "aqui,",
+     "t": 0.48
+    },
+    {
+     "w": "menino!",
+     "t": 0.84
+    }
+   ],
+   "audio": "cena_012.wav"
+  }
+ ]
+}
