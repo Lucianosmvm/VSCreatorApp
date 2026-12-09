@@ -1,0 +1,99 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1080x1920",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "9",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Como Funciona 08 - controlador do pulverizador",
+ "frames": [
+  {
+   "id": "fmxfyqgg0-0",
+   "prompt": "",
+   "text": "Esse trator borrifa a lavoura na dose exata. Mesmo acelerando. Quem faz essa conta?",
+   "narration": ""
+  },
+  {
+   "id": "fmxfyqgg0-1",
+   "prompt": "",
+   "text": "A regra é uma só: tantos litros por hectare. Nem mais, nem menos.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfyqgg0-2",
+   "prompt": "",
+   "text": "Só que, se o trator acelera, cada bico passa mais rápido… e a planta recebe menos.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfyqgg0-3",
+   "prompt": "",
+   "text": "Por isso, um GPS mede a velocidade o tempo todo.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfyqgg0-4",
+   "prompt": "",
+   "text": "No cano, uma turbininha gira com o líquido. Cada volta conta um pouquinho de litro.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfyqgg0-5",
+   "prompt": "",
+   "text": "Aí entra o cérebro: um computador que refaz essa conta dezenas de vezes por segundo.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfyqgg0-6",
+   "prompt": "",
+   "text": "Acelerou? Ele abre a válvula e sai mais. Freou? Fecha um pouco.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfyqgg0-7",
+   "prompt": "",
+   "text": "A doze por hora, saem setenta e dois litros por minuto. A quinze, noventa. E a dose não muda.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfyqgg0-8",
+   "prompt": "",
+   "text": "E o mais esperto: passou onde já molhou? O GPS desliga aquele pedaço da barra sozinho.",
+   "narration": ""
+  }
+ ],
+ "salvoEm": "2026-12-09T10:06:01.000Z"
+}

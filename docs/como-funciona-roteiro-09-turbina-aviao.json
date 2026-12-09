@@ -1,0 +1,15 @@
+{
+  "nome": "Como Funciona 09 - turbina de aviao",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"texto": "Esse motor empurra um avião de trezentas toneladas. E, por fora, ele é só um ventilador?"},
+    {"texto": "Na frente, um ventilador maior que um carro puxa o ar pra dentro."},
+    {"texto": "Só que quase todo esse ar nem passa pelo fogo: ele dá a volta e sai por trás. É ele que empurra o avião."},
+    {"texto": "O resto entra no miolo. Dezenas de fileiras de pás espremem esse ar quarenta vezes."},
+    {"texto": "Aí, o combustível é borrifado nesse ar espremido… e vira uma chama que nunca apaga."},
+    {"texto": "Lá dentro passa de mil e quinhentos graus. Mais quente que o ponto em que as pás derretem."},
+    {"texto": "E por que elas não derretem? Cada pá tem furinhos que soltam ar frio, como uma capa invisível."},
+    {"texto": "O fogo sai girando a turbina, que pelo mesmo eixo gira o compressor e o ventilador da frente."},
+    {"texto": "E no pouso? Umas portas se abrem, o ar é jogado pra frente… e o motor vira freio."}
+  ]
+}

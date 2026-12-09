@@ -49,6 +49,8 @@ import { ComoFuncionaTurbo, ComoFuncionaTurboNarrado, TURBO_DUR, TURBO_NARRADO_D
 import { ComoFuncionaABS, ComoFuncionaABSNarrado, ABS_DUR, ABS_NARRADO_DUR } from "./comofunciona/FreioABS";
 import { ComoFuncionaLogo, ComoFuncionaBanner } from "./comofunciona/Marca";
 import { ComoFuncionaCaneta, ComoFuncionaCanetaNarrado, CANETA_DUR, CANETA_NARRADO_DUR } from "./comofunciona/Caneta";
+import { ComoFuncionaPulverizador, PULVERIZADOR_DUR } from "./comofunciona/Pulverizador";
+import { ComoFuncionaTurbinaAviao, TURBINA_DUR } from "./comofunciona/TurbinaAviao";
 import { ComoFuncionaAr, ComoFuncionaArNarrado, AR_DUR, AR_NARRADO_DUR } from "./comofunciona/ArCondicionado";
 import { ImaginaSoDinos3D, DINOS_3D_DUR } from "./imaginaso/Dinos3D";
 import { ImaginaSoProfessora3D, PROFESSORA_DUR } from "./imaginaso/MaeProfessora3D";
@@ -121,6 +123,8 @@ export const Root: React.FC = () => (
       <Composition id="como-funciona-banner" component={ComoFuncionaBanner} durationInFrames={1} fps={30} width={2560} height={1440} />
       <Composition id="como-funciona-07-caneta" component={ComoFuncionaCaneta} durationInFrames={Math.round(CANETA_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="como-funciona-07-caneta-narrado" component={ComoFuncionaCanetaNarrado} durationInFrames={Math.round(CANETA_NARRADO_DUR * 30)} fps={30} width={1080} height={1920} />
+      <Composition id="como-funciona-08-pulverizador" component={ComoFuncionaPulverizador} durationInFrames={Math.round(PULVERIZADOR_DUR * 30)} fps={30} width={1080} height={1920} />
+      <Composition id="como-funciona-09-turbina-aviao" component={ComoFuncionaTurbinaAviao} durationInFrames={Math.round(TURBINA_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="como-funciona-06-ar-condicionado" component={ComoFuncionaAr} durationInFrames={Math.round(AR_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="como-funciona-06-ar-condicionado-narrado" component={ComoFuncionaArNarrado} durationInFrames={Math.round(AR_NARRADO_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="como-funciona-05-abs" component={ComoFuncionaABS} durationInFrames={Math.round(ABS_DUR * 30)} fps={30} width={1080} height={1920} />

@@ -1,0 +1,15 @@
+{
+  "nome": "Como Funciona 08 - controlador do pulverizador",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"texto": "Esse trator borrifa a lavoura na dose exata. Mesmo acelerando. Quem faz essa conta?"},
+    {"texto": "A regra é uma só: tantos litros por hectare. Nem mais, nem menos."},
+    {"texto": "Só que, se o trator acelera, cada bico passa mais rápido… e a planta recebe menos."},
+    {"texto": "Por isso, um GPS mede a velocidade o tempo todo."},
+    {"texto": "No cano, uma turbininha gira com o líquido. Cada volta conta um pouquinho de litro."},
+    {"texto": "Aí entra o cérebro: um computador que refaz essa conta dezenas de vezes por segundo."},
+    {"texto": "Acelerou? Ele abre a válvula e sai mais. Freou? Fecha um pouco."},
+    {"texto": "A doze por hora, saem setenta e dois litros por minuto. A quinze, noventa. E a dose não muda."},
+    {"texto": "E o mais esperto: passou onde já molhou? O GPS desliga aquele pedaço da barra sozinho."}
+  ]
+}

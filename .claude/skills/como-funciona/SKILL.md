@@ -57,6 +57,8 @@ Sem Blender: o usuário aprovou o estilo Remotion + three.js (o Blender foi test
 | 05 | Freio ABS | `FreioABS.tsx` | `como-funciona-05-abs` (+ `-narrado`, 48 s, principal) | freada (pedal → cilindro mestre → fluido → pastilhas) / travou (pista andando, roda parada, marca preta e fumaça, sensor sem sinal) / módulo ABS (válvula solta a pressão) / roda gira (aperta-solta, pedal treme); velocímetros 2D CARRO x RODA; som `abs.wav`, `abs-narrado.wav` |
 | 06 | Ar-condicionado | `ArCondicionado.tsx` | `como-funciona-06-ar-condicionado` (+ `-narrado`, 38 s, principal) | evaporador (gás gelado puxa o calor do quarto, ar quente entra/ar gelado sai) / compressor (espreme, gás a 70°C, brilho vermelho) / condensador (hélice joga o calor pra rua) / válvula (expande e gela, geadinha); gás muda de cor ao longo de 5 trechos de cano; som `ar.wav`, `ar-narrado.wav` |
 | 07 | Caneta esferográfica | `Caneta.tsx` | `como-funciona-07-caneta` (+ `-narrado`, 45 s, principal) | tinta (carga cheia, quase pasta) / bolinha (metal com pintinhas pra ver o giro, presa na ponta de latão) / gira (papel pautado anda, risco azul em onda cresce, gotas de tinta descem até a bolinha) / ar (furinho no corpo, ar desce na carga); tampa ao lado com furo no topo para a virada; som `caneta.wav`, `caneta-narrado.wav` |
+| 08 | Controlador do pulverizador | `Pulverizador.tsx` | `como-funciona-08-pulverizador` (só narrada, 43 s) | velocidade (satélite → antena GPS) / fluxômetro (turbina no cano conta litros) / controlador (ECU recebe os 2 sinais) / válvula (esfera gira e abre) + painel 2D fixo km/h · L/min · L/ha (vermelho quando a dose cai, no mistério) + virada corte de seções (faixa já pulverizada, bicos ficam vermelhos); som `pulverizador-narrado.wav` |
+| 09 | Turbina de avião | `TurbinaAviao.tsx` | `como-funciona-09-turbina-aviao` (só narrada, 47 s) | fan (carro ao lado pra escala; ar azul que dá a volta = ~80% do empurrão) / compressor (8 fileiras, ar 40x) / combustão (bicos borrifando, anel de fogo, termômetro 2D até 1.500°C, pá ampliada com furinhos soltando capa de ar frio) / turbina (mesmo eixo brilha até o fan) + virada reverso (capa traseira desliza, grade rosa, ar sai pra frente); som `turbina-aviao-narrado.wav` (rugido + assobio sintetizados) |
 
 Lições: plano aberto 9:16 precisa de distância ~16 para uma peça de ~8 de altura caber abaixo do título; teclado
 (largo) pede câmera alta olhando de cima. Explosão: `pointLight` ≤ 30 e véu 2D ≤ 0,22 para não estourar.
@@ -107,5 +109,15 @@ Caneta (#07): na narrada o papel anda em tempo de VÍDEO (`andaN`, integral de `
 `off` para `QuadroCaneta`; com o tempo de animação, a escrita ficava em câmera lenta quando falas longas cobrem um trecho
 curto do loop. `arIni` atrasa o ar até "Sem ar, ela trava". Gancho e virada na mesma peça (furo da tampa) fecham o loop.
 
-Próximo número livre: **08**. Ideias: zíper, isqueiro, fechadura, geladeira, descarga do vaso, carburador, embreagem,
+Pulverizador (#08): feito direto em tempo de VÍDEO (sem loop de 12 s nem `MAPA`): `vel(t)`/`vazao(t)` por trechos presos
+às palavras (`em`), `integral()` para chão e turbina, câmera `QUADROS` com `SV[k]`. Cabeçalho extra nas falas de
+recompensa/virada ("✓ DOSE CERTA", "✂ CORTE DE SEÇÕES", fonte 74 se o nome tem mais de 11 letras). Cena grande (trator +
+satélite) pede câmera bem longe (~30) para caber entre o título e o painel; plantas escondidas sob o trator.
+
+Turbina (#09): fogo com `Brilho` forte (emissive > 2) vira branco/bege na tela; para chama laranja use cores
+vermelho-laranja (`#ff3d0a`) com força ≤ 1,5 e `pointLight` ≤ 11. Pá ampliada ("lupa") fora do motor, ao lado da peça
+real, funciona melhor que close dentro do miolo. Nichos em teste (09/12/2026): carro, objetos, agro, aviação; o
+usuário quer ≥ 3 vídeos por nicho antes de comparar (views 48 h, % que continuou assistindo, inscritos).
+
+Próximo número livre: **10**. Ideias: zíper, isqueiro, fechadura, geladeira, descarga do vaso, carburador, embreagem,
 bomba d'água, alto-falante, microfone, controle de videogame.

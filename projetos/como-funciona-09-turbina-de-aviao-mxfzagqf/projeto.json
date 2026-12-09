@@ -1,0 +1,99 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1080x1920",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "9",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Como Funciona 09 - turbina de aviao",
+ "frames": [
+  {
+   "id": "fmxfzagqf-0",
+   "prompt": "",
+   "text": "Esse motor empurra um avião de trezentas toneladas. E, por fora, ele é só um ventilador?",
+   "narration": ""
+  },
+  {
+   "id": "fmxfzagqf-1",
+   "prompt": "",
+   "text": "Na frente, um ventilador maior que um carro puxa o ar pra dentro.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfzagqf-2",
+   "prompt": "",
+   "text": "Só que quase todo esse ar nem passa pelo fogo: ele dá a volta e sai por trás. É ele que empurra o avião.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfzagqf-3",
+   "prompt": "",
+   "text": "O resto entra no miolo. Dezenas de fileiras de pás espremem esse ar quarenta vezes.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfzagqf-4",
+   "prompt": "",
+   "text": "Aí, o combustível é borrifado nesse ar espremido… e vira uma chama que nunca apaga.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfzagqf-5",
+   "prompt": "",
+   "text": "Lá dentro passa de mil e quinhentos graus. Mais quente que o ponto em que as pás derretem.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfzagqf-6",
+   "prompt": "",
+   "text": "E por que elas não derretem? Cada pá tem furinhos que soltam ar frio, como uma capa invisível.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfzagqf-7",
+   "prompt": "",
+   "text": "O fogo sai girando a turbina, que pelo mesmo eixo gira o compressor e o ventilador da frente.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfzagqf-8",
+   "prompt": "",
+   "text": "E no pouso? Umas portas se abrem, o ar é jogado pra frente… e o motor vira freio.",
+   "narration": ""
+  }
+ ],
+ "salvoEm": "2026-12-09T10:21:34.000Z"
+}
