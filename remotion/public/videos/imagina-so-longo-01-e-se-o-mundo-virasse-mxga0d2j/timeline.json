@@ -1,0 +1,3476 @@
+{
+ "fps": 24,
+ "largura": 1920,
+ "altura": 1080,
+ "duracao": 285.56,
+ "projeto": {
+  "id": "imagina-so-longo-01-e-se-o-mundo-virasse-mxga0d2j",
+  "nome": "Imagina So longo 01 - e se o mundo virasse Roblox (7 dias)"
+ },
+ "legenda": {
+  "pos": 80,
+  "estilo": "outline"
+ },
+ "cenas": [
+  {
+   "inicio": 0.0,
+   "dur": 4.42,
+   "fala": 4.24,
+   "janela": 0,
+   "texto": "E se você acordasse… e o mundo inteiro tivesse virado Roblox?",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "E",
+     "t": 0.0
+    },
+    {
+     "w": "se",
+     "t": 0.2
+    },
+    {
+     "w": "você",
+     "t": 0.28
+    },
+    {
+     "w": "acordasse…",
+     "t": 0.56
+    },
+    {
+     "w": "e",
+     "t": 1.8
+    },
+    {
+     "w": "o",
+     "t": 1.92
+    },
+    {
+     "w": "mundo",
+     "t": 2.04
+    },
+    {
+     "w": "inteiro",
+     "t": 2.44
+    },
+    {
+     "w": "tivesse",
+     "t": 2.8
+    },
+    {
+     "w": "virado",
+     "t": 3.2
+    },
+    {
+     "w": "Roblox?",
+     "t": 3.56
+    }
+   ],
+   "audio": "cena_000.wav"
+  },
+  {
+   "inicio": 4.42,
+   "dur": 5.86,
+   "fala": 5.68,
+   "janela": 0,
+   "texto": "Sete dias depois, aparece no céu: servidor será desligado em sessenta segundos.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Sete",
+     "t": 0.0
+    },
+    {
+     "w": "dias",
+     "t": 0.4
+    },
+    {
+     "w": "depois,",
+     "t": 0.72
+    },
+    {
+     "w": "aparece",
+     "t": 1.36
+    },
+    {
+     "w": "no",
+     "t": 1.84
+    },
+    {
+     "w": "céu:",
+     "t": 2.0
+    },
+    {
+     "w": "servidor",
+     "t": 2.72
+    },
+    {
+     "w": "será",
+     "t": 3.28
+    },
+    {
+     "w": "desligado",
+     "t": 3.52
+    },
+    {
+     "w": "em",
+     "t": 4.08
+    },
+    {
+     "w": "sessenta",
+     "t": 4.28
+    },
+    {
+     "w": "segundos.",
+     "t": 4.72
+    }
+   ],
+   "audio": "cena_001.wav"
+  },
+  {
+   "inicio": 10.28,
+   "dur": 3.7,
+   "fala": 3.52,
+   "janela": 0,
+   "texto": "Calma! Eu explico. Juro que eu explico.",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Calma!",
+     "t": 0.0
+    },
+    {
+     "w": "Eu",
+     "t": 0.88
+    },
+    {
+     "w": "explico.",
+     "t": 1.08
+    },
+    {
+     "w": "Juro",
+     "t": 1.92
+    },
+    {
+     "w": "que",
+     "t": 2.32
+    },
+    {
+     "w": "eu",
+     "t": 2.373
+    },
+    {
+     "w": "explico.",
+     "t": 2.48
+    }
+   ],
+   "audio": "cena_002.wav"
+  },
+  {
+   "inicio": 13.98,
+   "dur": 5.46,
+   "fala": 5.28,
+   "janela": 0,
+   "texto": "Tudo começou às duas da manhã. Você sem sono, mexendo no tablet da sua vó.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Tudo",
+     "t": 0.0
+    },
+    {
+     "w": "começou",
+     "t": 0.36
+    },
+    {
+     "w": "às",
+     "t": 0.76
+    },
+    {
+     "w": "duas",
+     "t": 1.04
+    },
+    {
+     "w": "da",
+     "t": 1.28
+    },
+    {
+     "w": "manhã.",
+     "t": 1.44
+    },
+    {
+     "w": "Você",
+     "t": 2.24
+    },
+    {
+     "w": "sem",
+     "t": 2.52
+    },
+    {
+     "w": "sono,",
+     "t": 2.84
+    },
+    {
+     "w": "mexendo",
+     "t": 3.28
+    },
+    {
+     "w": "no",
+     "t": 3.68
+    },
+    {
+     "w": "tablet",
+     "t": 4.04
+    },
+    {
+     "w": "da",
+     "t": 4.28
+    },
+    {
+     "w": "sua",
+     "t": 4.4
+    },
+    {
+     "w": "vó.",
+     "t": 4.64
+    }
+   ],
+   "audio": "cena_003.wav"
+  },
+  {
+   "inicio": 19.44,
+   "dur": 6.58,
+   "fala": 6.4,
+   "janela": 0,
+   "texto": "Apareceu um aviso: transformar o mundo em jogo? E só tinha um botão: sim, por favor.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Apareceu",
+     "t": 0.0
+    },
+    {
+     "w": "um",
+     "t": 0.52
+    },
+    {
+     "w": "aviso:",
+     "t": 0.64
+    },
+    {
+     "w": "transformar",
+     "t": 1.76
+    },
+    {
+     "w": "o",
+     "t": 2.12
+    },
+    {
+     "w": "mundo",
+     "t": 2.24
+    },
+    {
+     "w": "em",
+     "t": 2.48
+    },
+    {
+     "w": "jogo?",
+     "t": 2.64
+    },
+    {
+     "w": "E",
+     "t": 3.4
+    },
+    {
+     "w": "só",
+     "t": 3.48
+    },
+    {
+     "w": "tinha",
+     "t": 3.68
+    },
+    {
+     "w": "um",
+     "t": 4.0
+    },
+    {
+     "w": "botão:",
+     "t": 4.2
+    },
+    {
+     "w": "sim,",
+     "t": 5.04
+    },
+    {
+     "w": "por",
+     "t": 5.48
+    },
+    {
+     "w": "favor.",
+     "t": 5.6
+    }
+   ],
+   "audio": "cena_004.wav"
+  },
+  {
+   "inicio": 26.02,
+   "dur": 2.26,
+   "fala": 2.08,
+   "janela": 0,
+   "texto": "Você apertou. Claro que apertou.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Você",
+     "t": 0.0
+    },
+    {
+     "w": "apertou.",
+     "t": 0.32
+    },
+    {
+     "w": "Claro",
+     "t": 1.12
+    },
+    {
+     "w": "que",
+     "t": 1.4
+    },
+    {
+     "w": "apertou.",
+     "t": 1.52
+    }
+   ],
+   "audio": "cena_005.wav"
+  },
+  {
+   "inicio": 28.28,
+   "dur": 6.02,
+   "fala": 5.84,
+   "janela": 0,
+   "texto": "Dia um. O despertador não toca. Em vez disso: recompensa diária, uma meia.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Dia",
+     "t": 0.0
+    },
+    {
+     "w": "um.",
+     "t": 0.32
+    },
+    {
+     "w": "O",
+     "t": 1.0
+    },
+    {
+     "w": "despertador",
+     "t": 1.12
+    },
+    {
+     "w": "não",
+     "t": 1.68
+    },
+    {
+     "w": "toca.",
+     "t": 1.92
+    },
+    {
+     "w": "Em",
+     "t": 2.6
+    },
+    {
+     "w": "vez",
+     "t": 2.76
+    },
+    {
+     "w": "disso:",
+     "t": 3.0
+    },
+    {
+     "w": "recompensa",
+     "t": 3.68
+    },
+    {
+     "w": "diária,",
+     "t": 4.24
+    },
+    {
+     "w": "uma",
+     "t": 5.0
+    },
+    {
+     "w": "meia.",
+     "t": 5.2
+    }
+   ],
+   "audio": "cena_006.wav"
+  },
+  {
+   "inicio": 34.3,
+   "dur": 7.86,
+   "fala": 7.68,
+   "janela": 0,
+   "texto": "Você olha pras mãos… quadradas. O travesseiro? Plástico. E tem um nome flutuando em cima da sua cabeça.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Você",
+     "t": 0.0
+    },
+    {
+     "w": "olha",
+     "t": 0.32
+    },
+    {
+     "w": "pras",
+     "t": 0.56
+    },
+    {
+     "w": "mãos…",
+     "t": 0.8
+    },
+    {
+     "w": "quadradas.",
+     "t": 1.64
+    },
+    {
+     "w": "O",
+     "t": 2.8
+    },
+    {
+     "w": "travesseiro?",
+     "t": 2.92
+    },
+    {
+     "w": "Plástico.",
+     "t": 3.92
+    },
+    {
+     "w": "E",
+     "t": 5.0
+    },
+    {
+     "w": "tem",
+     "t": 5.12
+    },
+    {
+     "w": "um",
+     "t": 5.36
+    },
+    {
+     "w": "nome",
+     "t": 5.6
+    },
+    {
+     "w": "flutuando",
+     "t": 5.8
+    },
+    {
+     "w": "em",
+     "t": 6.32
+    },
+    {
+     "w": "cima",
+     "t": 6.44
+    },
+    {
+     "w": "da",
+     "t": 6.68
+    },
+    {
+     "w": "sua",
+     "t": 6.76
+    },
+    {
+     "w": "cabeça.",
+     "t": 6.96
+    }
+   ],
+   "audio": "cena_007.wav"
+  },
+  {
+   "inicio": 42.16,
+   "dur": 3.86,
+   "fala": 3.68,
+   "janela": 0,
+   "texto": "Por que tá escrito Davi Noob dois mil e catorze?!",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Por",
+     "t": 0.0
+    },
+    {
+     "w": "que",
+     "t": 0.24
+    },
+    {
+     "w": "tá",
+     "t": 0.4
+    },
+    {
+     "w": "escrito",
+     "t": 0.56
+    },
+    {
+     "w": "Davi",
+     "t": 1.12
+    },
+    {
+     "w": "Noob",
+     "t": 1.68
+    },
+    {
+     "w": "dois",
+     "t": 2.08
+    },
+    {
+     "w": "mil",
+     "t": 2.32
+    },
+    {
+     "w": "e",
+     "t": 2.56
+    },
+    {
+     "w": "catorze?!",
+     "t": 2.613
+    }
+   ],
+   "audio": "cena_008.wav"
+  },
+  {
+   "inicio": 46.02,
+   "dur": 4.82,
+   "fala": 4.64,
+   "janela": 0,
+   "texto": "Você pega a escova de dente e ela vai sozinha pro inventário. Item lendário.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Você",
+     "t": 0.0
+    },
+    {
+     "w": "pega",
+     "t": 0.32
+    },
+    {
+     "w": "a",
+     "t": 0.52
+    },
+    {
+     "w": "escova",
+     "t": 0.6
+    },
+    {
+     "w": "de",
+     "t": 0.88
+    },
+    {
+     "w": "dente",
+     "t": 1.093
+    },
+    {
+     "w": "e",
+     "t": 1.4
+    },
+    {
+     "w": "ela",
+     "t": 1.52
+    },
+    {
+     "w": "vai",
+     "t": 1.68
+    },
+    {
+     "w": "sozinha",
+     "t": 1.96
+    },
+    {
+     "w": "pro",
+     "t": 2.4
+    },
+    {
+     "w": "inventário.",
+     "t": 2.52
+    },
+    {
+     "w": "Item",
+     "t": 3.52
+    },
+    {
+     "w": "lendário.",
+     "t": 3.72
+    }
+   ],
+   "audio": "cena_009.wav"
+  },
+  {
+   "inicio": 50.84,
+   "dur": 6.74,
+   "fala": 6.56,
+   "janela": 0,
+   "texto": "Na escada, você pula todos os degraus de uma vez. Perde metade da vida. Bom dia pra você também.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Na",
+     "t": 0.0
+    },
+    {
+     "w": "escada,",
+     "t": 0.16
+    },
+    {
+     "w": "você",
+     "t": 0.84
+    },
+    {
+     "w": "pula",
+     "t": 1.227
+    },
+    {
+     "w": "todos",
+     "t": 1.6
+    },
+    {
+     "w": "os",
+     "t": 1.84
+    },
+    {
+     "w": "degraus",
+     "t": 2.0
+    },
+    {
+     "w": "de",
+     "t": 2.36
+    },
+    {
+     "w": "uma",
+     "t": 2.48
+    },
+    {
+     "w": "vez.",
+     "t": 2.64
+    },
+    {
+     "w": "Perde",
+     "t": 3.44
+    },
+    {
+     "w": "metade",
+     "t": 3.68
+    },
+    {
+     "w": "da",
+     "t": 4.12
+    },
+    {
+     "w": "vida.",
+     "t": 4.24
+    },
+    {
+     "w": "Bom",
+     "t": 5.0
+    },
+    {
+     "w": "dia",
+     "t": 5.2
+    },
+    {
+     "w": "pra",
+     "t": 5.44
+    },
+    {
+     "w": "você",
+     "t": 5.56
+    },
+    {
+     "w": "também.",
+     "t": 5.84
+    }
+   ],
+   "audio": "cena_010.wav"
+  },
+  {
+   "inicio": 57.58,
+   "dur": 2.02,
+   "fala": 1.84,
+   "janela": 0,
+   "texto": "Café da manhã pronto, filho!",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Café",
+     "t": 0.0
+    },
+    {
+     "w": "da",
+     "t": 0.32
+    },
+    {
+     "w": "manhã",
+     "t": 0.48
+    },
+    {
+     "w": "pronto,",
+     "t": 0.8
+    },
+    {
+     "w": "filho!",
+     "t": 1.28
+    }
+   ],
+   "audio": "cena_011.wav"
+  },
+  {
+   "inicio": 59.6,
+   "dur": 5.06,
+   "fala": 4.88,
+   "janela": 0,
+   "texto": "Só que a fala dela aparece num balãozinho de chat. Com erro de digitação.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Só",
+     "t": 0.0
+    },
+    {
+     "w": "que",
+     "t": 0.2
+    },
+    {
+     "w": "a",
+     "t": 0.28
+    },
+    {
+     "w": "fala",
+     "t": 0.4
+    },
+    {
+     "w": "dela",
+     "t": 0.68
+    },
+    {
+     "w": "aparece",
+     "t": 1.04
+    },
+    {
+     "w": "num",
+     "t": 1.52
+    },
+    {
+     "w": "balãozinho",
+     "t": 1.68
+    },
+    {
+     "w": "de",
+     "t": 2.24
+    },
+    {
+     "w": "chat.",
+     "t": 2.52
+    },
+    {
+     "w": "Com",
+     "t": 3.2
+    },
+    {
+     "w": "erro",
+     "t": 3.36
+    },
+    {
+     "w": "de",
+     "t": 3.64
+    },
+    {
+     "w": "digitação.",
+     "t": 3.76
+    }
+   ],
+   "audio": "cena_012.wav"
+  },
+  {
+   "inicio": 64.66,
+   "dur": 2.42,
+   "fala": 2.24,
+   "janela": 0,
+   "texto": "Vem logo que o pão tá esfriano!",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Vem",
+     "t": 0.0
+    },
+    {
+     "w": "logo",
+     "t": 0.32
+    },
+    {
+     "w": "que",
+     "t": 0.68
+    },
+    {
+     "w": "o",
+     "t": 0.76
+    },
+    {
+     "w": "pão",
+     "t": 0.88
+    },
+    {
+     "w": "tá",
+     "t": 1.08
+    },
+    {
+     "w": "esfriano!",
+     "t": 1.2
+    }
+   ],
+   "audio": "cena_013.wav"
+  },
+  {
+   "inicio": 67.08,
+   "dur": 6.1,
+   "fala": 5.92,
+   "janela": 0,
+   "texto": "O pão tem gosto de plástico. O café tem gosto de plástico. Até a manteiga é um bloco.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "O",
+     "t": 0.0
+    },
+    {
+     "w": "pão",
+     "t": 0.16
+    },
+    {
+     "w": "tem",
+     "t": 0.4
+    },
+    {
+     "w": "gosto",
+     "t": 0.52
+    },
+    {
+     "w": "de",
+     "t": 0.88
+    },
+    {
+     "w": "plástico.",
+     "t": 1.04
+    },
+    {
+     "w": "O",
+     "t": 1.96
+    },
+    {
+     "w": "café",
+     "t": 2.08
+    },
+    {
+     "w": "tem",
+     "t": 2.64
+    },
+    {
+     "w": "gosto",
+     "t": 2.76
+    },
+    {
+     "w": "de",
+     "t": 3.08
+    },
+    {
+     "w": "plástico.",
+     "t": 3.2
+    },
+    {
+     "w": "Até",
+     "t": 4.2
+    },
+    {
+     "w": "a",
+     "t": 4.373
+    },
+    {
+     "w": "manteiga",
+     "t": 4.44
+    },
+    {
+     "w": "é",
+     "t": 4.92
+    },
+    {
+     "w": "um",
+     "t": 5.0
+    },
+    {
+     "w": "bloco.",
+     "t": 5.12
+    }
+   ],
+   "audio": "cena_014.wav"
+  },
+  {
+   "inicio": 73.18,
+   "dur": 4.18,
+   "fala": 4.0,
+   "janela": 0,
+   "texto": "Ninguém mexe no meu carro. Hoje quem dirige sou eu.",
+   "quem": "pai",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Ninguém",
+     "t": 0.0
+    },
+    {
+     "w": "mexe",
+     "t": 0.6
+    },
+    {
+     "w": "no",
+     "t": 0.92
+    },
+    {
+     "w": "meu",
+     "t": 1.0
+    },
+    {
+     "w": "carro.",
+     "t": 1.32
+    },
+    {
+     "w": "Hoje",
+     "t": 2.0
+    },
+    {
+     "w": "quem",
+     "t": 2.28
+    },
+    {
+     "w": "dirige",
+     "t": 2.52
+    },
+    {
+     "w": "sou",
+     "t": 2.96
+    },
+    {
+     "w": "eu.",
+     "t": 3.2
+    }
+   ],
+   "audio": "cena_015.wav"
+  },
+  {
+   "inicio": 77.36,
+   "dur": 5.06,
+   "fala": 4.88,
+   "janela": 0,
+   "texto": "Ele entra, aperta o primeiro botão que vê… e sai voando pelo teto do carro.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Ele",
+     "t": 0.0
+    },
+    {
+     "w": "entra,",
+     "t": 0.32
+    },
+    {
+     "w": "aperta",
+     "t": 0.92
+    },
+    {
+     "w": "o",
+     "t": 1.24
+    },
+    {
+     "w": "primeiro",
+     "t": 1.4
+    },
+    {
+     "w": "botão",
+     "t": 1.72
+    },
+    {
+     "w": "que",
+     "t": 2.0
+    },
+    {
+     "w": "vê…",
+     "t": 2.2
+    },
+    {
+     "w": "e",
+     "t": 2.84
+    },
+    {
+     "w": "sai",
+     "t": 2.96
+    },
+    {
+     "w": "voando",
+     "t": 3.28
+    },
+    {
+     "w": "pelo",
+     "t": 3.733
+    },
+    {
+     "w": "teto",
+     "t": 3.92
+    },
+    {
+     "w": "do",
+     "t": 4.24
+    },
+    {
+     "w": "carro.",
+     "t": 4.44
+    }
+   ],
+   "audio": "cena_016.wav"
+  },
+  {
+   "inicio": 82.42,
+   "dur": 5.78,
+   "fala": 5.6,
+   "janela": 0,
+   "texto": "Dia dois. Você descobre as regras. Regra um: dá pra pular cinco andares.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Dia",
+     "t": 0.0
+    },
+    {
+     "w": "dois.",
+     "t": 0.32
+    },
+    {
+     "w": "Você",
+     "t": 1.08
+    },
+    {
+     "w": "descobre",
+     "t": 1.28
+    },
+    {
+     "w": "as",
+     "t": 1.72
+    },
+    {
+     "w": "regras.",
+     "t": 1.84
+    },
+    {
+     "w": "Regra",
+     "t": 2.8
+    },
+    {
+     "w": "um:",
+     "t": 3.12
+    },
+    {
+     "w": "dá",
+     "t": 3.68
+    },
+    {
+     "w": "pra",
+     "t": 3.84
+    },
+    {
+     "w": "pular",
+     "t": 3.96
+    },
+    {
+     "w": "cinco",
+     "t": 4.4
+    },
+    {
+     "w": "andares.",
+     "t": 4.72
+    }
+   ],
+   "audio": "cena_017.wav"
+  },
+  {
+   "inicio": 88.2,
+   "dur": 5.22,
+   "fala": 5.04,
+   "janela": 0,
+   "texto": "Você pula no telhado, depois na caixa d'água do vizinho, depois na antena da padaria.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Você",
+     "t": 0.0
+    },
+    {
+     "w": "pula",
+     "t": 0.32
+    },
+    {
+     "w": "no",
+     "t": 0.56
+    },
+    {
+     "w": "telhado,",
+     "t": 0.72
+    },
+    {
+     "w": "depois",
+     "t": 1.36
+    },
+    {
+     "w": "na",
+     "t": 1.76
+    },
+    {
+     "w": "caixa",
+     "t": 1.88
+    },
+    {
+     "w": "d'água",
+     "t": 2.16
+    },
+    {
+     "w": "do",
+     "t": 2.4
+    },
+    {
+     "w": "vizinho,",
+     "t": 2.6
+    },
+    {
+     "w": "depois",
+     "t": 3.32
+    },
+    {
+     "w": "na",
+     "t": 3.72
+    },
+    {
+     "w": "antena",
+     "t": 3.88
+    },
+    {
+     "w": "da",
+     "t": 4.2
+    },
+    {
+     "w": "padaria.",
+     "t": 4.32
+    }
+   ],
+   "audio": "cena_018.wav"
+  },
+  {
+   "inicio": 93.42,
+   "dur": 5.62,
+   "fala": 5.44,
+   "janela": 0,
+   "texto": "Regra dois: tudo que é vermelho e brilha é lava. Inclusive o chinelo da sua mãe.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Regra",
+     "t": 0.0
+    },
+    {
+     "w": "dois:",
+     "t": 0.4
+    },
+    {
+     "w": "tudo",
+     "t": 1.16
+    },
+    {
+     "w": "que",
+     "t": 1.4
+    },
+    {
+     "w": "é",
+     "t": 1.48
+    },
+    {
+     "w": "vermelho",
+     "t": 1.64
+    },
+    {
+     "w": "e",
+     "t": 2.08
+    },
+    {
+     "w": "brilha",
+     "t": 2.2
+    },
+    {
+     "w": "é",
+     "t": 2.72
+    },
+    {
+     "w": "lava.",
+     "t": 3.04
+    },
+    {
+     "w": "Inclusive",
+     "t": 3.6
+    },
+    {
+     "w": "o",
+     "t": 4.12
+    },
+    {
+     "w": "chinelo",
+     "t": 4.28
+    },
+    {
+     "w": "da",
+     "t": 4.6
+    },
+    {
+     "w": "sua",
+     "t": 4.72
+    },
+    {
+     "w": "mãe.",
+     "t": 4.92
+    }
+   ],
+   "audio": "cena_019.wav"
+  },
+  {
+   "inicio": 99.04,
+   "dur": 2.98,
+   "fala": 2.8,
+   "janela": 0,
+   "texto": "Quem pisou no meu chinelo e explodiu?!",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Quem",
+     "t": 0.0
+    },
+    {
+     "w": "pisou",
+     "t": 0.24
+    },
+    {
+     "w": "no",
+     "t": 0.64
+    },
+    {
+     "w": "meu",
+     "t": 0.76
+    },
+    {
+     "w": "chinelo",
+     "t": 1.04
+    },
+    {
+     "w": "e",
+     "t": 1.44
+    },
+    {
+     "w": "explodiu?!",
+     "t": 1.6
+    }
+   ],
+   "audio": "cena_020.wav"
+  },
+  {
+   "inicio": 102.02,
+   "dur": 6.74,
+   "fala": 6.56,
+   "janela": 0,
+   "texto": "Regra três: se você morre, volta na cama, com um escudo brilhante. Você se sente imortal.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Regra",
+     "t": 0.0
+    },
+    {
+     "w": "três:",
+     "t": 0.4
+    },
+    {
+     "w": "se",
+     "t": 1.2
+    },
+    {
+     "w": "você",
+     "t": 1.32
+    },
+    {
+     "w": "morre,",
+     "t": 1.72
+    },
+    {
+     "w": "volta",
+     "t": 2.24
+    },
+    {
+     "w": "na",
+     "t": 2.56
+    },
+    {
+     "w": "cama,",
+     "t": 2.747
+    },
+    {
+     "w": "com",
+     "t": 3.2
+    },
+    {
+     "w": "um",
+     "t": 3.32
+    },
+    {
+     "w": "escudo",
+     "t": 3.48
+    },
+    {
+     "w": "brilhante.",
+     "t": 3.8
+    },
+    {
+     "w": "Você",
+     "t": 4.76
+    },
+    {
+     "w": "se",
+     "t": 4.96
+    },
+    {
+     "w": "sente",
+     "t": 5.12
+    },
+    {
+     "w": "imortal.",
+     "t": 5.56
+    }
+   ],
+   "audio": "cena_021.wav"
+  },
+  {
+   "inicio": 108.76,
+   "dur": 3.7,
+   "fala": 3.52,
+   "janela": 0,
+   "texto": "Regra quatro: tudo que a sua mãe fala vira missão.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Regra",
+     "t": 0.0
+    },
+    {
+     "w": "quatro:",
+     "t": 0.4
+    },
+    {
+     "w": "tudo",
+     "t": 1.24
+    },
+    {
+     "w": "que",
+     "t": 1.48
+    },
+    {
+     "w": "a",
+     "t": 1.56
+    },
+    {
+     "w": "sua",
+     "t": 1.64
+    },
+    {
+     "w": "mãe",
+     "t": 1.84
+    },
+    {
+     "w": "fala",
+     "t": 2.08
+    },
+    {
+     "w": "vira",
+     "t": 2.48
+    },
+    {
+     "w": "missão.",
+     "t": 2.88
+    }
+   ],
+   "audio": "cena_022.wav"
+  },
+  {
+   "inicio": 112.46,
+   "dur": 4.66,
+   "fala": 4.48,
+   "janela": 0,
+   "texto": "Missão: arrumar o quarto. Recompensa: nenhuma.",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Missão:",
+     "t": 0.0
+    },
+    {
+     "w": "arrumar",
+     "t": 1.0
+    },
+    {
+     "w": "o",
+     "t": 1.44
+    },
+    {
+     "w": "quarto.",
+     "t": 1.52
+    },
+    {
+     "w": "Recompensa:",
+     "t": 2.48
+    },
+    {
+     "w": "nenhuma.",
+     "t": 3.72
+    }
+   ],
+   "audio": "cena_023.wav"
+  },
+  {
+   "inicio": 117.12,
+   "dur": 6.42,
+   "fala": 6.24,
+   "janela": 0,
+   "texto": "Dia três: escola. A professora virou personagem do jogo. Ela só sabe falar uma frase.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Dia",
+     "t": 0.0
+    },
+    {
+     "w": "três:",
+     "t": 0.32
+    },
+    {
+     "w": "escola.",
+     "t": 1.08
+    },
+    {
+     "w": "A",
+     "t": 1.96
+    },
+    {
+     "w": "professora",
+     "t": 2.12
+    },
+    {
+     "w": "virou",
+     "t": 2.64
+    },
+    {
+     "w": "personagem",
+     "t": 3.0
+    },
+    {
+     "w": "do",
+     "t": 3.52
+    },
+    {
+     "w": "jogo.",
+     "t": 3.68
+    },
+    {
+     "w": "Ela",
+     "t": 4.36
+    },
+    {
+     "w": "só",
+     "t": 4.52
+    },
+    {
+     "w": "sabe",
+     "t": 4.68
+    },
+    {
+     "w": "falar",
+     "t": 4.96
+    },
+    {
+     "w": "uma",
+     "t": 5.28
+    },
+    {
+     "w": "frase.",
+     "t": 5.52
+    }
+   ],
+   "audio": "cena_024.wav"
+  },
+  {
+   "inicio": 123.54,
+   "dur": 4.9,
+   "fala": 4.72,
+   "janela": 0,
+   "texto": "Abram a apostila. Abram a apostila. Abram a apostila.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Abram",
+     "t": 0.0
+    },
+    {
+     "w": "a",
+     "t": 0.36
+    },
+    {
+     "w": "apostila.",
+     "t": 0.48
+    },
+    {
+     "w": "Abram",
+     "t": 1.64
+    },
+    {
+     "w": "a",
+     "t": 1.92
+    },
+    {
+     "w": "apostila.",
+     "t": 2.027
+    },
+    {
+     "w": "Abram",
+     "t": 3.12
+    },
+    {
+     "w": "a",
+     "t": 3.52
+    },
+    {
+     "w": "apostila.",
+     "t": 3.627
+    }
+   ],
+   "audio": "cena_025.wav"
+  },
+  {
+   "inicio": 128.44,
+   "dur": 6.82,
+   "fala": 6.64,
+   "janela": 0,
+   "texto": "A prova de matemática virou um percurso. Resposta certa, você avança. Errada, cai no buraco.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "A",
+     "t": 0.0
+    },
+    {
+     "w": "prova",
+     "t": 0.16
+    },
+    {
+     "w": "de",
+     "t": 0.44
+    },
+    {
+     "w": "matemática",
+     "t": 0.56
+    },
+    {
+     "w": "virou",
+     "t": 1.2
+    },
+    {
+     "w": "um",
+     "t": 1.4
+    },
+    {
+     "w": "percurso.",
+     "t": 1.56
+    },
+    {
+     "w": "Resposta",
+     "t": 2.48
+    },
+    {
+     "w": "certa,",
+     "t": 2.96
+    },
+    {
+     "w": "você",
+     "t": 3.6
+    },
+    {
+     "w": "avança.",
+     "t": 4.0
+    },
+    {
+     "w": "Errada,",
+     "t": 4.72
+    },
+    {
+     "w": "cai",
+     "t": 5.52
+    },
+    {
+     "w": "no",
+     "t": 5.68
+    },
+    {
+     "w": "buraco.",
+     "t": 5.88
+    }
+   ],
+   "audio": "cena_026.wav"
+  },
+  {
+   "inicio": 135.26,
+   "dur": 5.38,
+   "fala": 5.2,
+   "janela": 0,
+   "texto": "Seis vezes nove? Você responde cinquenta e dois. E volta pro portão da escola.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Seis",
+     "t": 0.0
+    },
+    {
+     "w": "vezes",
+     "t": 0.32
+    },
+    {
+     "w": "nove?",
+     "t": 0.64
+    },
+    {
+     "w": "Você",
+     "t": 1.48
+    },
+    {
+     "w": "responde",
+     "t": 1.68
+    },
+    {
+     "w": "cinquenta",
+     "t": 2.16
+    },
+    {
+     "w": "e",
+     "t": 2.6
+    },
+    {
+     "w": "dois.",
+     "t": 2.72
+    },
+    {
+     "w": "E",
+     "t": 3.4
+    },
+    {
+     "w": "volta",
+     "t": 3.6
+    },
+    {
+     "w": "pro",
+     "t": 3.92
+    },
+    {
+     "w": "portão",
+     "t": 4.12
+    },
+    {
+     "w": "da",
+     "t": 4.36
+    },
+    {
+     "w": "escola.",
+     "t": 4.48
+    }
+   ],
+   "audio": "cena_027.wav"
+  },
+  {
+   "inicio": 140.64,
+   "dur": 6.34,
+   "fala": 6.16,
+   "janela": 0,
+   "texto": "No recreio, o valentão tenta te empurrar. Mas a escola ligou o modo sem dano. Ele cansa primeiro.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "No",
+     "t": 0.0
+    },
+    {
+     "w": "recreio,",
+     "t": 0.16
+    },
+    {
+     "w": "o",
+     "t": 0.773
+    },
+    {
+     "w": "valentão",
+     "t": 0.88
+    },
+    {
+     "w": "tenta",
+     "t": 1.44
+    },
+    {
+     "w": "te",
+     "t": 1.72
+    },
+    {
+     "w": "empurrar.",
+     "t": 1.84
+    },
+    {
+     "w": "Mas",
+     "t": 2.72
+    },
+    {
+     "w": "a",
+     "t": 2.88
+    },
+    {
+     "w": "escola",
+     "t": 2.96
+    },
+    {
+     "w": "ligou",
+     "t": 3.28
+    },
+    {
+     "w": "o",
+     "t": 3.56
+    },
+    {
+     "w": "modo",
+     "t": 3.76
+    },
+    {
+     "w": "sem",
+     "t": 4.04
+    },
+    {
+     "w": "dano.",
+     "t": 4.2
+    },
+    {
+     "w": "Ele",
+     "t": 4.8
+    },
+    {
+     "w": "cansa",
+     "t": 5.08
+    },
+    {
+     "w": "primeiro.",
+     "t": 5.48
+    }
+   ],
+   "audio": "cena_028.wav"
+  },
+  {
+   "inicio": 146.98,
+   "dur": 6.02,
+   "fala": 5.84,
+   "janela": 0,
+   "texto": "Dia quatro: o dinheiro sumiu. Agora tudo é Robux. No seu cofrinho? Sete.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Dia",
+     "t": 0.0
+    },
+    {
+     "w": "quatro:",
+     "t": 0.32
+    },
+    {
+     "w": "o",
+     "t": 1.0
+    },
+    {
+     "w": "dinheiro",
+     "t": 1.12
+    },
+    {
+     "w": "sumiu.",
+     "t": 1.44
+    },
+    {
+     "w": "Agora",
+     "t": 2.28
+    },
+    {
+     "w": "tudo",
+     "t": 2.72
+    },
+    {
+     "w": "é",
+     "t": 2.96
+    },
+    {
+     "w": "Robux.",
+     "t": 3.12
+    },
+    {
+     "w": "No",
+     "t": 3.88
+    },
+    {
+     "w": "seu",
+     "t": 3.96
+    },
+    {
+     "w": "cofrinho?",
+     "t": 4.16
+    },
+    {
+     "w": "Sete.",
+     "t": 5.12
+    }
+   ],
+   "audio": "cena_029.wav"
+  },
+  {
+   "inicio": 153.0,
+   "dur": 5.54,
+   "fala": 5.36,
+   "janela": 0,
+   "texto": "Pastel na feira: cinquenta Robux. Pastel com borda recheada: duzentos.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Pastel",
+     "t": 0.0
+    },
+    {
+     "w": "na",
+     "t": 0.44
+    },
+    {
+     "w": "feira:",
+     "t": 0.64
+    },
+    {
+     "w": "cinquenta",
+     "t": 1.4
+    },
+    {
+     "w": "Robux.",
+     "t": 1.84
+    },
+    {
+     "w": "Pastel",
+     "t": 2.84
+    },
+    {
+     "w": "com",
+     "t": 3.2
+    },
+    {
+     "w": "borda",
+     "t": 3.32
+    },
+    {
+     "w": "recheada:",
+     "t": 3.6
+    },
+    {
+     "w": "duzentos.",
+     "t": 4.44
+    }
+   ],
+   "audio": "cena_030.wav"
+  },
+  {
+   "inicio": 158.54,
+   "dur": 4.74,
+   "fala": 4.56,
+   "janela": 0,
+   "texto": "Eu tenho zero?! Trabalhei a vida inteira pra ter zero?!",
+   "quem": "pai",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Eu",
+     "t": 0.0
+    },
+    {
+     "w": "tenho",
+     "t": 0.24
+    },
+    {
+     "w": "zero?!",
+     "t": 0.72
+    },
+    {
+     "w": "Trabalhei",
+     "t": 1.64
+    },
+    {
+     "w": "a",
+     "t": 2.04
+    },
+    {
+     "w": "vida",
+     "t": 2.24
+    },
+    {
+     "w": "inteira",
+     "t": 2.48
+    },
+    {
+     "w": "pra",
+     "t": 3.12
+    },
+    {
+     "w": "ter",
+     "t": 3.28
+    },
+    {
+     "w": "zero?!",
+     "t": 3.6
+    }
+   ],
+   "audio": "cena_031.wav"
+  },
+  {
+   "inicio": 163.28,
+   "dur": 4.82,
+   "fala": 4.64,
+   "janela": 0,
+   "texto": "Mas a sua vó… a sua vó tem trinta mil. Ninguém sabe de onde.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Mas",
+     "t": 0.0
+    },
+    {
+     "w": "a",
+     "t": 0.24
+    },
+    {
+     "w": "sua",
+     "t": 0.32
+    },
+    {
+     "w": "vó…",
+     "t": 0.64
+    },
+    {
+     "w": "a",
+     "t": 1.48
+    },
+    {
+     "w": "sua",
+     "t": 1.6
+    },
+    {
+     "w": "vó",
+     "t": 1.84
+    },
+    {
+     "w": "tem",
+     "t": 2.0
+    },
+    {
+     "w": "trinta",
+     "t": 2.28
+    },
+    {
+     "w": "mil.",
+     "t": 2.72
+    },
+    {
+     "w": "Ninguém",
+     "t": 3.36
+    },
+    {
+     "w": "sabe",
+     "t": 3.68
+    },
+    {
+     "w": "de",
+     "t": 3.96
+    },
+    {
+     "w": "onde.",
+     "t": 4.08
+    }
+   ],
+   "audio": "cena_032.wav"
+  },
+  {
+   "inicio": 168.1,
+   "dur": 4.74,
+   "fala": 4.56,
+   "janela": 0,
+   "texto": "Eu economizo, meu filho. Desde mil novecentos e oitenta.",
+   "quem": "avo",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Eu",
+     "t": 0.0
+    },
+    {
+     "w": "economizo,",
+     "t": 0.2
+    },
+    {
+     "w": "meu",
+     "t": 1.067
+    },
+    {
+     "w": "filho.",
+     "t": 1.28
+    },
+    {
+     "w": "Desde",
+     "t": 2.12
+    },
+    {
+     "w": "mil",
+     "t": 2.48
+    },
+    {
+     "w": "novecentos",
+     "t": 2.72
+    },
+    {
+     "w": "e",
+     "t": 3.44
+    },
+    {
+     "w": "oitenta.",
+     "t": 3.52
+    }
+   ],
+   "audio": "cena_033.wav"
+  },
+  {
+   "inicio": 172.84,
+   "dur": 6.74,
+   "fala": 6.56,
+   "janela": 0,
+   "texto": "Aí a sua mãe descobre a loja de roupas do jogo. Compra um cabelo. Depois outro. Depois asas.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Aí",
+     "t": 0.0
+    },
+    {
+     "w": "a",
+     "t": 0.28
+    },
+    {
+     "w": "sua",
+     "t": 0.36
+    },
+    {
+     "w": "mãe",
+     "t": 0.6
+    },
+    {
+     "w": "descobre",
+     "t": 0.92
+    },
+    {
+     "w": "a",
+     "t": 1.24
+    },
+    {
+     "w": "loja",
+     "t": 1.36
+    },
+    {
+     "w": "de",
+     "t": 1.6
+    },
+    {
+     "w": "roupas",
+     "t": 1.76
+    },
+    {
+     "w": "do",
+     "t": 2.12
+    },
+    {
+     "w": "jogo.",
+     "t": 2.24
+    },
+    {
+     "w": "Compra",
+     "t": 3.08
+    },
+    {
+     "w": "um",
+     "t": 3.24
+    },
+    {
+     "w": "cabelo.",
+     "t": 3.32
+    },
+    {
+     "w": "Depois",
+     "t": 4.28
+    },
+    {
+     "w": "outro.",
+     "t": 4.72
+    },
+    {
+     "w": "Depois",
+     "t": 5.36
+    },
+    {
+     "w": "asas.",
+     "t": 5.68
+    }
+   ],
+   "audio": "cena_034.wav"
+  },
+  {
+   "inicio": 179.58,
+   "dur": 3.94,
+   "fala": 3.76,
+   "janela": 0,
+   "texto": "Ninguém comenta das asas. Tava na promoção.",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Ninguém",
+     "t": 0.0
+    },
+    {
+     "w": "comenta",
+     "t": 0.68
+    },
+    {
+     "w": "das",
+     "t": 1.16
+    },
+    {
+     "w": "asas.",
+     "t": 1.36
+    },
+    {
+     "w": "Tava",
+     "t": 2.28
+    },
+    {
+     "w": "na",
+     "t": 2.56
+    },
+    {
+     "w": "promoção.",
+     "t": 2.8
+    }
+   ],
+   "audio": "cena_035.wav"
+  },
+  {
+   "inicio": 183.52,
+   "dur": 6.42,
+   "fala": 6.24,
+   "janela": 0,
+   "texto": "Dia cinco: o mundo começa a travar. O passarinho para no ar. O vizinho anda de ré.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Dia",
+     "t": 0.0
+    },
+    {
+     "w": "cinco:",
+     "t": 0.32
+    },
+    {
+     "w": "o",
+     "t": 1.08
+    },
+    {
+     "w": "mundo",
+     "t": 1.2
+    },
+    {
+     "w": "começa",
+     "t": 1.52
+    },
+    {
+     "w": "a",
+     "t": 1.88
+    },
+    {
+     "w": "travar.",
+     "t": 1.96
+    },
+    {
+     "w": "O",
+     "t": 2.84
+    },
+    {
+     "w": "passarinho",
+     "t": 2.96
+    },
+    {
+     "w": "para",
+     "t": 3.6
+    },
+    {
+     "w": "no",
+     "t": 3.92
+    },
+    {
+     "w": "ar.",
+     "t": 4.12
+    },
+    {
+     "w": "O",
+     "t": 4.68
+    },
+    {
+     "w": "vizinho",
+     "t": 4.8
+    },
+    {
+     "w": "anda",
+     "t": 5.32
+    },
+    {
+     "w": "de",
+     "t": 5.48
+    },
+    {
+     "w": "ré.",
+     "t": 5.6
+    }
+   ],
+   "audio": "cena_036.wav"
+  },
+  {
+   "inicio": 189.94,
+   "dur": 3.54,
+   "fala": 3.36,
+   "janela": 0,
+   "texto": "Você chama o seu tio, que jura que entende de internet.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Você",
+     "t": 0.0
+    },
+    {
+     "w": "chama",
+     "t": 0.32
+    },
+    {
+     "w": "o",
+     "t": 0.52
+    },
+    {
+     "w": "seu",
+     "t": 0.64
+    },
+    {
+     "w": "tio,",
+     "t": 0.88
+    },
+    {
+     "w": "que",
+     "t": 1.36
+    },
+    {
+     "w": "jura",
+     "t": 1.6
+    },
+    {
+     "w": "que",
+     "t": 1.92
+    },
+    {
+     "w": "entende",
+     "t": 2.08
+    },
+    {
+     "w": "de",
+     "t": 2.44
+    },
+    {
+     "w": "internet.",
+     "t": 2.8
+    }
+   ],
+   "audio": "cena_037.wav"
+  },
+  {
+   "inicio": 193.48,
+   "dur": 3.62,
+   "fala": 3.44,
+   "janela": 0,
+   "texto": "Tranquilo. É só desligar o roteador e ligar de novo.",
+   "quem": "tio",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Tranquilo.",
+     "t": 0.0
+    },
+    {
+     "w": "É",
+     "t": 0.8
+    },
+    {
+     "w": "só",
+     "t": 0.92
+    },
+    {
+     "w": "desligar",
+     "t": 1.16
+    },
+    {
+     "w": "o",
+     "t": 1.56
+    },
+    {
+     "w": "roteador",
+     "t": 1.72
+    },
+    {
+     "w": "e",
+     "t": 2.28
+    },
+    {
+     "w": "ligar",
+     "t": 2.44
+    },
+    {
+     "w": "de",
+     "t": 2.68
+    },
+    {
+     "w": "novo.",
+     "t": 2.8
+    }
+   ],
+   "audio": "cena_038.wav"
+  },
+  {
+   "inicio": 197.1,
+   "dur": 3.7,
+   "fala": 3.52,
+   "janela": 0,
+   "texto": "Ele desliga o roteador. E o sol apaga junto.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Ele",
+     "t": 0.0
+    },
+    {
+     "w": "desliga",
+     "t": 0.28
+    },
+    {
+     "w": "o",
+     "t": 0.6
+    },
+    {
+     "w": "roteador.",
+     "t": 0.76
+    },
+    {
+     "w": "E",
+     "t": 1.64
+    },
+    {
+     "w": "o",
+     "t": 1.72
+    },
+    {
+     "w": "sol",
+     "t": 1.92
+    },
+    {
+     "w": "apaga",
+     "t": 2.16
+    },
+    {
+     "w": "junto.",
+     "t": 2.56
+    }
+   ],
+   "audio": "cena_039.wav"
+  },
+  {
+   "inicio": 200.8,
+   "dur": 6.42,
+   "fala": 6.24,
+   "janela": 0,
+   "texto": "Dia seis: um cursor gigante aparece no céu. Ele pega a padaria… e arrasta pra praia.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Dia",
+     "t": 0.0
+    },
+    {
+     "w": "seis:",
+     "t": 0.32
+    },
+    {
+     "w": "um",
+     "t": 1.08
+    },
+    {
+     "w": "cursor",
+     "t": 1.2
+    },
+    {
+     "w": "gigante",
+     "t": 1.64
+    },
+    {
+     "w": "aparece",
+     "t": 2.16
+    },
+    {
+     "w": "no",
+     "t": 2.56
+    },
+    {
+     "w": "céu.",
+     "t": 2.72
+    },
+    {
+     "w": "Ele",
+     "t": 3.48
+    },
+    {
+     "w": "pega",
+     "t": 3.64
+    },
+    {
+     "w": "a",
+     "t": 3.8
+    },
+    {
+     "w": "padaria…",
+     "t": 3.92
+    },
+    {
+     "w": "e",
+     "t": 4.76
+    },
+    {
+     "w": "arrasta",
+     "t": 4.88
+    },
+    {
+     "w": "pra",
+     "t": 5.32
+    },
+    {
+     "w": "praia.",
+     "t": 5.52
+    }
+   ],
+   "audio": "cena_040.wav"
+  },
+  {
+   "inicio": 207.22,
+   "dur": 5.7,
+   "fala": 5.52,
+   "janela": 0,
+   "texto": "Aí você entende: alguém tá jogando com o mundo. E esse alguém tá do lado de fora.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Aí",
+     "t": 0.0
+    },
+    {
+     "w": "você",
+     "t": 0.24
+    },
+    {
+     "w": "entende:",
+     "t": 0.6
+    },
+    {
+     "w": "alguém",
+     "t": 1.44
+    },
+    {
+     "w": "tá",
+     "t": 1.76
+    },
+    {
+     "w": "jogando",
+     "t": 1.88
+    },
+    {
+     "w": "com",
+     "t": 2.4
+    },
+    {
+     "w": "o",
+     "t": 2.52
+    },
+    {
+     "w": "mundo.",
+     "t": 2.6
+    },
+    {
+     "w": "E",
+     "t": 3.28
+    },
+    {
+     "w": "esse",
+     "t": 3.36
+    },
+    {
+     "w": "alguém",
+     "t": 3.6
+    },
+    {
+     "w": "tá",
+     "t": 4.16
+    },
+    {
+     "w": "do",
+     "t": 4.28
+    },
+    {
+     "w": "lado",
+     "t": 4.36
+    },
+    {
+     "w": "de",
+     "t": 4.64
+    },
+    {
+     "w": "fora.",
+     "t": 4.8
+    }
+   ],
+   "audio": "cena_041.wav"
+  },
+  {
+   "inicio": 212.92,
+   "dur": 6.1,
+   "fala": 5.92,
+   "janela": 0,
+   "texto": "O cursor para em cima da sua casa. Pinta o telhado de rosa. Coloca um escorregador na sala.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "O",
+     "t": 0.0
+    },
+    {
+     "w": "cursor",
+     "t": 0.32
+    },
+    {
+     "w": "para",
+     "t": 0.64
+    },
+    {
+     "w": "em",
+     "t": 0.88
+    },
+    {
+     "w": "cima",
+     "t": 1.0
+    },
+    {
+     "w": "da",
+     "t": 1.24
+    },
+    {
+     "w": "sua",
+     "t": 1.36
+    },
+    {
+     "w": "casa.",
+     "t": 1.6
+    },
+    {
+     "w": "Pinta",
+     "t": 2.36
+    },
+    {
+     "w": "o",
+     "t": 2.6
+    },
+    {
+     "w": "telhado",
+     "t": 2.72
+    },
+    {
+     "w": "de",
+     "t": 3.04
+    },
+    {
+     "w": "rosa.",
+     "t": 3.2
+    },
+    {
+     "w": "Coloca",
+     "t": 4.08
+    },
+    {
+     "w": "um",
+     "t": 4.36
+    },
+    {
+     "w": "escorregador",
+     "t": 4.48
+    },
+    {
+     "w": "na",
+     "t": 5.12
+    },
+    {
+     "w": "sala.",
+     "t": 5.28
+    }
+   ],
+   "audio": "cena_042.wav"
+  },
+  {
+   "inicio": 219.02,
+   "dur": 3.38,
+   "fala": 3.2,
+   "janela": 0,
+   "texto": "Gostei do escorregador. Esse fica.",
+   "quem": "pai",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Gostei",
+     "t": 0.0
+    },
+    {
+     "w": "do",
+     "t": 0.52
+    },
+    {
+     "w": "escorregador.",
+     "t": 0.64
+    },
+    {
+     "w": "Esse",
+     "t": 1.8
+    },
+    {
+     "w": "fica.",
+     "t": 2.16
+    }
+   ],
+   "audio": "cena_043.wav"
+  },
+  {
+   "inicio": 222.4,
+   "dur": 6.74,
+   "fala": 6.56,
+   "janela": 0,
+   "texto": "Dia sete: o céu fica vermelho. Servidor será desligado para atualização. Sessenta segundos.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Dia",
+     "t": 0.0
+    },
+    {
+     "w": "sete:",
+     "t": 0.32
+    },
+    {
+     "w": "o",
+     "t": 1.08
+    },
+    {
+     "w": "céu",
+     "t": 1.2
+    },
+    {
+     "w": "fica",
+     "t": 1.52
+    },
+    {
+     "w": "vermelho.",
+     "t": 1.76
+    },
+    {
+     "w": "Servidor",
+     "t": 2.76
+    },
+    {
+     "w": "será",
+     "t": 3.2
+    },
+    {
+     "w": "desligado",
+     "t": 3.44
+    },
+    {
+     "w": "para",
+     "t": 4.08
+    },
+    {
+     "w": "atualização.",
+     "t": 4.24
+    },
+    {
+     "w": "Sessenta",
+     "t": 5.32
+    },
+    {
+     "w": "segundos.",
+     "t": 5.76
+    }
+   ],
+   "audio": "cena_044.wav"
+  },
+  {
+   "inicio": 229.14,
+   "dur": 4.66,
+   "fala": 4.48,
+   "janela": 0,
+   "texto": "E quando um servidor desliga, todo mundo que tá dentro… some.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "E",
+     "t": 0.0
+    },
+    {
+     "w": "quando",
+     "t": 0.16
+    },
+    {
+     "w": "um",
+     "t": 0.36
+    },
+    {
+     "w": "servidor",
+     "t": 0.48
+    },
+    {
+     "w": "desliga,",
+     "t": 1.0
+    },
+    {
+     "w": "todo",
+     "t": 1.8
+    },
+    {
+     "w": "mundo",
+     "t": 2.0
+    },
+    {
+     "w": "que",
+     "t": 2.28
+    },
+    {
+     "w": "tá",
+     "t": 2.4
+    },
+    {
+     "w": "dentro…",
+     "t": 2.72
+    },
+    {
+     "w": "some.",
+     "t": 3.72
+    }
+   ],
+   "audio": "cena_045.wav"
+  },
+  {
+   "inicio": 233.8,
+   "dur": 4.5,
+   "fala": 4.32,
+   "janela": 0,
+   "texto": "Vó! O tablet! Foi no seu tablet que começou tudo!",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Vó!",
+     "t": 0.0
+    },
+    {
+     "w": "O",
+     "t": 0.72
+    },
+    {
+     "w": "tablet!",
+     "t": 0.88
+    },
+    {
+     "w": "Foi",
+     "t": 1.84
+    },
+    {
+     "w": "no",
+     "t": 2.0
+    },
+    {
+     "w": "seu",
+     "t": 2.16
+    },
+    {
+     "w": "tablet",
+     "t": 2.64
+    },
+    {
+     "w": "que",
+     "t": 2.96
+    },
+    {
+     "w": "começou",
+     "t": 3.2
+    },
+    {
+     "w": "tudo!",
+     "t": 3.68
+    }
+   ],
+   "audio": "cena_046.wav"
+  },
+  {
+   "inicio": 238.3,
+   "dur": 5.38,
+   "fala": 5.2,
+   "janela": 0,
+   "texto": "Ah, aquele joguinho? Tô jogando faz uma semana. Tá ótimo.",
+   "quem": "avo",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Ah,",
+     "t": 0.0
+    },
+    {
+     "w": "aquele",
+     "t": 0.48
+    },
+    {
+     "w": "joguinho?",
+     "t": 0.88
+    },
+    {
+     "w": "Tô",
+     "t": 1.96
+    },
+    {
+     "w": "jogando",
+     "t": 2.08
+    },
+    {
+     "w": "faz",
+     "t": 2.56
+    },
+    {
+     "w": "uma",
+     "t": 2.92
+    },
+    {
+     "w": "semana.",
+     "t": 3.16
+    },
+    {
+     "w": "Tá",
+     "t": 4.0
+    },
+    {
+     "w": "ótimo.",
+     "t": 4.32
+    }
+   ],
+   "audio": "cena_047.wav"
+  },
+  {
+   "inicio": 243.68,
+   "dur": 4.9,
+   "fala": 4.72,
+   "janela": 0,
+   "texto": "Pois é. O cursor no céu… era a sua vó. Jogando no sofá.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Pois",
+     "t": 0.0
+    },
+    {
+     "w": "é.",
+     "t": 0.32
+    },
+    {
+     "w": "O",
+     "t": 0.84
+    },
+    {
+     "w": "cursor",
+     "t": 1.08
+    },
+    {
+     "w": "no",
+     "t": 1.36
+    },
+    {
+     "w": "céu…",
+     "t": 1.52
+    },
+    {
+     "w": "era",
+     "t": 2.16
+    },
+    {
+     "w": "a",
+     "t": 2.347
+    },
+    {
+     "w": "sua",
+     "t": 2.4
+    },
+    {
+     "w": "vó.",
+     "t": 2.68
+    },
+    {
+     "w": "Jogando",
+     "t": 3.32
+    },
+    {
+     "w": "no",
+     "t": 3.72
+    },
+    {
+     "w": "sofá.",
+     "t": 3.84
+    }
+   ],
+   "audio": "cena_048.wav"
+  },
+  {
+   "inicio": 248.58,
+   "dur": 4.02,
+   "fala": 3.84,
+   "janela": 0,
+   "texto": "Vó, aperta não! Desfaz tudo, por favor!",
+   "quem": "davi",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Vó,",
+     "t": 0.0
+    },
+    {
+     "w": "aperta",
+     "t": 0.64
+    },
+    {
+     "w": "não!",
+     "t": 1.12
+    },
+    {
+     "w": "Desfaz",
+     "t": 1.88
+    },
+    {
+     "w": "tudo,",
+     "t": 2.36
+    },
+    {
+     "w": "por",
+     "t": 2.8
+    },
+    {
+     "w": "favor!",
+     "t": 3.16
+    }
+   ],
+   "audio": "cena_049.wav"
+  },
+  {
+   "inicio": 252.6,
+   "dur": 2.18,
+   "fala": 2.0,
+   "janela": 0,
+   "texto": "Qual era a senha mesmo, Davi?",
+   "quem": "avo",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Qual",
+     "t": 0.0
+    },
+    {
+     "w": "era",
+     "t": 0.32
+    },
+    {
+     "w": "a",
+     "t": 0.44
+    },
+    {
+     "w": "senha",
+     "t": 0.56
+    },
+    {
+     "w": "mesmo,",
+     "t": 0.96
+    },
+    {
+     "w": "Davi?",
+     "t": 1.413
+    }
+   ],
+   "audio": "cena_050.wav"
+  },
+  {
+   "inicio": 254.78,
+   "dur": 7.62,
+   "fala": 7.44,
+   "janela": 0,
+   "texto": "Dez segundos. A família inteira gritando senha. Aniversário, nome do cachorro, um dois três quatro cinco seis.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Dez",
+     "t": 0.0
+    },
+    {
+     "w": "segundos.",
+     "t": 0.24
+    },
+    {
+     "w": "A",
+     "t": 1.16
+    },
+    {
+     "w": "família",
+     "t": 1.28
+    },
+    {
+     "w": "inteira",
+     "t": 1.76
+    },
+    {
+     "w": "gritando",
+     "t": 2.12
+    },
+    {
+     "w": "senha.",
+     "t": 2.64
+    },
+    {
+     "w": "Aniversário,",
+     "t": 3.44
+    },
+    {
+     "w": "nome",
+     "t": 4.44
+    },
+    {
+     "w": "do",
+     "t": 4.6
+    },
+    {
+     "w": "cachorro,",
+     "t": 4.68
+    },
+    {
+     "w": "um",
+     "t": 5.6
+    },
+    {
+     "w": "dois",
+     "t": 5.72
+    },
+    {
+     "w": "três",
+     "t": 5.96
+    },
+    {
+     "w": "quatro",
+     "t": 6.2
+    },
+    {
+     "w": "cinco",
+     "t": 6.48
+    },
+    {
+     "w": "seis.",
+     "t": 6.8
+    }
+   ],
+   "audio": "cena_051.wav"
+  },
+  {
+   "inicio": 262.4,
+   "dur": 2.5,
+   "fala": 2.32,
+   "janela": 0,
+   "texto": "Achei! Era sopa.",
+   "quem": "avo",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Achei!",
+     "t": 0.0
+    },
+    {
+     "w": "Era",
+     "t": 1.0
+    },
+    {
+     "w": "sopa.",
+     "t": 1.36
+    }
+   ],
+   "audio": "cena_052.wav"
+  },
+  {
+   "inicio": 264.9,
+   "dur": 6.58,
+   "fala": 6.4,
+   "janela": 0,
+   "texto": "E num piscar… grama é grama de novo. O pão tem gosto de pão. Sua mãe tem um cabelo só.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "E",
+     "t": 0.0
+    },
+    {
+     "w": "num",
+     "t": 0.16
+    },
+    {
+     "w": "piscar…",
+     "t": 0.32
+    },
+    {
+     "w": "grama",
+     "t": 1.36
+    },
+    {
+     "w": "é",
+     "t": 1.76
+    },
+    {
+     "w": "grama",
+     "t": 1.92
+    },
+    {
+     "w": "de",
+     "t": 2.2
+    },
+    {
+     "w": "novo.",
+     "t": 2.32
+    },
+    {
+     "w": "O",
+     "t": 3.04
+    },
+    {
+     "w": "pão",
+     "t": 3.16
+    },
+    {
+     "w": "tem",
+     "t": 3.44
+    },
+    {
+     "w": "gosto",
+     "t": 3.64
+    },
+    {
+     "w": "de",
+     "t": 3.92
+    },
+    {
+     "w": "pão.",
+     "t": 4.08
+    },
+    {
+     "w": "Sua",
+     "t": 4.72
+    },
+    {
+     "w": "mãe",
+     "t": 4.96
+    },
+    {
+     "w": "tem",
+     "t": 5.2
+    },
+    {
+     "w": "um",
+     "t": 5.32
+    },
+    {
+     "w": "cabelo",
+     "t": 5.4
+    },
+    {
+     "w": "só.",
+     "t": 5.84
+    }
+   ],
+   "audio": "cena_053.wav"
+  },
+  {
+   "inicio": 271.48,
+   "dur": 1.94,
+   "fala": 1.76,
+   "janela": 0,
+   "texto": "Tudo normal. Quase.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Tudo",
+     "t": 0.0
+    },
+    {
+     "w": "normal.",
+     "t": 0.48
+    },
+    {
+     "w": "Quase.",
+     "t": 1.2
+    }
+   ],
+   "audio": "cena_054.wav"
+  },
+  {
+   "inicio": 273.42,
+   "dur": 2.26,
+   "fala": 2.08,
+   "janela": 0,
+   "texto": "Café da manhã pronto, filho!",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Café",
+     "t": 0.0
+    },
+    {
+     "w": "da",
+     "t": 0.32
+    },
+    {
+     "w": "manhã",
+     "t": 0.48
+    },
+    {
+     "w": "pronto,",
+     "t": 0.88
+    },
+    {
+     "w": "filho!",
+     "t": 1.4
+    }
+   ],
+   "audio": "cena_055.wav"
+  },
+  {
+   "inicio": 275.68,
+   "dur": 5.86,
+   "fala": 5.68,
+   "janela": 0,
+   "texto": "Ainda com balãozinho de chat em cima da cabeça. Comenta senha se você também ia apertar sim.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Ainda",
+     "t": 0.0
+    },
+    {
+     "w": "com",
+     "t": 0.4
+    },
+    {
+     "w": "balãozinho",
+     "t": 0.56
+    },
+    {
+     "w": "de",
+     "t": 1.12
+    },
+    {
+     "w": "chat",
+     "t": 1.36
+    },
+    {
+     "w": "em",
+     "t": 1.6
+    },
+    {
+     "w": "cima",
+     "t": 1.72
+    },
+    {
+     "w": "da",
+     "t": 1.96
+    },
+    {
+     "w": "cabeça.",
+     "t": 2.04
+    },
+    {
+     "w": "Comenta",
+     "t": 2.987
+    },
+    {
+     "w": "senha",
+     "t": 3.36
+    },
+    {
+     "w": "se",
+     "t": 3.68
+    },
+    {
+     "w": "você",
+     "t": 3.8
+    },
+    {
+     "w": "também",
+     "t": 4.08
+    },
+    {
+     "w": "ia",
+     "t": 4.56
+    },
+    {
+     "w": "apertar",
+     "t": 4.68
+    },
+    {
+     "w": "sim.",
+     "t": 5.12
+    }
+   ],
+   "audio": "cena_056.wav"
+  },
+  {
+   "inicio": 281.54,
+   "dur": 4.02,
+   "fala": 3.84,
+   "janela": 0,
+   "texto": "E se inscreve. Porque amanhã… chega uma notificação nova.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "E",
+     "t": 0.0
+    },
+    {
+     "w": "se",
+     "t": 0.08
+    },
+    {
+     "w": "inscreve.",
+     "t": 0.28
+    },
+    {
+     "w": "Porque",
+     "t": 1.2
+    },
+    {
+     "w": "amanhã…",
+     "t": 1.36
+    },
+    {
+     "w": "chega",
+     "t": 2.32
+    },
+    {
+     "w": "uma",
+     "t": 2.56
+    },
+    {
+     "w": "notificação",
+     "t": 2.72
+    },
+    {
+     "w": "nova.",
+     "t": 3.36
+    }
+   ],
+   "audio": "cena_057.wav"
+  }
+ ]
+}

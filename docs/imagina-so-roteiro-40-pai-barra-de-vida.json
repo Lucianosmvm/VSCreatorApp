@@ -1,0 +1,19 @@
+{
+  "nome": "Imagina So 40 - pai com barra de vida (dialogo)",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"quem": "pai", "texto": "Ai! Meu dedinho!", "titulo": "PAI COM BARRA DE VIDA"},
+    {"quem": "narrador", "texto": "Menos dez por cento. Sim: agora você vê a barra de vida do seu pai."},
+    {"quem": "narrador", "texto": "Aí ele pisa numa peça de brinquedo. Adivinha?"},
+    {"quem": "pai", "texto": "Quem deixou isso no chão?!"},
+    {"quem": "narrador", "texto": "Metade da vida. Foi você, né? Eu sei que foi."},
+    {"quem": "narrador", "texto": "Mas dá pra recuperar: um cafezinho… e a vida sobe."},
+    {"quem": "pai", "texto": "Ahh… agora sim."},
+    {"quem": "narrador", "texto": "Cochilo no sofá? Vida cheia. Ele vira outro homem."},
+    {"quem": "narrador", "texto": "E aí… a sua mãe chegou com a fatura do cartão."},
+    {"quem": "mae", "texto": "Amor… a gente precisa conversar."},
+    {"quem": "narrador", "texto": "Um por cento. Ele nem pisca."},
+    {"quem": "narrador", "texto": "Comenta café se o seu pai também funciona assim."},
+    {"quem": "pai", "texto": "Ai! Meu dedinho!"}
+  ]
+}

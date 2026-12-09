@@ -1,0 +1,137 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1080x1920",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "13",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Imagina So 40 - pai com barra de vida (dialogo)",
+ "frames": [
+  {
+   "id": "fmxg26m52-0",
+   "prompt": "",
+   "text": "Ai! Meu dedinho!",
+   "narration": "",
+   "titulo": "PAI COM BARRA DE VIDA",
+   "quem": "pai"
+  },
+  {
+   "id": "fmxg26m52-1",
+   "prompt": "",
+   "text": "Menos dez por cento. Sim: agora você vê a barra de vida do seu pai.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg26m52-2",
+   "prompt": "",
+   "text": "Aí ele pisa numa peça de brinquedo. Adivinha?",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg26m52-3",
+   "prompt": "",
+   "text": "Quem deixou isso no chão?!",
+   "narration": "",
+   "quem": "pai"
+  },
+  {
+   "id": "fmxg26m52-4",
+   "prompt": "",
+   "text": "Metade da vida. Foi você, né? Eu sei que foi.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg26m52-5",
+   "prompt": "",
+   "text": "Mas dá pra recuperar: um cafezinho… e a vida sobe.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg26m52-6",
+   "prompt": "",
+   "text": "Ahh… agora sim.",
+   "narration": "",
+   "quem": "pai"
+  },
+  {
+   "id": "fmxg26m52-7",
+   "prompt": "",
+   "text": "Cochilo no sofá? Vida cheia. Ele vira outro homem.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg26m52-8",
+   "prompt": "",
+   "text": "E aí… a sua mãe chegou com a fatura do cartão.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg26m52-9",
+   "prompt": "",
+   "text": "Amor… a gente precisa conversar.",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmxg26m52-10",
+   "prompt": "",
+   "text": "Um por cento. Ele nem pisca.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg26m52-11",
+   "prompt": "",
+   "text": "Comenta café se o seu pai também funciona assim.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg26m52-12",
+   "prompt": "",
+   "text": "Ai! Meu dedinho!",
+   "narration": "",
+   "quem": "pai"
+  }
+ ],
+ "salvoEm": "2026-12-09T11:42:33.000Z"
+}

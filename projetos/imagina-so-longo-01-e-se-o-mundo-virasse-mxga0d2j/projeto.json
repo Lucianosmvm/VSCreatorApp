@@ -1,0 +1,459 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1920x1080",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "58",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Imagina So longo 01 - e se o mundo virasse Roblox (7 dias)",
+ "frames": [
+  {
+   "id": "fmxga0d2j-0",
+   "prompt": "",
+   "text": "E se você acordasse… e o mundo inteiro tivesse virado Roblox?",
+   "narration": "",
+   "titulo": "O MUNDO VIROU ROBLOX",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-1",
+   "prompt": "",
+   "text": "Sete dias depois, aparece no céu: servidor será desligado em sessenta segundos.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-2",
+   "prompt": "",
+   "text": "Calma! Eu explico. Juro que eu explico.",
+   "narration": "",
+   "quem": "davi"
+  },
+  {
+   "id": "fmxga0d2j-3",
+   "prompt": "",
+   "text": "Tudo começou às duas da manhã. Você sem sono, mexendo no tablet da sua vó.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-4",
+   "prompt": "",
+   "text": "Apareceu um aviso: transformar o mundo em jogo? E só tinha um botão: sim, por favor.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-5",
+   "prompt": "",
+   "text": "Você apertou. Claro que apertou.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-6",
+   "prompt": "",
+   "text": "Dia um. O despertador não toca. Em vez disso: recompensa diária, uma meia.",
+   "narration": "",
+   "titulo": "DIA 1",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-7",
+   "prompt": "",
+   "text": "Você olha pras mãos… quadradas. O travesseiro? Plástico. E tem um nome flutuando em cima da sua cabeça.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-8",
+   "prompt": "",
+   "text": "Por que tá escrito Davi Noob dois mil e catorze?!",
+   "narration": "",
+   "quem": "davi"
+  },
+  {
+   "id": "fmxga0d2j-9",
+   "prompt": "",
+   "text": "Você pega a escova de dente e ela vai sozinha pro inventário. Item lendário.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-10",
+   "prompt": "",
+   "text": "Na escada, você pula todos os degraus de uma vez. Perde metade da vida. Bom dia pra você também.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-11",
+   "prompt": "",
+   "text": "Café da manhã pronto, filho!",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmxga0d2j-12",
+   "prompt": "",
+   "text": "Só que a fala dela aparece num balãozinho de chat. Com erro de digitação.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-13",
+   "prompt": "",
+   "text": "Vem logo que o pão tá esfriano!",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmxga0d2j-14",
+   "prompt": "",
+   "text": "O pão tem gosto de plástico. O café tem gosto de plástico. Até a manteiga é um bloco.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-15",
+   "prompt": "",
+   "text": "Ninguém mexe no meu carro. Hoje quem dirige sou eu.",
+   "narration": "",
+   "quem": "pai"
+  },
+  {
+   "id": "fmxga0d2j-16",
+   "prompt": "",
+   "text": "Ele entra, aperta o primeiro botão que vê… e sai voando pelo teto do carro.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-17",
+   "prompt": "",
+   "text": "Dia dois. Você descobre as regras. Regra um: dá pra pular cinco andares.",
+   "narration": "",
+   "titulo": "DIA 2",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-18",
+   "prompt": "",
+   "text": "Você pula no telhado, depois na caixa d'água do vizinho, depois na antena da padaria.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-19",
+   "prompt": "",
+   "text": "Regra dois: tudo que é vermelho e brilha é lava. Inclusive o chinelo da sua mãe.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-20",
+   "prompt": "",
+   "text": "Quem pisou no meu chinelo e explodiu?!",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmxga0d2j-21",
+   "prompt": "",
+   "text": "Regra três: se você morre, volta na cama, com um escudo brilhante. Você se sente imortal.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-22",
+   "prompt": "",
+   "text": "Regra quatro: tudo que a sua mãe fala vira missão.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-23",
+   "prompt": "",
+   "text": "Missão: arrumar o quarto. Recompensa: nenhuma.",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmxga0d2j-24",
+   "prompt": "",
+   "text": "Dia três: escola. A professora virou personagem do jogo. Ela só sabe falar uma frase.",
+   "narration": "",
+   "titulo": "DIA 3",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-25",
+   "prompt": "",
+   "text": "Abram a apostila. Abram a apostila. Abram a apostila.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-26",
+   "prompt": "",
+   "text": "A prova de matemática virou um percurso. Resposta certa, você avança. Errada, cai no buraco.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-27",
+   "prompt": "",
+   "text": "Seis vezes nove? Você responde cinquenta e dois. E volta pro portão da escola.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-28",
+   "prompt": "",
+   "text": "No recreio, o valentão tenta te empurrar. Mas a escola ligou o modo sem dano. Ele cansa primeiro.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-29",
+   "prompt": "",
+   "text": "Dia quatro: o dinheiro sumiu. Agora tudo é Robux. No seu cofrinho? Sete.",
+   "narration": "",
+   "titulo": "DIA 4",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-30",
+   "prompt": "",
+   "text": "Pastel na feira: cinquenta Robux. Pastel com borda recheada: duzentos.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-31",
+   "prompt": "",
+   "text": "Eu tenho zero?! Trabalhei a vida inteira pra ter zero?!",
+   "narration": "",
+   "quem": "pai"
+  },
+  {
+   "id": "fmxga0d2j-32",
+   "prompt": "",
+   "text": "Mas a sua vó… a sua vó tem trinta mil. Ninguém sabe de onde.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-33",
+   "prompt": "",
+   "text": "Eu economizo, meu filho. Desde mil novecentos e oitenta.",
+   "narration": "",
+   "quem": "avo"
+  },
+  {
+   "id": "fmxga0d2j-34",
+   "prompt": "",
+   "text": "Aí a sua mãe descobre a loja de roupas do jogo. Compra um cabelo. Depois outro. Depois asas.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-35",
+   "prompt": "",
+   "text": "Ninguém comenta das asas. Tava na promoção.",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmxga0d2j-36",
+   "prompt": "",
+   "text": "Dia cinco: o mundo começa a travar. O passarinho para no ar. O vizinho anda de ré.",
+   "narration": "",
+   "titulo": "DIA 5",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-37",
+   "prompt": "",
+   "text": "Você chama o seu tio, que jura que entende de internet.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-38",
+   "prompt": "",
+   "text": "Tranquilo. É só desligar o roteador e ligar de novo.",
+   "narration": "",
+   "quem": "tio"
+  },
+  {
+   "id": "fmxga0d2j-39",
+   "prompt": "",
+   "text": "Ele desliga o roteador. E o sol apaga junto.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-40",
+   "prompt": "",
+   "text": "Dia seis: um cursor gigante aparece no céu. Ele pega a padaria… e arrasta pra praia.",
+   "narration": "",
+   "titulo": "DIA 6",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-41",
+   "prompt": "",
+   "text": "Aí você entende: alguém tá jogando com o mundo. E esse alguém tá do lado de fora.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-42",
+   "prompt": "",
+   "text": "O cursor para em cima da sua casa. Pinta o telhado de rosa. Coloca um escorregador na sala.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-43",
+   "prompt": "",
+   "text": "Gostei do escorregador. Esse fica.",
+   "narration": "",
+   "quem": "pai"
+  },
+  {
+   "id": "fmxga0d2j-44",
+   "prompt": "",
+   "text": "Dia sete: o céu fica vermelho. Servidor será desligado para atualização. Sessenta segundos.",
+   "narration": "",
+   "titulo": "DIA 7",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-45",
+   "prompt": "",
+   "text": "E quando um servidor desliga, todo mundo que tá dentro… some.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-46",
+   "prompt": "",
+   "text": "Vó! O tablet! Foi no seu tablet que começou tudo!",
+   "narration": "",
+   "quem": "davi"
+  },
+  {
+   "id": "fmxga0d2j-47",
+   "prompt": "",
+   "text": "Ah, aquele joguinho? Tô jogando faz uma semana. Tá ótimo.",
+   "narration": "",
+   "quem": "avo"
+  },
+  {
+   "id": "fmxga0d2j-48",
+   "prompt": "",
+   "text": "Pois é. O cursor no céu… era a sua vó. Jogando no sofá.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-49",
+   "prompt": "",
+   "text": "Vó, aperta não! Desfaz tudo, por favor!",
+   "narration": "",
+   "quem": "davi"
+  },
+  {
+   "id": "fmxga0d2j-50",
+   "prompt": "",
+   "text": "Qual era a senha mesmo, Davi?",
+   "narration": "",
+   "quem": "avo"
+  },
+  {
+   "id": "fmxga0d2j-51",
+   "prompt": "",
+   "text": "Dez segundos. A família inteira gritando senha. Aniversário, nome do cachorro, um dois três quatro cinco seis.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-52",
+   "prompt": "",
+   "text": "Achei! Era sopa.",
+   "narration": "",
+   "quem": "avo"
+  },
+  {
+   "id": "fmxga0d2j-53",
+   "prompt": "",
+   "text": "E num piscar… grama é grama de novo. O pão tem gosto de pão. Sua mãe tem um cabelo só.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-54",
+   "prompt": "",
+   "text": "Tudo normal. Quase.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-55",
+   "prompt": "",
+   "text": "Café da manhã pronto, filho!",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmxga0d2j-56",
+   "prompt": "",
+   "text": "Ainda com balãozinho de chat em cima da cabeça. Comenta senha se você também ia apertar sim.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxga0d2j-57",
+   "prompt": "",
+   "text": "E se inscreve. Porque amanhã… chega uma notificação nova.",
+   "narration": "",
+   "quem": "narrador"
+  }
+ ],
+ "salvoEm": "2026-12-09T15:21:39.000Z"
+}
