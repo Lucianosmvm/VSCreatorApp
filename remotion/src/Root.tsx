@@ -44,6 +44,7 @@ import { ImaginaSoVoarFeliz3D, VOAR_FELIZ_DUR } from "./imaginaso/VoarFeliz3D";
 import { ImaginaSoNuncaParar3D, NUNCA_PARAR_DUR } from "./imaginaso/NuncaParar3D";
 import { ImaginaSoMaeYoutube3D, MAE_YOUTUBE_DUR } from "./imaginaso/MaeYoutube3D";
 import { ImaginaSoMaeYoutubeV2, MAE_YOUTUBE_V2_DUR } from "./imaginaso/MaeYoutubeV2";
+import { ImaginaSoMaeObrigaJogar3D, MAE_OBRIGA_DUR } from "./imaginaso/MaeObrigaJogar3D";
 import { ComoFuncionaMotor4T, MOTOR4T_DUR } from "./comofunciona/Motor4T";
 import { ComoFuncionaTeclado, TECLADO_DUR } from "./comofunciona/Teclado";
 import { ComoFuncionaCambio, ComoFuncionaCambioNarrado, CAMBIO_DUR, CAMBIO_NARRADO_DUR } from "./comofunciona/Cambio";
@@ -141,6 +142,7 @@ export const Root: React.FC = () => (
       <Composition id="imagina-so-37-3d" component={ImaginaSoNuncaParar3D} durationInFrames={Math.round(NUNCA_PARAR_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-38-3d" component={ImaginaSoMaeYoutube3D} durationInFrames={Math.round(MAE_YOUTUBE_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-38-v2-3d" component={ImaginaSoMaeYoutubeV2} durationInFrames={Math.round(MAE_YOUTUBE_V2_DUR * 30)} fps={30} width={1080} height={1920} />
+      <Composition id="imagina-so-39-3d" component={ImaginaSoMaeObrigaJogar3D} durationInFrames={Math.round(MAE_OBRIGA_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-34-3d" component={ImaginaSoQuartoDez3D} durationInFrames={Math.round(QUARTO_DEZ_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-33-3d" component={ImaginaSoPresoNoShort3D} durationInFrames={Math.round(SHORT_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-longo-01" component={ImaginaSoPresoNoPassado16x9} durationInFrames={Math.round(PRESO_DUR * 30)} fps={30} width={1920} height={1080} />

@@ -1,0 +1,130 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1080x1920",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "12",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Imagina So 39 - mae te obriga a jogar videogame (dialogo)",
+ "frames": [
+  {
+   "id": "fmxg109g6-0",
+   "prompt": "",
+   "text": "Larga esse livro e vai jogar videogame. Agora!",
+   "narration": "",
+   "titulo": "MÃE OBRIGA A JOGAR",
+   "quem": "mae"
+  },
+  {
+   "id": "fmxg109g6-1",
+   "prompt": "",
+   "text": "Pois é. Na sua casa, a regra virou ao contrário.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg109g6-2",
+   "prompt": "",
+   "text": "Dever de casa? Proibido. Você tem cinco horas de tela… obrigatórias.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg109g6-3",
+   "prompt": "",
+   "text": "Só levanta desse sofá quando passar de fase!",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmxg109g6-4",
+   "prompt": "",
+   "text": "Parece um sonho, né? Calma.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg109g6-5",
+   "prompt": "",
+   "text": "Dia três: o seu dedo já não aguenta mais. Você pede pra estudar.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg109g6-6",
+   "prompt": "",
+   "text": "Estudar?! De castigo: mais duas horas de jogo!",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmxg109g6-7",
+   "prompt": "",
+   "text": "E aí… ela pegou o controle pra te mostrar como se joga.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg109g6-8",
+   "prompt": "",
+   "text": "Zerou o jogo em dez minutos. Sem perder uma vida.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg109g6-9",
+   "prompt": "",
+   "text": "Viu? É assim que eu te criei.",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmxg109g6-10",
+   "prompt": "",
+   "text": "Comenta controle se você aguentaria essa mãe.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg109g6-11",
+   "prompt": "",
+   "text": "E larga esse livro! Vai jogar!",
+   "narration": "",
+   "quem": "mae"
+  }
+ ],
+ "salvoEm": "2026-12-09T11:09:37.000Z"
+}

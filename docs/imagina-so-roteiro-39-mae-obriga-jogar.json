@@ -1,0 +1,18 @@
+{
+  "nome": "Imagina So 39 - mae te obriga a jogar videogame (dialogo)",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"quem": "mae", "texto": "Larga esse livro e vai jogar videogame. Agora!", "titulo": "MÃE OBRIGA A JOGAR"},
+    {"quem": "narrador", "texto": "Pois é. Na sua casa, a regra virou ao contrário."},
+    {"quem": "narrador", "texto": "Dever de casa? Proibido. Você tem cinco horas de tela… obrigatórias."},
+    {"quem": "mae", "texto": "Só levanta desse sofá quando passar de fase!"},
+    {"quem": "narrador", "texto": "Parece um sonho, né? Calma."},
+    {"quem": "narrador", "texto": "Dia três: o seu dedo já não aguenta mais. Você pede pra estudar."},
+    {"quem": "mae", "texto": "Estudar?! De castigo: mais duas horas de jogo!"},
+    {"quem": "narrador", "texto": "E aí… ela pegou o controle pra te mostrar como se joga."},
+    {"quem": "narrador", "texto": "Zerou o jogo em dez minutos. Sem perder uma vida."},
+    {"quem": "mae", "texto": "Viu? É assim que eu te criei."},
+    {"quem": "narrador", "texto": "Comenta controle se você aguentaria essa mãe."},
+    {"quem": "mae", "texto": "E larga esse livro! Vai jogar!"}
+  ]
+}

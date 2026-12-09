@@ -1,0 +1,19 @@
+{
+  "nome": "Imagina So 39 - toda vontade de crianca vira verdade (dialogo)",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"quem": "narrador", "texto": "Você acordou e… tudo que você deseja vira verdade. Tudo.", "titulo": "TODA VONTADE REALIZADA"},
+    {"quem": "davi", "texto": "Queria que hoje fosse sábado!"},
+    {"quem": "narrador", "texto": "Pronto: a semana inteira virou sábado. Você aguentaria? Eu aguentaria."},
+    {"quem": "davi", "texto": "Queria uma piscina de chocolate!"},
+    {"quem": "narrador", "texto": "Apareceu. No meio da sala."},
+    {"quem": "mae", "texto": "Quem vai limpar isso?!"},
+    {"quem": "davi", "texto": "Queria nunca mais ter dever de casa!"},
+    {"quem": "narrador", "texto": "A escola sumiu. Os professores comemoraram."},
+    {"quem": "narrador", "texto": "E aí… você falou sem pensar:"},
+    {"quem": "davi", "texto": "Queria ser adulto!"},
+    {"quem": "narrador", "texto": "Boleto, trabalho, dor nas costas. Tudo de uma vez."},
+    {"quem": "narrador", "texto": "Comenta sábado se você ia pedir igual."},
+    {"quem": "pai", "texto": "Queria voltar a ser criança…"}
+  ]
+}

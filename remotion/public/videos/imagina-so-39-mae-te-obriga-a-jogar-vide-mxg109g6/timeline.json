@@ -1,0 +1,580 @@
+{
+ "fps": 24,
+ "largura": 1080,
+ "altura": 1920,
+ "duracao": 43.44,
+ "projeto": {
+  "id": "imagina-so-39-mae-te-obriga-a-jogar-vide-mxg109g6",
+  "nome": "Imagina So 39 - mae te obriga a jogar videogame (dialogo)"
+ },
+ "legenda": {
+  "pos": 80,
+  "estilo": "outline"
+ },
+ "cenas": [
+  {
+   "inicio": 0.0,
+   "dur": 3.38,
+   "fala": 3.2,
+   "janela": 0,
+   "texto": "Larga esse livro e vai jogar videogame. Agora!",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Larga",
+     "t": 0.0
+    },
+    {
+     "w": "esse",
+     "t": 0.44
+    },
+    {
+     "w": "livro",
+     "t": 0.64
+    },
+    {
+     "w": "e",
+     "t": 0.96
+    },
+    {
+     "w": "vai",
+     "t": 1.04
+    },
+    {
+     "w": "jogar",
+     "t": 1.2
+    },
+    {
+     "w": "videogame.",
+     "t": 1.44
+    },
+    {
+     "w": "Agora!",
+     "t": 2.4
+    }
+   ],
+   "audio": "cena_000.wav"
+  },
+  {
+   "inicio": 3.38,
+   "dur": 3.46,
+   "fala": 3.28,
+   "janela": 0,
+   "texto": "Pois é. Na sua casa, a regra virou ao contrário.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Pois",
+     "t": 0.0
+    },
+    {
+     "w": "é.",
+     "t": 0.32
+    },
+    {
+     "w": "Na",
+     "t": 0.827
+    },
+    {
+     "w": "sua",
+     "t": 0.92
+    },
+    {
+     "w": "casa,",
+     "t": 1.2
+    },
+    {
+     "w": "a",
+     "t": 1.68
+    },
+    {
+     "w": "regra",
+     "t": 1.76
+    },
+    {
+     "w": "virou",
+     "t": 2.08
+    },
+    {
+     "w": "ao",
+     "t": 2.28
+    },
+    {
+     "w": "contrário.",
+     "t": 2.4
+    }
+   ],
+   "audio": "cena_001.wav"
+  },
+  {
+   "inicio": 6.84,
+   "dur": 5.38,
+   "fala": 5.2,
+   "janela": 0,
+   "texto": "Dever de casa? Proibido. Você tem cinco horas de tela… obrigatórias.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Dever",
+     "t": 0.0
+    },
+    {
+     "w": "de",
+     "t": 0.4
+    },
+    {
+     "w": "casa?",
+     "t": 0.56
+    },
+    {
+     "w": "Proibido.",
+     "t": 1.28
+    },
+    {
+     "w": "Você",
+     "t": 2.28
+    },
+    {
+     "w": "tem",
+     "t": 2.52
+    },
+    {
+     "w": "cinco",
+     "t": 2.76
+    },
+    {
+     "w": "horas",
+     "t": 2.96
+    },
+    {
+     "w": "de",
+     "t": 3.28
+    },
+    {
+     "w": "tela…",
+     "t": 3.467
+    },
+    {
+     "w": "obrigatórias.",
+     "t": 4.08
+    }
+   ],
+   "audio": "cena_002.wav"
+  },
+  {
+   "inicio": 12.22,
+   "dur": 3.62,
+   "fala": 3.44,
+   "janela": 0,
+   "texto": "Só levanta desse sofá quando passar de fase!",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Só",
+     "t": 0.0
+    },
+    {
+     "w": "levanta",
+     "t": 0.24
+    },
+    {
+     "w": "desse",
+     "t": 0.8
+    },
+    {
+     "w": "sofá",
+     "t": 1.16
+    },
+    {
+     "w": "quando",
+     "t": 1.56
+    },
+    {
+     "w": "passar",
+     "t": 2.0
+    },
+    {
+     "w": "de",
+     "t": 2.4
+    },
+    {
+     "w": "fase!",
+     "t": 2.64
+    }
+   ],
+   "audio": "cena_003.wav"
+  },
+  {
+   "inicio": 15.84,
+   "dur": 2.58,
+   "fala": 2.4,
+   "janela": 0,
+   "texto": "Parece um sonho, né? Calma.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Parece",
+     "t": 0.0
+    },
+    {
+     "w": "um",
+     "t": 0.44
+    },
+    {
+     "w": "sonho,",
+     "t": 0.68
+    },
+    {
+     "w": "né?",
+     "t": 1.333
+    },
+    {
+     "w": "Calma.",
+     "t": 1.76
+    }
+   ],
+   "audio": "cena_004.wav"
+  },
+  {
+   "inicio": 18.42,
+   "dur": 4.82,
+   "fala": 4.64,
+   "janela": 0,
+   "texto": "Dia três: o seu dedo já não aguenta mais. Você pede pra estudar.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Dia",
+     "t": 0.0
+    },
+    {
+     "w": "três:",
+     "t": 0.32
+    },
+    {
+     "w": "o",
+     "t": 1.08
+    },
+    {
+     "w": "seu",
+     "t": 1.2
+    },
+    {
+     "w": "dedo",
+     "t": 1.44
+    },
+    {
+     "w": "já",
+     "t": 1.72
+    },
+    {
+     "w": "não",
+     "t": 1.84
+    },
+    {
+     "w": "aguenta",
+     "t": 2.04
+    },
+    {
+     "w": "mais.",
+     "t": 2.56
+    },
+    {
+     "w": "Você",
+     "t": 3.28
+    },
+    {
+     "w": "pede",
+     "t": 3.6
+    },
+    {
+     "w": "pra",
+     "t": 3.8
+    },
+    {
+     "w": "estudar.",
+     "t": 3.92
+    }
+   ],
+   "audio": "cena_005.wav"
+  },
+  {
+   "inicio": 23.24,
+   "dur": 4.66,
+   "fala": 4.48,
+   "janela": 0,
+   "texto": "Estudar?! De castigo: mais duas horas de jogo!",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Estudar?!",
+     "t": 0.0
+    },
+    {
+     "w": "De",
+     "t": 1.32
+    },
+    {
+     "w": "castigo:",
+     "t": 1.44
+    },
+    {
+     "w": "mais",
+     "t": 2.48
+    },
+    {
+     "w": "duas",
+     "t": 2.88
+    },
+    {
+     "w": "horas",
+     "t": 3.2
+    },
+    {
+     "w": "de",
+     "t": 3.52
+    },
+    {
+     "w": "jogo!",
+     "t": 3.68
+    }
+   ],
+   "audio": "cena_006.wav"
+  },
+  {
+   "inicio": 27.9,
+   "dur": 3.62,
+   "fala": 3.44,
+   "janela": 0,
+   "texto": "E aí… ela pegou o controle pra te mostrar como se joga.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "E",
+     "t": 0.0
+    },
+    {
+     "w": "aí…",
+     "t": 0.16
+    },
+    {
+     "w": "ela",
+     "t": 0.8
+    },
+    {
+     "w": "pegou",
+     "t": 1.04
+    },
+    {
+     "w": "o",
+     "t": 1.227
+    },
+    {
+     "w": "controle",
+     "t": 1.28
+    },
+    {
+     "w": "pra",
+     "t": 1.84
+    },
+    {
+     "w": "te",
+     "t": 1.96
+    },
+    {
+     "w": "mostrar",
+     "t": 2.08
+    },
+    {
+     "w": "como",
+     "t": 2.48
+    },
+    {
+     "w": "se",
+     "t": 2.64
+    },
+    {
+     "w": "joga.",
+     "t": 2.8
+    }
+   ],
+   "audio": "cena_007.wav"
+  },
+  {
+   "inicio": 31.52,
+   "dur": 3.7,
+   "fala": 3.52,
+   "janela": 0,
+   "texto": "Zerou o jogo em dez minutos. Sem perder uma vida.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Zerou",
+     "t": 0.0
+    },
+    {
+     "w": "o",
+     "t": 0.36
+    },
+    {
+     "w": "jogo",
+     "t": 0.48
+    },
+    {
+     "w": "em",
+     "t": 0.8
+    },
+    {
+     "w": "dez",
+     "t": 1.0
+    },
+    {
+     "w": "minutos.",
+     "t": 1.2
+    },
+    {
+     "w": "Sem",
+     "t": 2.08
+    },
+    {
+     "w": "perder",
+     "t": 2.24
+    },
+    {
+     "w": "uma",
+     "t": 2.64
+    },
+    {
+     "w": "vida.",
+     "t": 2.96
+    }
+   ],
+   "audio": "cena_008.wav"
+  },
+  {
+   "inicio": 35.22,
+   "dur": 2.58,
+   "fala": 2.4,
+   "janela": 0,
+   "texto": "Viu? É assim que eu te criei.",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Viu?",
+     "t": 0.0
+    },
+    {
+     "w": "É",
+     "t": 0.72
+    },
+    {
+     "w": "assim",
+     "t": 0.96
+    },
+    {
+     "w": "que",
+     "t": 1.28
+    },
+    {
+     "w": "eu",
+     "t": 1.36
+    },
+    {
+     "w": "te",
+     "t": 1.52
+    },
+    {
+     "w": "criei.",
+     "t": 1.68
+    }
+   ],
+   "audio": "cena_009.wav"
+  },
+  {
+   "inicio": 37.8,
+   "dur": 2.82,
+   "fala": 2.64,
+   "janela": 0,
+   "texto": "Comenta controle se você aguentaria essa mãe.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Comenta",
+     "t": 0.0
+    },
+    {
+     "w": "controle",
+     "t": 0.4
+    },
+    {
+     "w": "se",
+     "t": 0.96
+    },
+    {
+     "w": "você",
+     "t": 1.08
+    },
+    {
+     "w": "aguentaria",
+     "t": 1.32
+    },
+    {
+     "w": "essa",
+     "t": 1.96
+    },
+    {
+     "w": "mãe.",
+     "t": 2.16
+    }
+   ],
+   "audio": "cena_010.wav"
+  },
+  {
+   "inicio": 40.62,
+   "dur": 2.82,
+   "fala": 2.64,
+   "janela": 0,
+   "texto": "E larga esse livro! Vai jogar!",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "E",
+     "t": 0.0
+    },
+    {
+     "w": "larga",
+     "t": 0.24
+    },
+    {
+     "w": "esse",
+     "t": 0.68
+    },
+    {
+     "w": "livro!",
+     "t": 0.96
+    },
+    {
+     "w": "Vai",
+     "t": 1.6
+    },
+    {
+     "w": "jogar!",
+     "t": 1.8
+    }
+   ],
+   "audio": "cena_011.wav"
+  }
+ ]
+}

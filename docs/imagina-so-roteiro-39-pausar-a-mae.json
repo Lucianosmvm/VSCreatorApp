@@ -1,0 +1,18 @@
+{
+  "nome": "Imagina So 39 - controle que pausa a mae (dialogo)",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"quem": "narrador", "texto": "Você achou um controle remoto… que pausa a sua mãe.", "titulo": "PAUSAR A MÃE"},
+    {"quem": "mae", "texto": "Filho, desliga esse vid…"},
+    {"quem": "narrador", "texto": "Pausou. No meio da bronca. Você usaria? Eu usaria."},
+    {"quem": "narrador", "texto": "Dia um: ela ia mandar lavar a louça. Pause."},
+    {"quem": "narrador", "texto": "Dia dois: ela ia ver o seu boletim. Pause. Duas vezes."},
+    {"quem": "narrador", "texto": "Dia três: você come o pudim inteiro. Sim, o da visita."},
+    {"quem": "narrador", "texto": "Só que a pilha acabou. E ela despausou tudo de uma vez."},
+    {"quem": "mae", "texto": "Louça! Boletim! Cadê o meu pudim?!"},
+    {"quem": "narrador", "texto": "E aí… ela achou o controle."},
+    {"quem": "mae", "texto": "Agora quem aperta sou eu."},
+    {"quem": "narrador", "texto": "Comenta pause se você ia usar todo dia."},
+    {"quem": "mae", "texto": "Filho, desliga esse vídeo!"}
+  ]
+}

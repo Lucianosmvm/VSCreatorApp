@@ -1,0 +1,18 @@
+{
+  "nome": "Imagina So 40 - poderes do homem-aranha (dialogo)",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"quem": "narrador", "texto": "Você acordou com os poderes do Homem-Aranha… colado no teto.", "titulo": "PODERES DE ARANHA"},
+    {"quem": "narrador", "texto": "Primeiro problema: você gruda em tudo. Tudo mesmo."},
+    {"quem": "mae", "texto": "Desce do teto e vem almoçar!"},
+    {"quem": "narrador", "texto": "Não dá. Você almoça de cabeça pra baixo. Arroz no nariz."},
+    {"quem": "narrador", "texto": "Segundo: a teia. Você espirra… e sai teia."},
+    {"quem": "mae", "texto": "Quem grudou o cachorro na parede?!"},
+    {"quem": "narrador", "texto": "Terceiro: o sentido aranha. Apita pra todo perigo. Até brócolis."},
+    {"quem": "narrador", "texto": "E aí… ele apitou mais forte do que nunca."},
+    {"quem": "mae", "texto": "Cadê o seu boletim?"},
+    {"quem": "narrador", "texto": "Você atira teia pra fugir… e gruda na sua mãe. Ela vai junto."},
+    {"quem": "narrador", "texto": "Comenta teia se você ia fugir também."},
+    {"quem": "mae", "texto": "Pode descer do teto, mocinho!"}
+  ]
+}
