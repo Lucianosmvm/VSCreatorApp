@@ -41,6 +41,7 @@ Nunca recrie peça que já existe: confira a lista do kit abaixo antes de desenh
 | 24 | E se a sua MÃE te desse só 10 SEGUNDOS de CELULAR | `CelularDez3D.tsx` | `imagina-so-24-3d` | **1º no padrão novo (Skylox)**, 1.05x, ~45 s, **sem CTA, loop** | contador na tela o vídeo todo (`Contador`, vermelho no 4, verde no +10), cartão "SEGUNDO N", close no rosto com `exprSeq`, `Chave3D`, `VIVO`, quarto do `laemcasa/Kit.tsx` (`Quarto3D`), chefão de jogo (figurante `esc 2.4`), `Pizza3D` voando pela janela, multidão de figurantes, tela 2D do celular com botão "+10 SEGUNDOS", mãe voando em câmera lenta, pilhas de pratos |
 | 36 | E se você pudesse VOAR | `VoarFeliz3D.tsx` | `imagina-so-36-3d` | formato A, 1.05x, ~38 s, **sem CTA, loop** | medidor fixo "🎈 ALTURA", teto no `QuartoVivo3D`, estoura o telhado, afunda na prova, nuvens + passarinho, avião, espaço, cratera no churrasco, de cabeça na pia |
 | 37 | E se você NUNCA parasse de jogar | `NuncaParar3D.tsx` | `imagina-so-37-3d` | tema genérico do Skylox, 1.05x, ~33 s, **sem CTA, loop** | contador DIA N, sofá de frente com luz da TV, 47× almoço, teia + ninho, barba, mudança, zerou/parte 2, apagão, derrete no sol |
+| 38 | E se a sua MÃE fosse a dona do YouTube | `MaeYoutube3D.tsx` | `imagina-so-38-3d` | formato B, 1.05x, ~32 s, **sem CTA, loop** | tela de player genérica (2D, sem logo) fixa no alto + reação 3D embaixo: anúncio 5 min "vai tomar banho", pular → arrumar o quarto, 22h já pra cama, curtir com cadeado → louça, comentário dela em todo vídeo, 1 visualização = mãe, deslike + cabelo bagunçado |
 
 MP4 e texto do YouTube de cada um em `exportacoes/imagina-so/` (`imagina-so-NN-*.mp4`, `imagina-so-NN-youtube.txt`).
 Os EP07 a EP12 estão exportados e narrados; publicação confirmada no Studio em 27/11/2026. Do #10 vale a **v2** (`imagina-so-10-mae-motorista-uber-3d-v2.mp4`). Próximo número livre: **18**. #13 continua reservado e aguardando créditos. #14 V4 está narrado e exportado com o roteiro integral do usuário.
@@ -233,7 +234,17 @@ apagão 2D, sai de casa e derrete no sol (TSSSS + fumaça), mãe lá fora "o alm
 `docs/imagina-so-roteiro-37-nunca-parar-de-jogar.json`. Exportado só o MP4: `exportacoes/imagina-so/imagina-so-37-nunca-parar-de-jogar-3d.mp4`.
 Análise do Skylox em 08/12/2026: os Shorts dele caíram de 0,8–3,7 mi (fim de out.) para 17–60 mil (fim de nov.); o canal migrou para
 vídeos longos "e se o MUNDO INTEIRO virasse X" (100–470 mil). Nosso canal: mediana ~1,5 mil, 7 de 32 estouraram (mãe no controle,
-poder com defeito, mistério). Usuário prefere **só o MP4** em `exportacoes/` (texto do YouTube só na resposta). Próximo número livre: **38**.
+poder com defeito, mistério). Usuário prefere **só o MP4** em `exportacoes/` (texto do YouTube só na resposta). Próximo número livre: **39**.
+
+#38 (mãe dona do YouTube, 09/12/2026): "tela do app" como componente 2D fixo (`Tela`, top 470) que muda de conteúdo por
+cena, com o 3D de reação na metade de baixo (câmera `BAIXO`: alvo acima da cabeça) — bom molde para qualquer "mãe dona do
+app X". Close de rosto com tela no alto precisa de `dist` ≥ 3,5 (senão a tela cobre a cabeça). Tirar o nome da marca das
+palavras-chave (`chavesAuto` filtrado), para a marca ficar só na fala/título.
+
+**Roteiro vivo (09/12/2026, decisão do usuário)**: a partir de agora todo roteiro passa pela skill `roteiro-vivo`
+(`docs/guia-roteiro-vivo.md`): fala com "você", pergunta ao viewer, **a mãe fala com a voz dela** (`quem: "mae"`,
+`narrar_dialogo.py`), apartes, frases curtas. **Pedido de comentário volta** como teste: UMA linha de ~2 s dentro da
+piada ("Comenta banho se…") logo antes da fala final do loop — isso substitui a regra antiga "sem CTA no fim".
 **LONGO 01 "E se você ficasse PRESO no dia em que seus pais se conheceram? ⏪"** (07/12/2026) — 1º vídeo longo do canal, 16:9,
 ~8:13 (60 cenas, 1.420 palavras, vel 1,05). Roteiro `docs/imagina-so-longo-01-preso-no-passado.json`, projeto
 projetos/imagina-so-longo-01-preso-no-dia-em-que--mxddtm7s, montagem `remotion/src/imaginaso/PresoNoPassado16x9.tsx` (comp

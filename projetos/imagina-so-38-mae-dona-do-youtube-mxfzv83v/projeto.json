@@ -1,0 +1,106 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1080x1920",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "10",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Imagina So 38 - mae dona do YouTube",
+ "frames": [
+  {
+   "id": "fmxfzv83v-0",
+   "prompt": "",
+   "text": "Você abriu o YouTube e apareceu um anúncio de 5 minutos: vai tomar banho.",
+   "narration": "",
+   "titulo": "MÃE DONA DO YOUTUBE"
+  },
+  {
+   "id": "fmxfzv83v-1",
+   "prompt": "",
+   "text": "É que a sua mãe virou a dona do YouTube.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfzv83v-2",
+   "prompt": "",
+   "text": "O botão de pular virou: arrumar o quarto.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfzv83v-3",
+   "prompt": "",
+   "text": "Dez da noite, todo vídeo trava. E aparece: já pra cama.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfzv83v-4",
+   "prompt": "",
+   "text": "Curtir? Só depois de lavar a louça.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfzv83v-5",
+   "prompt": "",
+   "text": "E em todo vídeo tem um comentário dela: tá frio, põe casaco.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfzv83v-6",
+   "prompt": "",
+   "text": "Aí você postou o seu primeiro vídeo.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfzv83v-7",
+   "prompt": "",
+   "text": "E aí… uma visualização. Da sua mãe.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfzv83v-8",
+   "prompt": "",
+   "text": "Ela deu deslike. Motivo: cabelo bagunçado.",
+   "narration": ""
+  },
+  {
+   "id": "fmxfzv83v-9",
+   "prompt": "",
+   "text": "E ainda colocou um anúncio no seu vídeo: vai tomar banho.",
+   "narration": ""
+  }
+ ],
+ "salvoEm": "2026-12-09T10:37:43.000Z"
+}

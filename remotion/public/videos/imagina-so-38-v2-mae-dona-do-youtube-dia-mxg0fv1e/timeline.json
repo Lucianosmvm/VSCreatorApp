@@ -1,0 +1,604 @@
+{
+ "fps": 24,
+ "largura": 1080,
+ "altura": 1920,
+ "duracao": 46.44,
+ "projeto": {
+  "id": "imagina-so-38-v2-mae-dona-do-youtube-dia-mxg0fv1e",
+  "nome": "Imagina So 38 v2 - mae dona do YouTube (dialogo)"
+ },
+ "legenda": {
+  "pos": 80,
+  "estilo": "outline"
+ },
+ "cenas": [
+  {
+   "inicio": 0.0,
+   "dur": 4.66,
+   "fala": 4.48,
+   "janela": 0,
+   "texto": "Você abre o YouTube e… pronto: anúncio de cinco minutos.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Você",
+     "t": 0.0
+    },
+    {
+     "w": "abre",
+     "t": 0.4
+    },
+    {
+     "w": "o",
+     "t": 0.56
+    },
+    {
+     "w": "YouTube",
+     "t": 0.64
+    },
+    {
+     "w": "e…",
+     "t": 1.36
+    },
+    {
+     "w": "pronto:",
+     "t": 2.16
+    },
+    {
+     "w": "anúncio",
+     "t": 2.92
+    },
+    {
+     "w": "de",
+     "t": 3.4
+    },
+    {
+     "w": "cinco",
+     "t": 3.6
+    },
+    {
+     "w": "minutos.",
+     "t": 3.84
+    }
+   ],
+   "audio": "cena_000.wav"
+  },
+  {
+   "inicio": 4.66,
+   "dur": 2.42,
+   "fala": 2.24,
+   "janela": 0,
+   "texto": "Vai tomar banho. Agora!",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Vai",
+     "t": 0.0
+    },
+    {
+     "w": "tomar",
+     "t": 0.24
+    },
+    {
+     "w": "banho.",
+     "t": 0.64
+    },
+    {
+     "w": "Agora!",
+     "t": 1.48
+    }
+   ],
+   "audio": "cena_001.wav"
+  },
+  {
+   "inicio": 7.08,
+   "dur": 4.1,
+   "fala": 3.92,
+   "janela": 0,
+   "texto": "Sabe por quê? Sua mãe comprou o YouTube. É sério.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Sabe",
+     "t": 0.0
+    },
+    {
+     "w": "por",
+     "t": 0.32
+    },
+    {
+     "w": "quê?",
+     "t": 0.56
+    },
+    {
+     "w": "Sua",
+     "t": 1.2
+    },
+    {
+     "w": "mãe",
+     "t": 1.44
+    },
+    {
+     "w": "comprou",
+     "t": 1.72
+    },
+    {
+     "w": "o",
+     "t": 2.0
+    },
+    {
+     "w": "YouTube.",
+     "t": 2.08
+    },
+    {
+     "w": "É",
+     "t": 3.04
+    },
+    {
+     "w": "sério.",
+     "t": 3.2
+    }
+   ],
+   "audio": "cena_002.wav"
+  },
+  {
+   "inicio": 11.18,
+   "dur": 2.42,
+   "fala": 2.24,
+   "janela": 0,
+   "texto": "Aí você procura o botão de pular…",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Aí",
+     "t": 0.0
+    },
+    {
+     "w": "você",
+     "t": 0.2
+    },
+    {
+     "w": "procura",
+     "t": 0.52
+    },
+    {
+     "w": "o",
+     "t": 0.827
+    },
+    {
+     "w": "botão",
+     "t": 0.88
+    },
+    {
+     "w": "de",
+     "t": 1.2
+    },
+    {
+     "w": "pular…",
+     "t": 1.32
+    }
+   ],
+   "audio": "cena_003.wav"
+  },
+  {
+   "inicio": 13.6,
+   "dur": 3.94,
+   "fala": 3.76,
+   "janela": 0,
+   "texto": "Pular? Pula pro quarto e arruma essa bagunça!",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Pular?",
+     "t": 0.0
+    },
+    {
+     "w": "Pula",
+     "t": 1.04
+    },
+    {
+     "w": "pro",
+     "t": 1.4
+    },
+    {
+     "w": "quarto",
+     "t": 1.56
+    },
+    {
+     "w": "e",
+     "t": 1.947
+    },
+    {
+     "w": "arruma",
+     "t": 2.0
+    },
+    {
+     "w": "essa",
+     "t": 2.48
+    },
+    {
+     "w": "bagunça!",
+     "t": 2.72
+    }
+   ],
+   "audio": "cena_004.wav"
+  },
+  {
+   "inicio": 17.54,
+   "dur": 3.7,
+   "fala": 3.52,
+   "janela": 0,
+   "texto": "Dez da noite, o vídeo trava. Você já sabe, né?",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Dez",
+     "t": 0.0
+    },
+    {
+     "w": "da",
+     "t": 0.32
+    },
+    {
+     "w": "noite,",
+     "t": 0.48
+    },
+    {
+     "w": "o",
+     "t": 1.08
+    },
+    {
+     "w": "vídeo",
+     "t": 1.2
+    },
+    {
+     "w": "trava.",
+     "t": 1.48
+    },
+    {
+     "w": "Você",
+     "t": 2.36
+    },
+    {
+     "w": "já",
+     "t": 2.52
+    },
+    {
+     "w": "sabe,",
+     "t": 2.72
+    },
+    {
+     "w": "né?",
+     "t": 3.04
+    }
+   ],
+   "audio": "cena_005.wav"
+  },
+  {
+   "inicio": 21.24,
+   "dur": 1.46,
+   "fala": 1.28,
+   "janela": 0,
+   "texto": "Já pra cama!",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Já",
+     "t": 0.0
+    },
+    {
+     "w": "pra",
+     "t": 0.32
+    },
+    {
+     "w": "cama!",
+     "t": 0.56
+    }
+   ],
+   "audio": "cena_006.wav"
+  },
+  {
+   "inicio": 22.7,
+   "dur": 3.7,
+   "fala": 3.52,
+   "janela": 0,
+   "texto": "Curtir? Só depois de lavar a louça. Todinha.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Curtir?",
+     "t": 0.0
+    },
+    {
+     "w": "Só",
+     "t": 0.96
+    },
+    {
+     "w": "depois",
+     "t": 1.2
+    },
+    {
+     "w": "de",
+     "t": 1.56
+    },
+    {
+     "w": "lavar",
+     "t": 1.64
+    },
+    {
+     "w": "a",
+     "t": 1.92
+    },
+    {
+     "w": "louça.",
+     "t": 2.0
+    },
+    {
+     "w": "Todinha.",
+     "t": 2.64
+    }
+   ],
+   "audio": "cena_007.wav"
+  },
+  {
+   "inicio": 26.4,
+   "dur": 2.98,
+   "fala": 2.8,
+   "janela": 0,
+   "texto": "E em todo vídeo, adivinha quem comentou?",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "E",
+     "t": 0.0
+    },
+    {
+     "w": "em",
+     "t": 0.2
+    },
+    {
+     "w": "todo",
+     "t": 0.48
+    },
+    {
+     "w": "vídeo,",
+     "t": 0.76
+    },
+    {
+     "w": "adivinha",
+     "t": 1.307
+    },
+    {
+     "w": "quem",
+     "t": 1.72
+    },
+    {
+     "w": "comentou?",
+     "t": 1.92
+    }
+   ],
+   "audio": "cena_008.wav"
+  },
+  {
+   "inicio": 29.38,
+   "dur": 2.9,
+   "fala": 2.72,
+   "janela": 0,
+   "texto": "Tá frio, filho. Põe casaco.",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Tá",
+     "t": 0.0
+    },
+    {
+     "w": "frio,",
+     "t": 0.32
+    },
+    {
+     "w": "filho.",
+     "t": 0.8
+    },
+    {
+     "w": "Põe",
+     "t": 1.413
+    },
+    {
+     "w": "casaco.",
+     "t": 1.6
+    }
+   ],
+   "audio": "cena_009.wav"
+  },
+  {
+   "inicio": 32.28,
+   "dur": 4.82,
+   "fala": 4.64,
+   "janela": 0,
+   "texto": "Aí você posta o seu primeiro vídeo. E aí… uma visualização.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Aí",
+     "t": 0.0
+    },
+    {
+     "w": "você",
+     "t": 0.2
+    },
+    {
+     "w": "posta",
+     "t": 0.6
+    },
+    {
+     "w": "o",
+     "t": 0.76
+    },
+    {
+     "w": "seu",
+     "t": 0.84
+    },
+    {
+     "w": "primeiro",
+     "t": 1.08
+    },
+    {
+     "w": "vídeo.",
+     "t": 1.48
+    },
+    {
+     "w": "E",
+     "t": 2.16
+    },
+    {
+     "w": "aí…",
+     "t": 2.32
+    },
+    {
+     "w": "uma",
+     "t": 3.2
+    },
+    {
+     "w": "visualização.",
+     "t": 3.6
+    }
+   ],
+   "audio": "cena_010.wav"
+  },
+  {
+   "inicio": 37.1,
+   "dur": 3.46,
+   "fala": 3.28,
+   "janela": 0,
+   "texto": "Deslike. Esse cabelo tá uma bagunça.",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Deslike.",
+     "t": 0.0
+    },
+    {
+     "w": "Esse",
+     "t": 1.2
+    },
+    {
+     "w": "cabelo",
+     "t": 1.4
+    },
+    {
+     "w": "tá",
+     "t": 1.84
+    },
+    {
+     "w": "uma",
+     "t": 2.04
+    },
+    {
+     "w": "bagunça.",
+     "t": 2.32
+    }
+   ],
+   "audio": "cena_011.wav"
+  },
+  {
+   "inicio": 40.56,
+   "dur": 2.58,
+   "fala": 2.4,
+   "janela": 0,
+   "texto": "Comenta banho se a sua mãe faria igual.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Comenta",
+     "t": 0.0
+    },
+    {
+     "w": "banho",
+     "t": 0.48
+    },
+    {
+     "w": "se",
+     "t": 0.84
+    },
+    {
+     "w": "a",
+     "t": 0.92
+    },
+    {
+     "w": "sua",
+     "t": 1.0
+    },
+    {
+     "w": "mãe",
+     "t": 1.2
+    },
+    {
+     "w": "faria",
+     "t": 1.4
+    },
+    {
+     "w": "igual.",
+     "t": 1.68
+    }
+   ],
+   "audio": "cena_012.wav"
+  },
+  {
+   "inicio": 43.14,
+   "dur": 3.3,
+   "fala": 3.12,
+   "janela": 0,
+   "texto": "E antes do seu vídeo… vai tomar banho!",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "E",
+     "t": 0.0
+    },
+    {
+     "w": "antes",
+     "t": 0.32
+    },
+    {
+     "w": "do",
+     "t": 0.52
+    },
+    {
+     "w": "seu",
+     "t": 0.64
+    },
+    {
+     "w": "vídeo…",
+     "t": 1.0
+    },
+    {
+     "w": "vai",
+     "t": 1.76
+    },
+    {
+     "w": "tomar",
+     "t": 2.0
+    },
+    {
+     "w": "banho!",
+     "t": 2.48
+    }
+   ],
+   "audio": "cena_013.wav"
+  }
+ ]
+}

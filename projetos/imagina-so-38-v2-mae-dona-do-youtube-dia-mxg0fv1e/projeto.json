@@ -1,0 +1,144 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1080x1920",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "14",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Imagina So 38 v2 - mae dona do YouTube (dialogo)",
+ "frames": [
+  {
+   "id": "fmxg0fv1e-0",
+   "prompt": "",
+   "text": "Você abre o YouTube e… pronto: anúncio de cinco minutos.",
+   "narration": "",
+   "titulo": "MÃE DONA DO YOUTUBE",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg0fv1e-1",
+   "prompt": "",
+   "text": "Vai tomar banho. Agora!",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmxg0fv1e-2",
+   "prompt": "",
+   "text": "Sabe por quê? Sua mãe comprou o YouTube. É sério.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg0fv1e-3",
+   "prompt": "",
+   "text": "Aí você procura o botão de pular…",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg0fv1e-4",
+   "prompt": "",
+   "text": "Pular? Pula pro quarto e arruma essa bagunça!",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmxg0fv1e-5",
+   "prompt": "",
+   "text": "Dez da noite, o vídeo trava. Você já sabe, né?",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg0fv1e-6",
+   "prompt": "",
+   "text": "Já pra cama!",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmxg0fv1e-7",
+   "prompt": "",
+   "text": "Curtir? Só depois de lavar a louça. Todinha.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg0fv1e-8",
+   "prompt": "",
+   "text": "E em todo vídeo, adivinha quem comentou?",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg0fv1e-9",
+   "prompt": "",
+   "text": "Tá frio, filho. Põe casaco.",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmxg0fv1e-10",
+   "prompt": "",
+   "text": "Aí você posta o seu primeiro vídeo. E aí… uma visualização.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg0fv1e-11",
+   "prompt": "",
+   "text": "Deslike. Esse cabelo tá uma bagunça.",
+   "narration": "",
+   "quem": "mae"
+  },
+  {
+   "id": "fmxg0fv1e-12",
+   "prompt": "",
+   "text": "Comenta banho se a sua mãe faria igual.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxg0fv1e-13",
+   "prompt": "",
+   "text": "E antes do seu vídeo… vai tomar banho!",
+   "narration": "",
+   "quem": "mae"
+  }
+ ],
+ "salvoEm": "2026-12-09T10:53:46.000Z"
+}

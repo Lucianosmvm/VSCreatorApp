@@ -90,6 +90,11 @@ recomendada: 03 câmbio → 04 turbo → 05 freio ABS → carburador → ar-cond
 Turbo (#04): closes da versão narrada saem ~38% mais longe que os da versão de 12 s (`afasta(q, 1.38)`), senão peças
 cobrem título e legenda; faixa escura (`linear-gradient`) atrás do painel de baixo para a legenda ler por cima de partículas.
 
+**Roteiro vivo (09/12/2026, decisão do usuário)**: todo roteiro passa pela skill `roteiro-vivo` (`docs/guia-roteiro-vivo.md`):
+fala com "você", pergunta ao viewer nos 10 s ("quem você acha que…?"), reação "fácil, né? mas calma", um aparte bobo,
+comparação do dia a dia no lugar do número seco, frases ≤ 12 palavras, e UMA linha curta pedindo comentário com uma
+palavra antes da fala final (teste).
+
 **Padrão do canal a partir do #03**: versão narrada de ~45 s (9 falas, ~140 palavras, curiosidade no gancho, mistério,
 recompensa, virada final) é a principal; a de 12 s sem voz pode ser feita no Remotion, mas **em `exportacoes/` fica só a versão principal** (pedido do usuário, 08/12/2026).
 

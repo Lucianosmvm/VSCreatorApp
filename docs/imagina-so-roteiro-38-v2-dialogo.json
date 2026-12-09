@@ -1,0 +1,20 @@
+{
+  "nome": "Imagina So 38 v2 - mae dona do YouTube (dialogo)",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"quem": "narrador", "texto": "Você abre o YouTube e… pronto: anúncio de cinco minutos.", "titulo": "MÃE DONA DO YOUTUBE"},
+    {"quem": "mae", "texto": "Vai tomar banho. Agora!"},
+    {"quem": "narrador", "texto": "Sabe por quê? Sua mãe comprou o YouTube. É sério."},
+    {"quem": "narrador", "texto": "Aí você procura o botão de pular…"},
+    {"quem": "mae", "texto": "Pular? Pula pro quarto e arruma essa bagunça!"},
+    {"quem": "narrador", "texto": "Dez da noite, o vídeo trava. Você já sabe, né?"},
+    {"quem": "mae", "texto": "Já pra cama!"},
+    {"quem": "narrador", "texto": "Curtir? Só depois de lavar a louça. Todinha."},
+    {"quem": "narrador", "texto": "E em todo vídeo, adivinha quem comentou?"},
+    {"quem": "mae", "texto": "Tá frio, filho. Põe casaco."},
+    {"quem": "narrador", "texto": "Aí você posta o seu primeiro vídeo. E aí… uma visualização."},
+    {"quem": "mae", "texto": "Deslike. Esse cabelo tá uma bagunça."},
+    {"quem": "narrador", "texto": "Comenta banho se a sua mãe faria igual."},
+    {"quem": "mae", "texto": "E antes do seu vídeo… vai tomar banho!"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "nome": "Imagina So 38 - mae dona do YouTube",
+  "resolucao": "1080x1920",
+  "cenas": [
+    {"texto": "Você abriu o YouTube e apareceu um anúncio de 5 minutos: vai tomar banho.", "titulo": "MÃE DONA DO YOUTUBE"},
+    {"texto": "É que a sua mãe virou a dona do YouTube."},
+    {"texto": "O botão de pular virou: arrumar o quarto."},
+    {"texto": "Dez da noite, todo vídeo trava. E aparece: já pra cama."},
+    {"texto": "Curtir? Só depois de lavar a louça."},
+    {"texto": "E em todo vídeo tem um comentário dela: tá frio, põe casaco."},
+    {"texto": "Aí você postou o seu primeiro vídeo."},
+    {"texto": "E aí… uma visualização. Da sua mãe."},
+    {"texto": "Ela deu deslike. Motivo: cabelo bagunçado."},
+    {"texto": "E ainda colocou um anúncio no seu vídeo: vai tomar banho."}
+  ]
+}
