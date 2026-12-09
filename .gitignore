@@ -95,3 +95,8 @@ remotion/public/refugio-13/*/*.mp4
 # rascunhos locais
 scratchpad/
 
+
+# videos nunca entram no git (pedido do usuario, 09/12/2026)
+*.mp4
+*.mov
+*.webm
