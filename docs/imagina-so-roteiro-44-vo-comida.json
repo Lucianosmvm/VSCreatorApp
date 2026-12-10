@@ -1,0 +1,23 @@
+{
+  "nome": "Imagina So 44 - vo nunca para de te dar comida (esqueleto pergunta-problema-resposta)",
+  "resolucao": "1080x1920",
+  "pra_quem": "crianca que passa o fim de semana na casa da vo e volta rolando",
+  "pergunta": "tres dias na casa da vo e a mae busca domingo: sera que a calca ainda fecha?",
+  "resposta_na_fala": 11,
+  "cenas": [
+    {"quem": "narrador", "texto": "Três dias na casa da vó. Sua mãe busca domingo. Missão: voltar cabendo na calça.", "titulo": "A VÓ NÃO PARA"},
+    {"quem": "avo", "texto": "Come mais um pouquinho, meu filho!"},
+    {"quem": "narrador", "texto": "Dia um. Café da manhã às sete. Só que às sete e dez já é o lanche."},
+    {"quem": "narrador", "texto": "Você fala que tá cheio. Ela escuta: quero mais."},
+    {"quem": "avo", "texto": "Tá magrinho, olha esse braço!"},
+    {"quem": "narrador", "texto": "Dia dois. Você esconde o feijão no vaso de planta. Só que no outro dia a samambaia tá gordinha."},
+    {"quem": "narrador", "texto": "Dia três. Você finge que tá dormindo. Só que ela traz pudim até a cama."},
+    {"quem": "avo", "texto": "Dormir de barriga vazia? Nem pensar!"},
+    {"quem": "narrador", "texto": "E aí… domingo. Sua mãe chega. E a calça não fecha."},
+    {"quem": "narrador", "texto": "Você prende o ar, puxa o zíper… e o botão voa."},
+    {"quem": "narrador", "texto": "A vó só sorri. E tira do armário uma calça nova. Dois números maior."},
+    {"quem": "avo", "texto": "Eu já sabia, querido. Leva uma marmita também."},
+    {"quem": "narrador", "texto": "Comenta pudim se a sua vó também é assim."},
+    {"quem": "narrador", "texto": "Três dias na casa da vó. Sua mãe busca domingo. Missão: voltar cabendo na calça."}
+  ]
+}

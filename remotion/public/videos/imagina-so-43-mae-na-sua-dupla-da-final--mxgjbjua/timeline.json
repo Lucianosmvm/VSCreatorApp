@@ -1,0 +1,776 @@
+{
+ "fps": 24,
+ "largura": 1080,
+ "altura": 1920,
+ "duracao": 59.24,
+ "projeto": {
+  "id": "imagina-so-43-mae-na-sua-dupla-da-final--mxgjbjua",
+  "nome": "Imagina So 43 - mae na sua dupla da final (esqueleto pergunta-problema-resposta)"
+ },
+ "legenda": {
+  "pos": 80,
+  "estilo": "outline"
+ },
+ "cenas": [
+  {
+   "inicio": 0.0,
+   "dur": 5.7,
+   "fala": 5.52,
+   "janela": 0,
+   "texto": "Final do campeonato hoje, oito da noite. Sua dupla faltou… e só sobrou a sua mãe.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Final",
+     "t": 0.0
+    },
+    {
+     "w": "do",
+     "t": 0.36
+    },
+    {
+     "w": "campeonato",
+     "t": 0.48
+    },
+    {
+     "w": "hoje,",
+     "t": 1.04
+    },
+    {
+     "w": "oito",
+     "t": 1.6
+    },
+    {
+     "w": "da",
+     "t": 1.84
+    },
+    {
+     "w": "noite.",
+     "t": 2.0
+    },
+    {
+     "w": "Sua",
+     "t": 2.68
+    },
+    {
+     "w": "dupla",
+     "t": 2.96
+    },
+    {
+     "w": "faltou…",
+     "t": 3.16
+    },
+    {
+     "w": "e",
+     "t": 4.12
+    },
+    {
+     "w": "só",
+     "t": 4.32
+    },
+    {
+     "w": "sobrou",
+     "t": 4.48
+    },
+    {
+     "w": "a",
+     "t": 4.76
+    },
+    {
+     "w": "sua",
+     "t": 4.88
+    },
+    {
+     "w": "mãe.",
+     "t": 5.12
+    }
+   ],
+   "audio": "cena_000.wav"
+  },
+  {
+   "inicio": 5.7,
+   "dur": 2.42,
+   "fala": 2.24,
+   "janela": 0,
+   "texto": "Onde é que liga esse negócio?",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Onde",
+     "t": 0.0
+    },
+    {
+     "w": "é",
+     "t": 0.28
+    },
+    {
+     "w": "que",
+     "t": 0.44
+    },
+    {
+     "w": "liga",
+     "t": 0.68
+    },
+    {
+     "w": "esse",
+     "t": 0.92
+    },
+    {
+     "w": "negócio?",
+     "t": 1.2
+    }
+   ],
+   "audio": "cena_001.wav"
+  },
+  {
+   "inicio": 8.12,
+   "dur": 4.02,
+   "fala": 3.84,
+   "janela": 0,
+   "texto": "Sete e cinquenta. Ela segura o controle de cabeça pra baixo.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Sete",
+     "t": 0.0
+    },
+    {
+     "w": "e",
+     "t": 0.32
+    },
+    {
+     "w": "cinquenta.",
+     "t": 0.4
+    },
+    {
+     "w": "Ela",
+     "t": 1.48
+    },
+    {
+     "w": "segura",
+     "t": 1.68
+    },
+    {
+     "w": "o",
+     "t": 1.96
+    },
+    {
+     "w": "controle",
+     "t": 2.12
+    },
+    {
+     "w": "de",
+     "t": 2.52
+    },
+    {
+     "w": "cabeça",
+     "t": 2.6
+    },
+    {
+     "w": "pra",
+     "t": 3.04
+    },
+    {
+     "w": "baixo.",
+     "t": 3.2
+    }
+   ],
+   "audio": "cena_002.wav"
+  },
+  {
+   "inicio": 12.14,
+   "dur": 5.3,
+   "fala": 5.12,
+   "janela": 0,
+   "texto": "Rodada um. Só que ela anda direto pra parede. E fica lá. Empurrando.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Rodada",
+     "t": 0.0
+    },
+    {
+     "w": "um.",
+     "t": 0.56
+    },
+    {
+     "w": "Só",
+     "t": 1.24
+    },
+    {
+     "w": "que",
+     "t": 1.4
+    },
+    {
+     "w": "ela",
+     "t": 1.52
+    },
+    {
+     "w": "anda",
+     "t": 1.72
+    },
+    {
+     "w": "direto",
+     "t": 2.0
+    },
+    {
+     "w": "pra",
+     "t": 2.36
+    },
+    {
+     "w": "parede.",
+     "t": 2.48
+    },
+    {
+     "w": "E",
+     "t": 3.32
+    },
+    {
+     "w": "fica",
+     "t": 3.44
+    },
+    {
+     "w": "lá.",
+     "t": 3.8
+    },
+    {
+     "w": "Empurrando.",
+     "t": 4.36
+    }
+   ],
+   "audio": "cena_003.wav"
+  },
+  {
+   "inicio": 17.44,
+   "dur": 3.14,
+   "fala": 2.96,
+   "janela": 0,
+   "texto": "Filho, essa parede tá com defeito!",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Filho,",
+     "t": 0.0
+    },
+    {
+     "w": "essa",
+     "t": 0.76
+    },
+    {
+     "w": "parede",
+     "t": 0.96
+    },
+    {
+     "w": "tá",
+     "t": 1.4
+    },
+    {
+     "w": "com",
+     "t": 1.52
+    },
+    {
+     "w": "defeito!",
+     "t": 1.68
+    }
+   ],
+   "audio": "cena_004.wav"
+  },
+  {
+   "inicio": 20.58,
+   "dur": 4.26,
+   "fala": 4.08,
+   "janela": 0,
+   "texto": "Rodada dois. Só que o microfone dela tá aberto pra todo mundo.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Rodada",
+     "t": 0.0
+    },
+    {
+     "w": "dois.",
+     "t": 0.48
+    },
+    {
+     "w": "Só",
+     "t": 1.36
+    },
+    {
+     "w": "que",
+     "t": 1.48
+    },
+    {
+     "w": "o",
+     "t": 1.547
+    },
+    {
+     "w": "microfone",
+     "t": 1.6
+    },
+    {
+     "w": "dela",
+     "t": 2.16
+    },
+    {
+     "w": "tá",
+     "t": 2.4
+    },
+    {
+     "w": "aberto",
+     "t": 2.56
+    },
+    {
+     "w": "pra",
+     "t": 2.92
+    },
+    {
+     "w": "todo",
+     "t": 3.16
+    },
+    {
+     "w": "mundo.",
+     "t": 3.36
+    }
+   ],
+   "audio": "cena_005.wav"
+  },
+  {
+   "inicio": 24.84,
+   "dur": 3.54,
+   "fala": 3.36,
+   "janela": 0,
+   "texto": "Já tomou banho? Tem lasanha no forno!",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Já",
+     "t": 0.0
+    },
+    {
+     "w": "tomou",
+     "t": 0.24
+    },
+    {
+     "w": "banho?",
+     "t": 0.56
+    },
+    {
+     "w": "Tem",
+     "t": 1.44
+    },
+    {
+     "w": "lasanha",
+     "t": 1.68
+    },
+    {
+     "w": "no",
+     "t": 2.12
+    },
+    {
+     "w": "forno!",
+     "t": 2.28
+    }
+   ],
+   "audio": "cena_006.wav"
+  },
+  {
+   "inicio": 28.38,
+   "dur": 5.46,
+   "fala": 5.28,
+   "janela": 0,
+   "texto": "Rodada três. Ela tenta pausar a partida online… pra você estender a roupa.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Rodada",
+     "t": 0.0
+    },
+    {
+     "w": "três.",
+     "t": 0.48
+    },
+    {
+     "w": "Ela",
+     "t": 1.32
+    },
+    {
+     "w": "tenta",
+     "t": 1.6
+    },
+    {
+     "w": "pausar",
+     "t": 1.84
+    },
+    {
+     "w": "a",
+     "t": 2.28
+    },
+    {
+     "w": "partida",
+     "t": 2.44
+    },
+    {
+     "w": "online…",
+     "t": 2.72
+    },
+    {
+     "w": "pra",
+     "t": 3.6
+    },
+    {
+     "w": "você",
+     "t": 3.72
+    },
+    {
+     "w": "estender",
+     "t": 4.08
+    },
+    {
+     "w": "a",
+     "t": 4.427
+    },
+    {
+     "w": "roupa.",
+     "t": 4.48
+    }
+   ],
+   "audio": "cena_007.wav"
+  },
+  {
+   "inicio": 33.84,
+   "dur": 5.38,
+   "fala": 5.2,
+   "janela": 0,
+   "texto": "E aí… a final. Você cai. Só sobra ela, contra o melhor do servidor.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "E",
+     "t": 0.0
+    },
+    {
+     "w": "aí…",
+     "t": 0.16
+    },
+    {
+     "w": "a",
+     "t": 0.72
+    },
+    {
+     "w": "final.",
+     "t": 1.2
+    },
+    {
+     "w": "Você",
+     "t": 1.813
+    },
+    {
+     "w": "cai.",
+     "t": 2.24
+    },
+    {
+     "w": "Só",
+     "t": 2.613
+    },
+    {
+     "w": "sobra",
+     "t": 2.8
+    },
+    {
+     "w": "ela,",
+     "t": 3.28
+    },
+    {
+     "w": "contra",
+     "t": 3.68
+    },
+    {
+     "w": "o",
+     "t": 3.787
+    },
+    {
+     "w": "melhor",
+     "t": 3.84
+    },
+    {
+     "w": "do",
+     "t": 4.24
+    },
+    {
+     "w": "servidor.",
+     "t": 4.44
+    }
+   ],
+   "audio": "cena_008.wav"
+  },
+  {
+   "inicio": 39.22,
+   "dur": 4.26,
+   "fala": 4.08,
+   "janela": 0,
+   "texto": "Ela mira do jeito que joga chinelo. De longe. Sem olhar.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Ela",
+     "t": 0.0
+    },
+    {
+     "w": "mira",
+     "t": 0.28
+    },
+    {
+     "w": "do",
+     "t": 0.56
+    },
+    {
+     "w": "jeito",
+     "t": 0.72
+    },
+    {
+     "w": "que",
+     "t": 1.04
+    },
+    {
+     "w": "joga",
+     "t": 1.16
+    },
+    {
+     "w": "chinelo.",
+     "t": 1.52
+    },
+    {
+     "w": "De",
+     "t": 2.28
+    },
+    {
+     "w": "longe.",
+     "t": 2.4
+    },
+    {
+     "w": "Sem",
+     "t": 3.12
+    },
+    {
+     "w": "olhar.",
+     "t": 3.36
+    }
+   ],
+   "audio": "cena_009.wav"
+  },
+  {
+   "inicio": 43.48,
+   "dur": 3.7,
+   "fala": 3.52,
+   "janela": 0,
+   "texto": "Um tiro. Acertou. Vocês são campeões.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Um",
+     "t": 0.0
+    },
+    {
+     "w": "tiro.",
+     "t": 0.24
+    },
+    {
+     "w": "Acertou.",
+     "t": 1.0
+    },
+    {
+     "w": "Vocês",
+     "t": 1.96
+    },
+    {
+     "w": "são",
+     "t": 2.36
+    },
+    {
+     "w": "campeões.",
+     "t": 2.6
+    }
+   ],
+   "audio": "cena_010.wav"
+  },
+  {
+   "inicio": 47.18,
+   "dur": 3.06,
+   "fala": 2.88,
+   "janela": 0,
+   "texto": "Agora desliga isso e vai tomar banho.",
+   "quem": "mae",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Agora",
+     "t": 0.0
+    },
+    {
+     "w": "desliga",
+     "t": 0.4
+    },
+    {
+     "w": "isso",
+     "t": 1.04
+    },
+    {
+     "w": "e",
+     "t": 1.36
+    },
+    {
+     "w": "vai",
+     "t": 1.48
+    },
+    {
+     "w": "tomar",
+     "t": 1.68
+    },
+    {
+     "w": "banho.",
+     "t": 2.12
+    }
+   ],
+   "audio": "cena_011.wav"
+  },
+  {
+   "inicio": 50.24,
+   "dur": 3.14,
+   "fala": 2.96,
+   "janela": 0,
+   "texto": "Comenta chinelo se a sua mãe também tem essa mira.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Comenta",
+     "t": 0.0
+    },
+    {
+     "w": "chinelo",
+     "t": 0.56
+    },
+    {
+     "w": "se",
+     "t": 0.96
+    },
+    {
+     "w": "a",
+     "t": 1.04
+    },
+    {
+     "w": "sua",
+     "t": 1.12
+    },
+    {
+     "w": "mãe",
+     "t": 1.32
+    },
+    {
+     "w": "também",
+     "t": 1.52
+    },
+    {
+     "w": "tem",
+     "t": 1.92
+    },
+    {
+     "w": "essa",
+     "t": 2.12
+    },
+    {
+     "w": "mira.",
+     "t": 2.28
+    }
+   ],
+   "audio": "cena_012.wav"
+  },
+  {
+   "inicio": 53.38,
+   "dur": 5.86,
+   "fala": 5.68,
+   "janela": 0,
+   "texto": "Final do campeonato hoje, oito da noite. Sua dupla faltou… e só sobrou a sua mãe.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Final",
+     "t": 0.0
+    },
+    {
+     "w": "do",
+     "t": 0.36
+    },
+    {
+     "w": "campeonato",
+     "t": 0.48
+    },
+    {
+     "w": "hoje,",
+     "t": 1.04
+    },
+    {
+     "w": "oito",
+     "t": 1.56
+    },
+    {
+     "w": "da",
+     "t": 1.8
+    },
+    {
+     "w": "noite.",
+     "t": 1.92
+    },
+    {
+     "w": "Sua",
+     "t": 2.72
+    },
+    {
+     "w": "dupla",
+     "t": 2.96
+    },
+    {
+     "w": "faltou…",
+     "t": 3.307
+    },
+    {
+     "w": "e",
+     "t": 4.24
+    },
+    {
+     "w": "só",
+     "t": 4.48
+    },
+    {
+     "w": "sobrou",
+     "t": 4.64
+    },
+    {
+     "w": "a",
+     "t": 5.0
+    },
+    {
+     "w": "sua",
+     "t": 5.08
+    },
+    {
+     "w": "mãe.",
+     "t": 5.32
+    }
+   ],
+   "audio": "cena_013.wav"
+  }
+ ]
+}

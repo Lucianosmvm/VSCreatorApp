@@ -1,0 +1,824 @@
+{
+ "fps": 24,
+ "largura": 1080,
+ "altura": 1920,
+ "duracao": 63.72,
+ "projeto": {
+  "id": "imagina-so-44-vo-nunca-para-de-te-dar-co-mxhmi3f6",
+  "nome": "Imagina So 44 - vo nunca para de te dar comida (esqueleto pergunta-problema-resposta)"
+ },
+ "legenda": {
+  "pos": 80,
+  "estilo": "outline"
+ },
+ "cenas": [
+  {
+   "inicio": 0.0,
+   "dur": 6.1,
+   "fala": 5.92,
+   "janela": 0,
+   "texto": "Três dias na casa da vó. Sua mãe busca domingo. Missão: voltar cabendo na calça.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Três",
+     "t": 0.0
+    },
+    {
+     "w": "dias",
+     "t": 0.4
+    },
+    {
+     "w": "na",
+     "t": 0.68
+    },
+    {
+     "w": "casa",
+     "t": 0.8
+    },
+    {
+     "w": "da",
+     "t": 1.08
+    },
+    {
+     "w": "vó.",
+     "t": 1.2
+    },
+    {
+     "w": "Sua",
+     "t": 1.84
+    },
+    {
+     "w": "mãe",
+     "t": 2.08
+    },
+    {
+     "w": "busca",
+     "t": 2.32
+    },
+    {
+     "w": "domingo.",
+     "t": 2.64
+    },
+    {
+     "w": "Missão:",
+     "t": 3.36
+    },
+    {
+     "w": "voltar",
+     "t": 4.32
+    },
+    {
+     "w": "cabendo",
+     "t": 4.72
+    },
+    {
+     "w": "na",
+     "t": 5.2
+    },
+    {
+     "w": "calça.",
+     "t": 5.36
+    }
+   ],
+   "audio": "cena_000.wav"
+  },
+  {
+   "inicio": 6.1,
+   "dur": 2.74,
+   "fala": 2.56,
+   "janela": 0,
+   "texto": "Come mais um pouquinho, meu filho!",
+   "quem": "avo",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Come",
+     "t": 0.0
+    },
+    {
+     "w": "mais",
+     "t": 0.28
+    },
+    {
+     "w": "um",
+     "t": 0.48
+    },
+    {
+     "w": "pouquinho,",
+     "t": 0.64
+    },
+    {
+     "w": "meu",
+     "t": 1.32
+    },
+    {
+     "w": "filho!",
+     "t": 1.6
+    }
+   ],
+   "audio": "cena_001.wav"
+  },
+  {
+   "inicio": 8.84,
+   "dur": 5.06,
+   "fala": 4.88,
+   "janela": 0,
+   "texto": "Dia um. Café da manhã às sete. Só que às sete e dez já é o lanche.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Dia",
+     "t": 0.0
+    },
+    {
+     "w": "um.",
+     "t": 0.32
+    },
+    {
+     "w": "Café",
+     "t": 0.92
+    },
+    {
+     "w": "da",
+     "t": 1.2
+    },
+    {
+     "w": "manhã",
+     "t": 1.36
+    },
+    {
+     "w": "às",
+     "t": 1.76
+    },
+    {
+     "w": "sete.",
+     "t": 2.08
+    },
+    {
+     "w": "Só",
+     "t": 2.76
+    },
+    {
+     "w": "que",
+     "t": 2.88
+    },
+    {
+     "w": "às",
+     "t": 3.0
+    },
+    {
+     "w": "sete",
+     "t": 3.24
+    },
+    {
+     "w": "e",
+     "t": 3.467
+    },
+    {
+     "w": "dez",
+     "t": 3.68
+    },
+    {
+     "w": "já",
+     "t": 3.88
+    },
+    {
+     "w": "é",
+     "t": 4.04
+    },
+    {
+     "w": "o",
+     "t": 4.12
+    },
+    {
+     "w": "lanche.",
+     "t": 4.24
+    }
+   ],
+   "audio": "cena_002.wav"
+  },
+  {
+   "inicio": 13.9,
+   "dur": 3.86,
+   "fala": 3.68,
+   "janela": 0,
+   "texto": "Você fala que tá cheio. Ela escuta: quero mais.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Você",
+     "t": 0.0
+    },
+    {
+     "w": "fala",
+     "t": 0.32
+    },
+    {
+     "w": "que",
+     "t": 0.56
+    },
+    {
+     "w": "tá",
+     "t": 0.76
+    },
+    {
+     "w": "cheio.",
+     "t": 1.0
+    },
+    {
+     "w": "Ela",
+     "t": 1.64
+    },
+    {
+     "w": "escuta:",
+     "t": 1.88
+    },
+    {
+     "w": "quero",
+     "t": 2.68
+    },
+    {
+     "w": "mais.",
+     "t": 3.04
+    }
+   ],
+   "audio": "cena_003.wav"
+  },
+  {
+   "inicio": 17.76,
+   "dur": 3.22,
+   "fala": 3.04,
+   "janela": 0,
+   "texto": "Tá magrinho, olha esse braço!",
+   "quem": "avo",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Tá",
+     "t": 0.0
+    },
+    {
+     "w": "magrinho,",
+     "t": 0.16
+    },
+    {
+     "w": "olha",
+     "t": 1.28
+    },
+    {
+     "w": "esse",
+     "t": 1.56
+    },
+    {
+     "w": "braço!",
+     "t": 1.76
+    }
+   ],
+   "audio": "cena_004.wav"
+  },
+  {
+   "inicio": 20.98,
+   "dur": 6.82,
+   "fala": 6.64,
+   "janela": 0,
+   "texto": "Dia dois. Você esconde o feijão no vaso de planta. Só que no outro dia a samambaia tá gordinha.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Dia",
+     "t": 0.0
+    },
+    {
+     "w": "dois.",
+     "t": 0.32
+    },
+    {
+     "w": "Você",
+     "t": 1.24
+    },
+    {
+     "w": "esconde",
+     "t": 1.44
+    },
+    {
+     "w": "o",
+     "t": 1.787
+    },
+    {
+     "w": "feijão",
+     "t": 1.84
+    },
+    {
+     "w": "no",
+     "t": 2.24
+    },
+    {
+     "w": "vaso",
+     "t": 2.44
+    },
+    {
+     "w": "de",
+     "t": 2.64
+    },
+    {
+     "w": "planta.",
+     "t": 2.8
+    },
+    {
+     "w": "Só",
+     "t": 3.56
+    },
+    {
+     "w": "que",
+     "t": 3.72
+    },
+    {
+     "w": "no",
+     "t": 3.84
+    },
+    {
+     "w": "outro",
+     "t": 4.0
+    },
+    {
+     "w": "dia",
+     "t": 4.24
+    },
+    {
+     "w": "a",
+     "t": 4.64
+    },
+    {
+     "w": "samambaia",
+     "t": 4.8
+    },
+    {
+     "w": "tá",
+     "t": 5.36
+    },
+    {
+     "w": "gordinha.",
+     "t": 5.52
+    }
+   ],
+   "audio": "cena_005.wav"
+  },
+  {
+   "inicio": 27.8,
+   "dur": 5.06,
+   "fala": 4.88,
+   "janela": 0,
+   "texto": "Dia três. Você finge que tá dormindo. Só que ela traz pudim até a cama.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Dia",
+     "t": 0.0
+    },
+    {
+     "w": "três.",
+     "t": 0.32
+    },
+    {
+     "w": "Você",
+     "t": 1.12
+    },
+    {
+     "w": "finge",
+     "t": 1.44
+    },
+    {
+     "w": "que",
+     "t": 1.72
+    },
+    {
+     "w": "tá",
+     "t": 1.84
+    },
+    {
+     "w": "dormindo.",
+     "t": 1.96
+    },
+    {
+     "w": "Só",
+     "t": 2.8
+    },
+    {
+     "w": "que",
+     "t": 2.92
+    },
+    {
+     "w": "ela",
+     "t": 3.04
+    },
+    {
+     "w": "traz",
+     "t": 3.16
+    },
+    {
+     "w": "pudim",
+     "t": 3.44
+    },
+    {
+     "w": "até",
+     "t": 3.92
+    },
+    {
+     "w": "a",
+     "t": 4.107
+    },
+    {
+     "w": "cama.",
+     "t": 4.24
+    }
+   ],
+   "audio": "cena_006.wav"
+  },
+  {
+   "inicio": 32.86,
+   "dur": 3.54,
+   "fala": 3.36,
+   "janela": 0,
+   "texto": "Dormir de barriga vazia? Nem pensar!",
+   "quem": "avo",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Dormir",
+     "t": 0.0
+    },
+    {
+     "w": "de",
+     "t": 0.52
+    },
+    {
+     "w": "barriga",
+     "t": 0.64
+    },
+    {
+     "w": "vazia?",
+     "t": 1.04
+    },
+    {
+     "w": "Nem",
+     "t": 2.12
+    },
+    {
+     "w": "pensar!",
+     "t": 2.44
+    }
+   ],
+   "audio": "cena_007.wav"
+  },
+  {
+   "inicio": 36.4,
+   "dur": 4.74,
+   "fala": 4.56,
+   "janela": 0,
+   "texto": "E aí… domingo. Sua mãe chega. E a calça não fecha.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "E",
+     "t": 0.0
+    },
+    {
+     "w": "aí…",
+     "t": 0.16
+    },
+    {
+     "w": "domingo.",
+     "t": 0.88
+    },
+    {
+     "w": "Sua",
+     "t": 1.6
+    },
+    {
+     "w": "mãe",
+     "t": 1.8
+    },
+    {
+     "w": "chega.",
+     "t": 2.08
+    },
+    {
+     "w": "E",
+     "t": 2.773
+    },
+    {
+     "w": "a",
+     "t": 2.88
+    },
+    {
+     "w": "calça",
+     "t": 3.08
+    },
+    {
+     "w": "não",
+     "t": 3.44
+    },
+    {
+     "w": "fecha.",
+     "t": 4.12
+    }
+   ],
+   "audio": "cena_008.wav"
+  },
+  {
+   "inicio": 41.14,
+   "dur": 3.86,
+   "fala": 3.68,
+   "janela": 0,
+   "texto": "Você prende o ar, puxa o zíper… e o botão voa.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Você",
+     "t": 0.0
+    },
+    {
+     "w": "prende",
+     "t": 0.32
+    },
+    {
+     "w": "o",
+     "t": 0.68
+    },
+    {
+     "w": "ar,",
+     "t": 0.8
+    },
+    {
+     "w": "puxa",
+     "t": 1.36
+    },
+    {
+     "w": "o",
+     "t": 1.627
+    },
+    {
+     "w": "zíper…",
+     "t": 1.72
+    },
+    {
+     "w": "e",
+     "t": 2.52
+    },
+    {
+     "w": "o",
+     "t": 2.6
+    },
+    {
+     "w": "botão",
+     "t": 2.76
+    },
+    {
+     "w": "voa.",
+     "t": 3.12
+    }
+   ],
+   "audio": "cena_009.wav"
+  },
+  {
+   "inicio": 45.0,
+   "dur": 5.38,
+   "fala": 5.2,
+   "janela": 0,
+   "texto": "A vó só sorri. E tira do armário uma calça nova. Dois números maior.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "A",
+     "t": 0.0
+    },
+    {
+     "w": "vó",
+     "t": 0.16
+    },
+    {
+     "w": "só",
+     "t": 0.48
+    },
+    {
+     "w": "sorri.",
+     "t": 0.72
+    },
+    {
+     "w": "E",
+     "t": 1.52
+    },
+    {
+     "w": "tira",
+     "t": 1.64
+    },
+    {
+     "w": "do",
+     "t": 1.88
+    },
+    {
+     "w": "armário",
+     "t": 2.04
+    },
+    {
+     "w": "uma",
+     "t": 2.4
+    },
+    {
+     "w": "calça",
+     "t": 2.64
+    },
+    {
+     "w": "nova.",
+     "t": 3.24
+    },
+    {
+     "w": "Dois",
+     "t": 3.68
+    },
+    {
+     "w": "números",
+     "t": 4.0
+    },
+    {
+     "w": "maior.",
+     "t": 4.4
+    }
+   ],
+   "audio": "cena_010.wav"
+  },
+  {
+   "inicio": 50.38,
+   "dur": 4.18,
+   "fala": 4.0,
+   "janela": 0,
+   "texto": "Eu já sabia, querido. Leva uma marmita também.",
+   "quem": "avo",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Eu",
+     "t": 0.0
+    },
+    {
+     "w": "já",
+     "t": 0.24
+    },
+    {
+     "w": "sabia,",
+     "t": 0.44
+    },
+    {
+     "w": "querido.",
+     "t": 1.16
+    },
+    {
+     "w": "Leva",
+     "t": 2.08
+    },
+    {
+     "w": "uma",
+     "t": 2.4
+    },
+    {
+     "w": "marmita",
+     "t": 2.6
+    },
+    {
+     "w": "também.",
+     "t": 3.08
+    }
+   ],
+   "audio": "cena_011.wav"
+  },
+  {
+   "inicio": 54.56,
+   "dur": 2.9,
+   "fala": 2.72,
+   "janela": 0,
+   "texto": "Comenta pudim se a sua vó também é assim.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Comenta",
+     "t": 0.0
+    },
+    {
+     "w": "pudim",
+     "t": 0.44
+    },
+    {
+     "w": "se",
+     "t": 0.84
+    },
+    {
+     "w": "a",
+     "t": 0.96
+    },
+    {
+     "w": "sua",
+     "t": 1.04
+    },
+    {
+     "w": "vó",
+     "t": 1.24
+    },
+    {
+     "w": "também",
+     "t": 1.44
+    },
+    {
+     "w": "é",
+     "t": 1.8
+    },
+    {
+     "w": "assim.",
+     "t": 1.96
+    }
+   ],
+   "audio": "cena_012.wav"
+  },
+  {
+   "inicio": 57.46,
+   "dur": 6.26,
+   "fala": 6.08,
+   "janela": 0,
+   "texto": "Três dias na casa da vó. Sua mãe busca domingo. Missão: voltar cabendo na calça.",
+   "quem": "narrador",
+   "pausa": 0.0,
+   "palavras": [
+    {
+     "w": "Três",
+     "t": 0.0
+    },
+    {
+     "w": "dias",
+     "t": 0.4
+    },
+    {
+     "w": "na",
+     "t": 0.72
+    },
+    {
+     "w": "casa",
+     "t": 0.88
+    },
+    {
+     "w": "da",
+     "t": 1.2
+    },
+    {
+     "w": "vó.",
+     "t": 1.36
+    },
+    {
+     "w": "Sua",
+     "t": 2.0
+    },
+    {
+     "w": "mãe",
+     "t": 2.2
+    },
+    {
+     "w": "busca",
+     "t": 2.48
+    },
+    {
+     "w": "domingo.",
+     "t": 2.72
+    },
+    {
+     "w": "Missão:",
+     "t": 3.52
+    },
+    {
+     "w": "voltar",
+     "t": 4.32
+    },
+    {
+     "w": "cabendo",
+     "t": 4.88
+    },
+    {
+     "w": "na",
+     "t": 5.28
+    },
+    {
+     "w": "calça.",
+     "t": 5.48
+    }
+   ],
+   "audio": "cena_013.wav"
+  }
+ ]
+}

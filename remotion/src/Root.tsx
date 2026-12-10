@@ -48,6 +48,8 @@ import { ImaginaSoMaeObrigaJogar3D, MAE_OBRIGA_DUR } from "./imaginaso/MaeObriga
 import { ImaginaSoPaiBarraVida3D, PAI_VIDA_DUR } from "./imaginaso/PaiBarraVida3D";
 import { ImaginaSoTheWorld3D, THE_WORLD_DUR } from "./imaginaso/TheWorld3D";
 import { ImaginaSoInfinitoGojo3D, INFINITO_DUR } from "./imaginaso/InfinitoGojo3D";
+import { ImaginaSoMaeDupla3D, MAE_DUPLA_DUR } from "./imaginaso/MaeDupla3D";
+import { ImaginaSoVoComida3D, VO_COMIDA_DUR } from "./imaginaso/VoComida3D";
 import { ImaginaSoLongo01, LONGO01_DUR } from "./imaginaso/Longo01MundoRoblox";
 import { ComoFuncionaMotor4T, MOTOR4T_DUR } from "./comofunciona/Motor4T";
 import { ComoFuncionaTeclado, TECLADO_DUR } from "./comofunciona/Teclado";
@@ -152,6 +154,8 @@ export const Root: React.FC = () => (
       <Composition id="imagina-so-40-3d" component={ImaginaSoPaiBarraVida3D} durationInFrames={Math.round(PAI_VIDA_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-41-3d" component={ImaginaSoTheWorld3D} durationInFrames={Math.round(THE_WORLD_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-42-3d" component={ImaginaSoInfinitoGojo3D} durationInFrames={Math.round(INFINITO_DUR * 30)} fps={30} width={1080} height={1920} />
+      <Composition id="imagina-so-43-3d" component={ImaginaSoMaeDupla3D} durationInFrames={Math.round(MAE_DUPLA_DUR * 30)} fps={30} width={1080} height={1920} />
+      <Composition id="imagina-so-44-3d" component={ImaginaSoVoComida3D} durationInFrames={Math.round(VO_COMIDA_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-longo-02-mundo-roblox" component={ImaginaSoLongo01} durationInFrames={Math.round(LONGO01_DUR * 30)} fps={30} width={1920} height={1080} />
       <Composition id="imagina-so-34-3d" component={ImaginaSoQuartoDez3D} durationInFrames={Math.round(QUARTO_DEZ_DUR * 30)} fps={30} width={1080} height={1920} />
       <Composition id="imagina-so-33-3d" component={ImaginaSoPresoNoShort3D} durationInFrames={Math.round(SHORT_DUR * 30)} fps={30} width={1080} height={1920} />

@@ -1,0 +1,144 @@
+{
+ "frameDuration": "3",
+ "tailPause": "0.25",
+ "transition": "0.25",
+ "globalFont": "poppins",
+ "globalStyle": "outline",
+ "globalAnim": "single",
+ "globalPos": 80,
+ "vidOn": false,
+ "vidModel": "bytedance/seedance-1-lite",
+ "vidRes": "480p",
+ "vidMotion": "subtle cinematic camera movement, natural motion",
+ "vidEngine": "depthflow",
+ "dfEfeito": "horizontal",
+ "dfTrajeto": "ida",
+ "dfIntensidade": "35",
+ "dfRef": "5",
+ "dfQualidade": "70",
+ "parallel": "4",
+ "fps": "24",
+ "resolution": "1080x1920",
+ "elModel": "eleven_v4",
+ "elModo": "faixa",
+ "elCont": true,
+ "gmModel": "gemini-3.6-flash",
+ "textModel25": true,
+ "useTranslate": true,
+ "imgSource": "replicate",
+ "repModel": "black-forest-labs/flux-2-klein-9b",
+ "repExtra": "{\"aspect_ratio\":\"9:16\"}",
+ "repStyle": "Hand-drawn colorful horror doodle illustration, creepy dark cartoon doodle style, rough black ink drawing on white paper, \nhandmade sketch aesthetic, thick irregular black outlines, scratchy linework, cross-hatching, chaotic scribbles, messy hatching, ink stains, \nimperfect brush strokes and small ink splatters, unsettling creepy atmosphere, grotesque cartoon characters, \nexaggerated faces and disturbing expressions, strange anatomy, vintage horror notebook drawing, minimalist white paper background, \nhigh contrast, vibrant saturated horror colors, blood red, toxic green, deep purple, electric blue, orange and yellow accents, \nrough imperfect coloring that stays inside and slightly outside the ink lines, strong black shadows, vivid highlights, \nlimited color palette, eerie combination of cute cartoon shapes and disturbing horror elements, amateur sketchbook feeling, \nexpressive handmade imperfections, creepy but visually captivating, 2D illustration, no 3D, no photorealism, no realistic textures, \nno smooth digital painting, no vector graphics, no polished clean artwork.",
+ "repPersonagem": "",
+ "repProxy": "/replicate",
+ "voiceSel": "BY2YHOQTNuJ2oMUKv3Kg",
+ "voiceManual": "",
+ "appVersao": 2,
+ "frameCount": "14",
+ "motorRemotion": true,
+ "modoMascote": true,
+ "renderServidor": true,
+ "nome": "Imagina So 44 - vo nunca para de te dar comida (esqueleto pergunta-problema-resposta)",
+ "frames": [
+  {
+   "id": "fmxhmi3f6-0",
+   "prompt": "",
+   "text": "Três dias na casa da vó. Sua mãe busca domingo. Missão: voltar cabendo na calça.",
+   "narration": "",
+   "titulo": "A VÓ NÃO PARA",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxhmi3f6-1",
+   "prompt": "",
+   "text": "Come mais um pouquinho, meu filho!",
+   "narration": "",
+   "quem": "avo"
+  },
+  {
+   "id": "fmxhmi3f6-2",
+   "prompt": "",
+   "text": "Dia um. Café da manhã às sete. Só que às sete e dez já é o lanche.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxhmi3f6-3",
+   "prompt": "",
+   "text": "Você fala que tá cheio. Ela escuta: quero mais.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxhmi3f6-4",
+   "prompt": "",
+   "text": "Tá magrinho, olha esse braço!",
+   "narration": "",
+   "quem": "avo"
+  },
+  {
+   "id": "fmxhmi3f6-5",
+   "prompt": "",
+   "text": "Dia dois. Você esconde o feijão no vaso de planta. Só que no outro dia a samambaia tá gordinha.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxhmi3f6-6",
+   "prompt": "",
+   "text": "Dia três. Você finge que tá dormindo. Só que ela traz pudim até a cama.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxhmi3f6-7",
+   "prompt": "",
+   "text": "Dormir de barriga vazia? Nem pensar!",
+   "narration": "",
+   "quem": "avo"
+  },
+  {
+   "id": "fmxhmi3f6-8",
+   "prompt": "",
+   "text": "E aí… domingo. Sua mãe chega. E a calça não fecha.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxhmi3f6-9",
+   "prompt": "",
+   "text": "Você prende o ar, puxa o zíper… e o botão voa.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxhmi3f6-10",
+   "prompt": "",
+   "text": "A vó só sorri. E tira do armário uma calça nova. Dois números maior.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxhmi3f6-11",
+   "prompt": "",
+   "text": "Eu já sabia, querido. Leva uma marmita também.",
+   "narration": "",
+   "quem": "avo"
+  },
+  {
+   "id": "fmxhmi3f6-12",
+   "prompt": "",
+   "text": "Comenta pudim se a sua vó também é assim.",
+   "narration": "",
+   "quem": "narrador"
+  },
+  {
+   "id": "fmxhmi3f6-13",
+   "prompt": "",
+   "text": "Três dias na casa da vó. Sua mãe busca domingo. Missão: voltar cabendo na calça.",
+   "narration": "",
+   "quem": "narrador"
+  }
+ ],
+ "salvoEm": "2026-12-10T13:59:07.000Z"
+}

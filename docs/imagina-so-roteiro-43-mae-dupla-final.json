@@ -1,0 +1,23 @@
+{
+  "nome": "Imagina So 43 - mae na sua dupla da final (esqueleto pergunta-problema-resposta)",
+  "resolucao": "1080x1920",
+  "pra_quem": "menino de 11 anos que joga online e sempre ouve a mae chamando no meio da partida",
+  "pergunta": "a final e hoje as 8 da noite e a unica dupla que sobrou e a mae: sera que ganha?",
+  "resposta_na_fala": 11,
+  "cenas": [
+    {"quem": "narrador", "texto": "Final do campeonato hoje, oito da noite. Sua dupla faltou… e só sobrou a sua mãe.", "titulo": "MÃE NA SUA DUPLA"},
+    {"quem": "mae", "texto": "Onde é que liga esse negócio?"},
+    {"quem": "narrador", "texto": "Sete e cinquenta. Ela segura o controle de cabeça pra baixo."},
+    {"quem": "narrador", "texto": "Rodada um. Só que ela anda direto pra parede. E fica lá. Empurrando."},
+    {"quem": "mae", "texto": "Filho, essa parede tá com defeito!"},
+    {"quem": "narrador", "texto": "Rodada dois. Só que o microfone dela tá aberto pra todo mundo."},
+    {"quem": "mae", "texto": "Já tomou banho? Tem lasanha no forno!"},
+    {"quem": "narrador", "texto": "Rodada três. Ela tenta pausar a partida online… pra você estender a roupa."},
+    {"quem": "narrador", "texto": "E aí… a final. Você cai. Só sobra ela, contra o melhor do servidor."},
+    {"quem": "narrador", "texto": "Ela mira do jeito que joga chinelo. De longe. Sem olhar."},
+    {"quem": "narrador", "texto": "Um tiro. Acertou. Vocês são campeões."},
+    {"quem": "mae", "texto": "Agora desliga isso e vai tomar banho."},
+    {"quem": "narrador", "texto": "Comenta chinelo se a sua mãe também tem essa mira."},
+    {"quem": "narrador", "texto": "Final do campeonato hoje, oito da noite. Sua dupla faltou… e só sobrou a sua mãe."}
+  ]
+}

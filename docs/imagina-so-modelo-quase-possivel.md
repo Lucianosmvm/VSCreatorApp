@@ -67,3 +67,39 @@ Tem um número real ("1.600 km/h no Equador"), uma voz de sistema e um CTA de s�
 - E se você tivesse o **Sharingan** na vida real? Copia tudo que vê: a quadrilha da festa junina, a letra da professora, o drible do rival.
 - E se você soltasse um **Kamehameha** na vida real? Treina para acender o carvão do churrasco do pai e a revanche é no campeonato de pipa.
 - E se você fosse de **borracha como o Luffy** na vida real? Pega manga no pé do vizinho, segura o ônibus lotado e tem a revanche na queda de braço.
+
+## Visual e edição (análise de 10/12/2026: 3 Shorts deles × #42–#44 nossos)
+
+Medido com ffmpeg (corte = scene > 0,30):
+
+| Vídeo | Duração | Cortes/min | Plano médio |
+|---|---|---|---|
+| QP Stand | 157,8 s | 13 | 4,4 s |
+| QP The World | 158,8 s | 11 | 5,3 s |
+| QP Terra parou | 45,8 s | 12 | 4,6 s |
+| Nosso #42 | 137,9 s | 13 | 4,6 s |
+| Nosso #43 | 49,7 s | 17 | 3,3 s |
+| Nosso #44 | 53,6 s | 15 | 3,8 s |
+
+Cortes: já cortamos igual ou mais. O ritmo deles vem do **movimento dentro do plano** (câmera andando, push-in lento,
+POV com as mãos, plano aéreo), não de mais cortes.
+
+Texto na tela (a maior diferença):
+- Deles: **1 palavra por vez** (legenda palavra-a-palavra, branca, caixa alta, contorno fino escuro, ~y 1460) +
+  no máximo **1 etiqueta pequena** presa num objeto ("R$ 300", "CANELEIRA", "O MUNDÃO!") + HUD pequeno fixo
+  (contador ⏱ em círculo no canto, placar "0 × 0", chips SEG TER QUA, "TESTE 2: 5 SEGUNDOS ✓"). Título só no 1º quadro.
+- Nosso #44 chegou a ter 5 blocos de texto juntos: cartão do topo + sub, estouro, palavra-chave 3D gigante, rótulo
+  "VÓ CIDA", legenda de 6 palavras, medidor. A palavra-chave repete a palavra que a legenda já mostra.
+- Final deles: cartão "OCORRÊNCIA ENCERRADA / SEGUE PRA VER A PRÓXIMA" (série/assinatura), em vez de pedido de comentário.
+
+Imagem: cores menos saturadas, luz de fim de tarde/noite, sombras suaves e profundidade; personagem grande no centro,
+fundo com detalhe (quadra, rua, camelô). Nosso roxo + verde chapado cansa o olho.
+
+### O que mudar nos próximos (do #45)
+1. **Máx. 2 textos ao mesmo tempo**: legenda + (estouro OU cartão OU etiqueta). Tirar `Chave3D` quando houver legenda.
+2. **Legenda de 1–3 palavras**, maior, caixa alta, contorno fino; sem fundo.
+3. **HUD fixo pequeno** para a escada (dia/contador/placar) num canto, em vez de cartão grande no topo que troca toda fala.
+4. **Etiqueta presa no objeto** (projetada do 3D) para números e nomes de coisas.
+5. **Câmera sempre andando**: push-in lento (~5% por plano) ou órbita curta em todo plano; 1 POV/plano aéreo por vídeo.
+6. **Cenário com luz de clima** (tarde/noite) e menos saturação por cena; variar set (rua, quadra, cozinha), não só o quarto.
+7. **Título só no quadro 0–1,5 s**, menor.
