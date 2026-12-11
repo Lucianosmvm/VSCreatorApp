@@ -1,0 +1,82 @@
+{
+  "nome": "Imagina So 48 - R$ 1 por minuto de videogame (conversa)",
+  "resolucao": "1080x1920",
+  "pra_quem": "criança que junta moeda no cofrinho pro videogame",
+  "pergunta": "dá pra jogar a partida final inteira com vinte reais no cofrinho?",
+  "resposta_na_fala": 13,
+  "teste": "HUD do cofrinho só deste Short (🐷 R$ 20 → 0 → 30); sem continuação, termina em loop",
+  "cofrinho": "20 -> 19 -> 16 -> 6 -> 0 -> 30",
+  "cenas": [
+    {
+      "quem": "mae",
+      "texto": "Novidade: videogame agora custa um real por minuto.",
+      "titulo": "R$ 1 POR MINUTO"
+    },
+    {
+      "quem": "davi",
+      "texto": "Mãe! Eu só tenho vinte reais no cofrinho. E é a partida final!"
+    },
+    {
+      "quem": "mae",
+      "texto": "Então joga rápido. Tic, tac."
+    },
+    {
+      "quem": "davi",
+      "texto": "Primeiro minuto… ganhei a primeira rodada!"
+    },
+    {
+      "quem": "mae",
+      "texto": "Dezenove."
+    },
+    {
+      "quem": "davi",
+      "texto": "Pausa pro banheiro. Pausa não conta, né?"
+    },
+    {
+      "quem": "mae",
+      "texto": "Conta. Dezesseis."
+    },
+    {
+      "quem": "davi",
+      "texto": "Só que o jogo travou! Atualização de dez minutos!"
+    },
+    {
+      "quem": "mae",
+      "texto": "Seis."
+    },
+    {
+      "quem": "davi",
+      "texto": "Último round. Um contra um. Vai, vai…"
+    },
+    {
+      "quem": "narrador",
+      "texto": "E aí… o cofrinho fez plim. Zero."
+    },
+    {
+      "quem": "mae",
+      "texto": "Acabou o dinheiro, acabou o jogo."
+    },
+    {
+      "quem": "davi",
+      "texto": "Então eu lavo a louça. Um real por prato!"
+    },
+    {
+      "quem": "mae",
+      "texto": "Fechado. São trinta pratos."
+    },
+    {
+      "quem": "davi",
+      "texto": "Trinta pratos… trinta minutos. Revanche!"
+    },
+    {
+      "quem": "narrador",
+      "texto": "Comenta louça se você também lavaria."
+    },
+    {
+      "quem": "davi",
+      "texto": "E pensar que tudo começou quando a minha mãe falou…",
+      "nota": "PONTE DO LOOP: a frase fica no ar e o vídeo corta direto para a fala 1 da mãe (sem repetir a fala 1)"
+    }
+  ],
+  "loop": "ponte: a última fala termina pedindo a primeira; a fala 1 não é repetida no fim"
+}
